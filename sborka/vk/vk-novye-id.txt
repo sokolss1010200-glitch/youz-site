@@ -42,3 +42,19 @@ iPhone 18 Pro 1 ТБ Glacier
 iPhone 18 Pro 512 ГБ Glacier
 iPhone 18 Pro 256 ГБ Glacier
 iPhone 18 Pro Max 2 ТБ Burgundy
+# 29.11.2026: iPhone 18 Pro Max — отклонены после смены фото, тоже новый id
+iPhone 18 Pro Max 256 ГБ Burgundy
+iPhone 18 Pro Max 512 ГБ Burgundy
+iPhone 18 Pro Max 1 ТБ Burgundy
+iPhone 18 Pro Max 256 ГБ Silver
+iPhone 18 Pro Max 512 ГБ Silver
+iPhone 18 Pro Max 1 ТБ Silver
+iPhone 18 Pro Max 2 ТБ Silver
+iPhone 18 Pro Max 256 ГБ Glacier
+iPhone 18 Pro Max 512 ГБ Glacier
+iPhone 18 Pro Max 1 ТБ Glacier
+iPhone 18 Pro Max 2 ТБ Glacier
+iPhone 18 Pro Max 256 ГБ Black
+iPhone 18 Pro Max 512 ГБ Black
+iPhone 18 Pro Max 1 ТБ Black
+iPhone 18 Pro Max 2 ТБ Black
