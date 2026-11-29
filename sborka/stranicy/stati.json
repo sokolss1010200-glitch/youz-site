@@ -704,5 +704,38 @@
    "/surgut",
    "Доставка в Сургут"
   ]
+ },
+ {
+  "slug": "magazin-apple-hanty-mansiysk",
+  "tag": "Магазин",
+  "img": "https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-h054.webp",
+  "title": "Магазин техники Apple в Ханты-Мансийске — iPhone, MacBook, AirPods | ЮZ Store",
+  "descr": "Магазин техники Apple в Ханты-Мансийске на Комсомольской, 49: iPhone, MacBook, iPad, Apple Watch, AirPods. Оригинал, гарантия 12 месяцев, рассрочка 0%, trade-in, доставка в день заказа.",
+  "h1": "Магазин техники Apple в Ханты-Мансийске",
+  "lead": "ЮZ Store — магазин техники Apple в центре Ханты-Мансийска. Вся линейка iPhone, MacBook, iPad, Apple Watch и AirPods: можно посмотреть вживую, купить в рассрочку или сдать старое устройство в trade-in.",
+  "html": "<div class=\"art-sum\"><b>Коротко</b><ul><li>Новая оригинальная техника Apple, гарантия магазина 12 месяцев.</li><li><a href=\"/rassrochka\">Рассрочка 0%</a> до 36 месяцев, <a href=\"/trade-in\">trade-in</a> старого телефона.</li><li>Доставка по Ханты-Мансийску в день заказа, по округу — <a href=\"/dostavka-hmao\">доставка по ХМАО</a>.</li><li>Свой сервис: <a href=\"/remont\">ремонт iPhone</a>, диагностика бесплатно.</li></ul></div><h2>Что есть в магазине</h2><div class=\"pg-table-w\"><table class=\"pg-table\"><thead><tr><th>Раздел</th><th>Модели</th></tr></thead><tbody><tr><td><a href=\"/iphone\">iPhone</a></td><td><a href=\"/iphone-18-pro\">iPhone 18 Pro</a>, <a href=\"/iphone-17\">iPhone 17</a>, <a href=\"/iphone-air\">iPhone Air</a>, <a href=\"/iphone-duo\">iPhone Duo</a> и другие</td></tr><tr><td><a href=\"/macbook\">MacBook</a></td><td><a href=\"/macbook-neo-13-a18\">MacBook Neo</a>, <a href=\"/macbook-air-13-m5\">MacBook Air</a>, MacBook Pro</td></tr><tr><td><a href=\"/ipad\">iPad</a></td><td><a href=\"/ipad-11\">iPad 11</a>, <a href=\"/ipad-air-11-m4\">iPad Air</a>, <a href=\"/ipad-pro-11-m5\">iPad Pro</a>, <a href=\"/apple-pencil\">Apple Pencil</a></td></tr><tr><td><a href=\"/apple-watch\">Apple Watch</a></td><td>SE 3, Series 11 и 12, Ultra</td></tr><tr><td><a href=\"/airpods\">AirPods</a></td><td>AirPods 4, <a href=\"/airpods-pro-3\">AirPods Pro 3</a>, AirPods Max</td></tr><tr><td><a href=\"/aksessuary\">Аксессуары</a></td><td>чехлы, защитные стёкла, зарядки и кабели</td></tr></tbody></table></div><h2>Почему покупают у нас</h2><ul><li><b>Можно посмотреть вживую.</b> Сравните размеры, цвета и экраны в магазине на Комсомольской, 49 — консультант поможет выбрать.</li><li><b>Гарантия 12 месяцев</b> от магазина и собственный сервисный центр рядом.</li><li><b>Выгодно обновиться.</b> Сдайте старый iPhone в trade-in — сумма сразу пойдёт в счёт нового, остаток можно оформить в рассрочку.</li><li><b>Настроим и перенесём данные</b> со старого телефона, наклеим защитное стекло.</li></ul><p>Обратите внимание: ЮZ Store — независимый магазин техники, а не официальный магазин компании Apple. Мы продаём новые оригинальные устройства и даём на них свою гарантию 12 месяцев.</p><h2>Помощь с выбором</h2><p>Не знаете, какой iPhone взять, — читайте <a href=\"/blog-kakoy-iphone-vybrat\">какой iPhone выбрать</a> и <a href=\"/kupit-iphone-hanty-mansiysk\">где купить iPhone в Ханты-Мансийске</a>. Для учёбы и работы — <a href=\"/blog-ipad-ili-macbook-dlya-ucheby\">iPad или MacBook</a>.</p><h2>Адрес и часы работы</h2><p>Ханты-Мансийск, ул. Комсомольская, 49. Пн–пт 10:00–20:00, сб–вс 10:00–18:00. Телефон <a href=\"tel:+73467362404\">+7 (3467) 36-24-04</a>. Как добраться — на странице <a href=\"/kontakty\">контакты</a>, отзывы покупателей — на странице <a href=\"/otzyvy\">отзывы</a>.</p>",
+  "cta_t": "Приходите или закажите онлайн",
+  "cta_p": "Оставьте заявку — проверим наличие нужного цвета и памяти, отложим товар или привезём по городу в день заказа.",
+  "cta_btn": "Оставить заявку",
+  "cta_link": [
+   "/catalog",
+   "Весь каталог"
+  ]
+ },
+ {
+  "slug": "magazin-tehniki-hanty-mansiysk",
+  "tag": "Магазин",
+  "title": "Магазин техники и электроники в Ханты-Мансийске — смартфоны, ноутбуки, приставки | ЮZ Store",
+  "descr": "Магазин техники и электроники в Ханты-Мансийске: iPhone, Samsung, Xiaomi, MacBook, наушники, умные часы, Dyson, PlayStation, экшн-камеры. Гарантия 12 месяцев, рассрочка 0%, Комсомольская, 49.",
+  "h1": "Магазин техники и электроники в Ханты-Мансийске",
+  "lead": "ЮZ Store на Комсомольской, 49 — это смартфоны, ноутбуки, планшеты, наушники, умные часы, приставки и техника для дома в одном месте. С гарантией, рассрочкой и доставкой по городу в день заказа.",
+  "html": "<div class=\"art-sum\"><b>Коротко</b><ul><li>Новая оригинальная техника, гарантия магазина 12 месяцев.</li><li><a href=\"/rassrochka\">Рассрочка 0%</a>, <a href=\"/trade-in\">trade-in</a>, доставка по городу в день заказа и <a href=\"/dostavka-hmao\">по ХМАО</a>.</li><li>Собственный <a href=\"/remont\">сервис по ремонту</a> — диагностика бесплатно.</li></ul></div><h2>Разделы магазина</h2><div class=\"pg-table-w\"><table class=\"pg-table\"><thead><tr><th>Что ищете</th><th>Раздел</th></tr></thead><tbody><tr><td>Смартфоны Apple</td><td><a href=\"/iphone\">iPhone</a></td></tr><tr><td>Смартфоны на Android</td><td><a href=\"/samsung\">Samsung</a>, <a href=\"/xiaomi\">Xiaomi</a>, <a href=\"/honor\">Honor</a>, <a href=\"/smartfony-android\">все Android</a></td></tr><tr><td>Ноутбуки и планшеты</td><td><a href=\"/macbook\">MacBook</a>, <a href=\"/ipad\">iPad</a></td></tr><tr><td>Наушники</td><td><a href=\"/airpods\">AirPods</a>, <a href=\"/marshall\">Marshall</a>, <a href=\"/naushniki\">все наушники</a></td></tr><tr><td>Умные часы</td><td><a href=\"/apple-watch\">Apple Watch</a>, <a href=\"/garmin\">Garmin</a>, <a href=\"/umnye-chasy\">все часы</a></td></tr><tr><td>Игры</td><td><a href=\"/playstation-5\">PlayStation 5</a>, <a href=\"/nintendo-switch\">Nintendo Switch</a>, <a href=\"/igrovye-pristavki\">все приставки</a></td></tr><tr><td>Фото и видео</td><td><a href=\"/foto-i-video\">экшн-камеры GoPro, DJI, Insta360</a></td></tr><tr><td>Красота и дом</td><td><a href=\"/dyson\">Dyson</a></td></tr><tr><td>Умные очки</td><td><a href=\"/ray-ban-meta\">Ray-Ban Meta</a></td></tr><tr><td>Чехлы, стёкла, зарядки</td><td><a href=\"/aksessuary\">аксессуары</a></td></tr></tbody></table></div><h2>Как купить</h2><ol><li><b>В магазине</b> — приходите на Комсомольскую, 49, посмотрите технику вживую.</li><li><b>На сайте</b> — добавьте товар в корзину или оставьте заявку, менеджер перезвонит в течение 15 минут.</li><li><b>С доставкой</b> — по Ханты-Мансийску привезём в день заказа, в другие города округа отправим.</li></ol><h2>Помощь с выбором</h2><p>В блоге — подробные сравнения: <a href=\"/blog-kakoy-telefon-kupit\">какой телефон купить</a>, <a href=\"/blog-kakoy-samsung-vybrat\">какой Samsung выбрать</a>, <a href=\"/blog-playstation-5-ili-nintendo-switch\">PlayStation 5 или Nintendo Switch</a>, <a href=\"/blog-chto-podarit-na-novyy-god\">что подарить на Новый год</a>.</p><h2>Адрес и часы работы</h2><p>Ханты-Мансийск, ул. Комсомольская, 49. Пн–пт 10:00–20:00, сб–вс 10:00–18:00. Телефон <a href=\"tel:+73467362404\">+7 (3467) 36-24-04</a>. Как добраться — на странице <a href=\"/kontakty\">контакты</a>, отзывы покупателей — на странице <a href=\"/otzyvy\">отзывы</a>.</p>",
+  "cta_t": "Подберём технику под ваш бюджет",
+  "cta_p": "Расскажите, что нужно, — подскажем модель, проверим наличие и посчитаем рассрочку.",
+  "cta_btn": "Задать вопрос",
+  "cta_link": [
+   "/catalog",
+   "Весь каталог"
+  ]
  }
 ]
