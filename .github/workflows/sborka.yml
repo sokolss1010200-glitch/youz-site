@@ -25,6 +25,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      - name: Pillow для уменьшенных копий фото (site/s/)
+        run: python3 -m pip install --user --break-system-packages pillow || python3 -m pip install --user pillow
       - name: Генераторы страниц и блоков
         run: |
           python3 sborka/zagruzchiki/_sobrat-zagruzchiki-seo.py . > /dev/null
