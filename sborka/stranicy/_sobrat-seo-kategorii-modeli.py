@@ -613,6 +613,16 @@ for c_ in CATS + BRANDS + SERIES + ACC_SUBS + ACC_BRAND_PAGES + ACC_DEV_PAGES + 
         seo = seo.replace('<h2>Вопросы и ответы</h2>', '<h2>Ещё с доставкой в Сургут</h2><p>%s</p><h2>Вопросы и ответы</h2>' % ', '.join(
             '<a href="/%s">%s</a>' % (u, esc(t)) for u, t in SUR_LINKS if u != slug), 1)
     i = page.index('<section class="cat-list"'); j = page.index('</section>', page.index('</section>', i) + 1)
+    # Карточки с фото прямо в HTML (до 12 шт.): поисковики видят картинки товаров и могут показать миниатюру в выдаче.
+    # Скрипт сайта при загрузке перерисовывает #cgrid своими карточками, так что посетитель видит обычный каталог.
+    pre = ''.join(
+        '<a class="pre-card" href="/%s" style="display:block;text-align:center;color:inherit;text-decoration:none;padding:12px">'
+        '<img src="%s" alt="%s" width="280" height="280"%s style="width:100%%;max-width:280px;height:auto;aspect-ratio:1;object-fit:contain">'
+        '<span style="display:block;font-weight:600;margin-top:8px">%s</span><span style="display:block">от %s</span></a>' % (
+            p['url'], esc(p['photo']), esc(p['name']), '' if n < 4 else ' loading="lazy"', esc(p['name']), rub(p['min']))
+        for n, p in enumerate([x for x in ms if x.get('url') and x.get('photo')][:12]))
+    if pre:
+        page = page.replace('<div class="grid cgrid" id="cgrid"></div>', '<div class="grid cgrid" id="cgrid">%s</div>' % pre, 1)
     # вставляем после всего блока каталога (до подвала)
     k = page.rfind('</main>')
     page = page[:k] + seo + '\n' + page[k:]
@@ -632,7 +642,7 @@ for c_ in CATS + BRANDS + SERIES + ACC_SUBS + ACC_BRAND_PAGES + ACC_DEV_PAGES + 
         cap('%s в Ханты-Мансийске от %s: %s и другие. Оригинал, гарантия 12 мес, рассрочка до 36 мес, доставка в день заказа. Комсомольская, 49.' % (
         (plural if plural[:1] == 'i' else plural[0].upper() + plural[1:]), rub(mn), ', '.join(p['name'] for p in ms[:3])))
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "name": p['name'], **({"url": "https://youz.store/" + p['url']} if p.get('url') else {})} for i, p in enumerate(ms[:40])]}
+        {"@type": "ListItem", "position": i + 1, "name": p['name'], **({"url": "https://youz.store/" + p['url']} if p.get('url') else {}), **({"image": p['photo']} if p.get('photo') else {})} for i, p in enumerate(ms[:40])]}
     CP.append({'slug': slug, 'kind': 'cat', 'title': title, 'descr': descr, 'page': 'pages/%s.html' % slug,
                'ld': ld_tags([STORE, itemlist, ld_crumbs(cr), ld_faq(faq)])})
 
