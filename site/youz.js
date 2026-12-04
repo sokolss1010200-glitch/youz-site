@@ -6,7 +6,9 @@ const YZB=window.YZ_BASE||'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/you
 /* скорость: content-visibility в youz.css; при переходе по якорю — верстаем всё сразу, чтобы прокрутка попала точно */
 (function(){var h=document.documentElement,off=function(){h.classList.add('cv-off')};if(location.hash)off();
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a&&a.pathname===location.pathname&&a.hash)off()},true);
-  addEventListener('hashchange',off)})();
+  addEventListener('hashchange',off);
+  /* украшающие анимации первого экрана — после первого движения посетителя или через 8 с (youz.css, yz-move) */
+  var mv=function(){h.classList.add('yz-move')};['pointerdown','pointermove','touchstart','wheel','scroll','keydown'].forEach(function(e){addEventListener(e,mv,{once:true,passive:true})});setTimeout(mv,8000)})();
 /* ================= ФОТО =================
    Для Тильды: загрузите файлы из папки photos-web в Тильду,
    скопируйте ссылку https://static.tildacdn.com/... и вставьте в кавычки напротив имени файла.
