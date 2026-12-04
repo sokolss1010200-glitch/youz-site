@@ -479,11 +479,13 @@ q.addEventListener('input',()=>{query=q.value.trim().toLowerCase();if(window.cat
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){const t=document.getElementById('hits')||document.getElementById('catList');if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 
 /* hero price */
-function heroPrice(){if(!document.getElementById('heroP')||typeof P==='undefined'||!P)return;const p=P.find(x=>/^iphone 18 pro$/i.test(x.n));if(!p)return;
+function heroPrice(){if(!HERO_LIVE||!document.getElementById('heroP')||typeof P==='undefined'||!P)return;const p=P.find(x=>/^iphone 18 pro$/i.test(x.n));if(!p)return;
   const sw=document.querySelector('.sw[aria-pressed="true"]'),col=sw?sw.dataset.n:'';
   let vs=Object.entries(p.v).filter(([k,x])=>x.price&&x.stock!=='нет'&&(!col||k.split('|')[2]===col)).map(e=>e[1]);
   if(!vs.length)vs=Object.values(p.v).filter(x=>x.price&&x.stock!=='нет');if(!vs.length)return;
-  document.getElementById('heroP').textContent='от '+rub(Math.min(...vs.map(x=>x.price)));document.getElementById('heroM').textContent='от '+rub(Math.min(...vs.map(x=>x.card||x.price))/MONTHS_DEF)+'/мес'}
+  setHero('heroP','от '+rub(Math.min(...vs.map(x=>x.price))));setHero('heroM','от '+rub(Math.min(...vs.map(x=>x.card||x.price))/MONTHS_DEF)+'/мес')}
+/* цифры на первом экране меняем, только если они правда другие (пробелы не в счёт) — иначе цена «прыгает» при загрузке */
+function setHero(id,t){const e=document.getElementById(id);if(e&&e.textContent.replace(/\s/g,'')!==t.replace(/\s/g,''))e.textContent=t}
 
 /* главная: цены «от» в плитках каталога, модели в «iPhone под ваш бюджет», цена iPhone Duo во втором слайде */
 function homeExtras(){
@@ -1026,7 +1028,8 @@ ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характерист�
 document.querySelectorAll('a[href="/#duo"],a[href="#duo"]').forEach(a=>{if(!document.getElementById('duo')||a.closest('footer'))a.href='/iphone-duo'});
 if(location.pathname==='/'&&location.hash==='#duo'&&!document.getElementById('duo'))location.replace('/iphone-duo');
 function applyData(){applySettings();buildProducts();render();heroPrice();homeExtras();renderPromos();if(typeof fillTradein==='function')fillTradein();renderMega();if(window.renderCatalog)renderCatalog();if(window.renderModel)renderModel()}
-applyData();hideTildaForm();addEventListener('load',hideTildaForm);
+/* первый показ — по ценам, сохранённым в браузере; цену на первом экране не трогаем: она уже вписана в страницу при сборке */
+var HERO_LIVE=false;applyData();HERO_LIVE=true;hideTildaForm();addEventListener('load',hideTildaForm);
 loadSheets();
 
 function initDuoFold(){if(!document.getElementById('duoScroll')||window.yzDuoFold)return;window.yzDuoFold=1;
