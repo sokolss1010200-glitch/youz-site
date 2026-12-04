@@ -242,7 +242,9 @@ document.querySelectorAll('.sw').forEach(b=>b.addEventListener('click',()=>{
   if(typeof heroPrice==='function')heroPrice();
 }));
 function heroPhoto(n){const u=PHOTOS.hero[n];const fl=tilt.querySelector('.float');let im=tilt.querySelector('.hero-img');
-  if(u){fl.hidden=true;if(!im){im=document.createElement('img');im.className='hero-img';tilt.prepend(im)}im.src=u;im.alt='iPhone 18 Pro, '+n;im.hidden=false}
+  if(u){fl.hidden=true;if(!im){im=document.createElement('img');im.className='hero-img';tilt.prepend(im)}
+    /* то же фото уже стоит (из HTML) — не трогаем: повторное присвоение src браузер считает новой отрисовкой и LCP растёт на ~2 с */
+    if(im.src!==new URL(u,location.href).href){im.src=u;im.alt='iPhone 18 Pro, '+n}im.hidden=false}
   else{fl.hidden=false;if(im)im.hidden=true}}
 /* tilt */
 const stage=document.getElementById('stage'), tilt=document.getElementById('tilt');
