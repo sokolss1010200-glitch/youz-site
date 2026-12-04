@@ -52,8 +52,12 @@ RewriteRule ^([a-z0-9-]+)$ /$1.html [L]
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
-  <FilesMatch "\.(webp|png|jpg|jpeg|svg|ico|woff2?)$">
+  <FilesMatch "\.(webp|png|jpg|jpeg|svg|ico)$">
     Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # шрифты не меняются, youz.js подключается с ?v=<хеш> — кешируем на год
+  <FilesMatch "\.(woff2?|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
 <IfModule mod_deflate.c>
