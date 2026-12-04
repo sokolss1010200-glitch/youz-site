@@ -69,9 +69,13 @@ for f in sorted((HERE / 'seo').glob('*.txt')):
         skipped.append(slug); continue
     page2 = BODY_RE.sub(lambda m: m.group(1) + body + m.group(3), page, count=1)
     if slug in SEO:
-        og = re.search(r'<meta property="og:image" content="([^"]+)"', page if slug not in new else (SITE / 'index.html').read_text(encoding='utf-8'))
-        page2 = HEAD_RE.sub(lambda m: m.group(1) + meta_block(slug, SEO[slug]['title'], SEO[slug]['descr'],
-                                                              og.group(1) if og else None) + m.group(3), page2, count=1)
+        og = re.search(r'<meta property="og:image" content="([^"]+)"', (SITE / 'index.html').read_text(encoding='utf-8'))
+        og = og.group(1) if og else None
+        # картинка для соцсетей и поисковиков — фото товара этой страницы (из разметки Product / ItemList), иначе общая
+        im = re.search(r'"@type": "(?:Product|ItemList)".*?"image": "(https://[^"]+)"', body, re.S)
+        if im:
+            og = im.group(1)
+        page2 = HEAD_RE.sub(lambda m: m.group(1) + meta_block(slug, SEO[slug]['title'], SEO[slug]['descr'], og) + m.group(3), page2, count=1)
     norm = lambda t: re.sub(r'[0-9a-f]{7,40}', '', re.sub(r'\s+', ' ', t))  # без хешей коммитов и переносов
     if slug in new or FULL or norm(page2) != norm(page):
         out.write_text(page2, encoding='utf-8')
