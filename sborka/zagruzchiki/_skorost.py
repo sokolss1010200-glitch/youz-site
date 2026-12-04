@@ -8,6 +8,8 @@
 import hashlib, json, pathlib, re
 
 BOX = 500  # максимальная сторона уменьшенной копии
+# ширина главного фото на экране: телефон — высота 290 px (≈241 px в ширину; ставим 236, чтобы при плотности 1,75 бралась копия 415w), компьютер — до 540 px в высоту (≈448 px)
+HERO_SIZES = '(max-width: 960px) 236px, 448px'
 
 class Skorost:
     def __init__(self, repo, site, local):
@@ -62,6 +64,21 @@ class Skorost:
         idx_p.write_text(json.dumps(idx, ensure_ascii=False, indent=0, sort_keys=True))
         return {n for n in idx if (out / n).exists()}
 
+    def _srcset(self, u):
+        """srcset «миниатюра 500w, оригинал Nw» для локального фото /t/…; None, если нет миниатюры или Pillow."""
+        m = re.match(r'(?:https://youz\.store)?/t/([\w.-]+\.webp)$', u)
+        if not m or 't-' + m.group(1) not in self.thumbs:
+            return None
+        try:
+            from PIL import Image
+            w0 = Image.open(self.site / 't' / m.group(1)).size[0]
+            w1 = Image.open(self.site / 's' / ('t-' + m.group(1))).size[0]
+        except Exception:
+            return None
+        if w1 >= w0:
+            return None
+        return '/s/t-%s %dw, /t/%s %dw' % (m.group(1), w1, m.group(1), w0)
+
     def _thumb(self, u):
         m = re.search(r'/img/([\w.-]+\.webp)$', u) if 'jsdelivr.net/gh/' in u else None
         if m and m.group(1) in self.thumbs:
@@ -93,11 +110,19 @@ class Skorost:
             t = s and self._thumb(s.group(1))
             return tag.replace(s.group(0), 'src="%s"' % t) if t else tag
         page = re.sub(r'<img\b[^>]*>', img, page)
-        # 4) шапка: шрифты, стили, предзагрузка главного фото
-        hero = re.search(r'<img\b[^>]*fetchpriority="high"[^>]*>', page)
-        hero = hero and re.search(r'src="([^"]+)"', hero.group(0))
-        block = ('<!--yz-speed-->\n<link rel="preload" href="/fonts/onest-8faa2f.woff2" as="font" type="font/woff2" crossorigin>\n'
-                 + ('<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % hero.group(1) if hero else '')
+        # 4) главное фото первого экрана: телефонам — уменьшенная копия (srcset), и её же грузим заранее (preload).
+        #    Шрифт заранее не грузим: на медленной сети он отбирал канал у фото (LCP).
+        pre = ''
+        hm = re.search(r'<img\b[^>]*fetchpriority="high"[^>]*>', page)
+        if hm:
+            tag = hm.group(0)
+            src = re.search(r'src="([^"]+)"', tag).group(1)
+            ss = self._srcset(src)
+            if ss and 'srcset=' not in tag:
+                page = page.replace(tag, tag.replace('<img ', '<img srcset="%s" sizes="%s" ' % (ss, HERO_SIZES), 1), 1)
+            pre = ('<link rel="preload" as="image" imagesrcset="%s" imagesizes="%s" fetchpriority="high">\n' % (ss, HERO_SIZES) if ss
+                   else '<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % src)
+        block = ('<!--yz-speed-->\n' + pre
                  + '<style id="yz-fonts">%s</style>\n<style id="yz-css0">\n%s\n</style>\n<!--/yz-speed-->\n' % (self.fonts, self.css))
         page = re.sub(r'<!--yz-speed-->.*?<!--/yz-speed-->\n', '', page, flags=re.S)
         return page.replace('</head>', block + '</head>', 1)
