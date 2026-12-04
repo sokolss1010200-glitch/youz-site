@@ -113,20 +113,61 @@ if FEED.exists():
     print('фид: предложений', feed.count('<offer '), '| ссылок на /model осталось', feed.count('youz.store/model?'))
 
     # тот же каталог для Google Merchant Center (формат RSS 2.0 + g:) — https://youz.store/google-feed.xml
+    # Картинки — копии на нашем домене (site/g/): jsDelivr иногда отвечает Google ошибкой, и товар отклоняют.
+    # Вместо уменьшенных копий с Тильды (yz-aNNN) — оригиналы в высоком разрешении (img/yz-hNNN); узкие фото — квадратная копия img/<имя>-sq.webp.
     gx = lambda s: html.escape(html.unescape(s or ''), quote=False)
+    import shutil
+    from urllib.parse import urlparse, parse_qs, unquote
+    GDIR = SITE / 'g'; GDIR.mkdir(exist_ok=True)
+    def gimg(u):
+        u = html.unescape(u or '')
+        src = None
+        m = re.search(r'yz-a(\d{3})\.webp', u)
+        if m and (REPO / 'img' / ('yz-h%s.webp' % m.group(1))).exists():
+            src = REPO / 'img' / ('yz-h%s.webp' % m.group(1))
+        m = re.search(r'jsdelivr\.net/gh/[^/]+/[^@]+@[^/]+/(img/[^?#]+)', u)
+        if not src and m and (REPO / m.group(1)).exists():
+            src = REPO / m.group(1)
+        if not src and u.startswith('https://youz.store/t/') and (SITE / u[len('https://youz.store/'):]).exists():
+            src = SITE / u[len('https://youz.store/'):]
+        if not src:
+            return u
+        sq = src.with_name(src.stem + '-sq' + src.suffix)
+        if (REPO / 'img' / sq.name).exists():
+            src = REPO / 'img' / sq.name
+        out = GDIR / src.name
+        if not out.exists() or out.stat().st_size != src.stat().st_size:
+            shutil.copyfile(src, out)
+        return 'https://youz.store/g/' + src.name
+    GCAT = {'iPhone': '267', 'Samsung': '267', 'Android': '267', 'iPad': '4745'}
+    cats = dict(re.findall(r'<category id="(\d+)">([^<]+)</category>', feed))
     items = []
     for o in re.finditer(r'<offer id="([^"]+)" available="([^"]+)">(.*?)</offer>', feed, re.S):
         oid, av, body = o.groups()
         g = lambda tag: (re.search(r'<%s>(.*?)</%s>' % (tag, tag), body, re.S) or [None, ''])[1]
         if not g('price') or not g('picture'):
             continue
+        name, cat, url = html.unescape(g('name')), cats.get(g('categoryId'), ''), html.unescape(g('url'))
+        q = parse_qs(urlparse(url).query)
+        extra = ''
+        gc = GCAT.get(cat)
+        if gc and re.search(r'\b(tab|pad|watch|buds|fit|ring)\b', name, re.I) and cat != 'iPad':
+            gc = None  # планшеты/часы/наушники Samsung — не телефоны
+        if gc:
+            extra += '<g:google_product_category>%s</g:google_product_category>\n' % gc
+        if q.get('c'):
+            extra += '<g:color>%s</g:color>\n' % gx(q['c'][0])
+        if q.get('mem') and re.search(r'[ГТ]Б', q['mem'][0]):
+            extra += ('<g:product_detail><g:section_name>Память</g:section_name><g:attribute_name>Объём памяти</g:attribute_name>'
+                      '<g:attribute_value>%s</g:attribute_value></g:product_detail>\n') % gx(q['mem'][0])
+        if q and urlparse(url).path.strip('/') and urlparse(url).path.strip('/') != 'model':
+            extra += '<g:item_group_id>%s</g:item_group_id>\n' % gx(urlparse(url).path.strip('/'))
         items.append('<item>\n<g:id>%s</g:id>\n<g:title>%s</g:title>\n<g:description>%s</g:description>\n'
                      '<g:link>%s</g:link>\n<g:image_link>%s</g:image_link>\n<g:price>%s RUB</g:price>\n'
                      '<g:availability>%s</g:availability>\n<g:condition>new</g:condition>\n<g:brand>%s</g:brand>\n'
-                     '<g:identifier_exists>no</g:identifier_exists>\n<g:product_type>%s</g:product_type>\n</item>' % (
-                         oid, gx(g('name'))[:150], gx(g('description'))[:5000], gx(g('url')), gx(g('picture')), g('price'),
-                         'in_stock' if av == 'true' else 'out_of_stock', gx(g('vendor')) or 'ЮZ Store',
-                         gx(dict(re.findall(r'<category id="(\d+)">([^<]+)</category>', feed)).get(g('categoryId'), ''))))
+                     '<g:identifier_exists>no</g:identifier_exists>\n<g:product_type>%s</g:product_type>\n%s</item>' % (
+                         oid, gx(g('name'))[:150], gx(g('description'))[:5000], gx(g('url')), gx(gimg(g('picture'))), g('price'),
+                         'in_stock' if av == 'true' else 'out_of_stock', gx(g('vendor')) or 'ЮZ Store', gx(cat), extra))
     gfeed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n<channel>\n'
              '<title>ЮZ Store</title>\n<link>https://youz.store</link>\n<description>Магазин техники ЮZ, Ханты-Мансийск</description>\n'
              + '\n'.join(items) + '\n</channel>\n</rss>\n')
