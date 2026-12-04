@@ -52,6 +52,31 @@ try{{sessionStorage.setItem(K,JSON.stringify({{r:t,t:Date.now()}}))}}catch(e){{}
 
 OUT.mkdir(exist_ok=True)
 import json
+# Цена на первом экране главной (iPhone 18 Pro, цвет Burgundy — он выбран по умолчанию) вписывается прямо в main.html
+# из свежего прайса, чтобы при загрузке не мелькали старые цифры (раньше там стояла 115 990 с 19.11, потом сайт её менял).
+def hero_price():
+    import csv, re
+    f, m = SRC / 'data' / 'products.csv', SRC / 'main.html'
+    if not f.exists() or not m.exists():
+        return
+    rows = [r for r in csv.DictReader(open(f, encoding='utf-8')) if r.get('Модель', '').strip().lower() == 'iphone 18 pro'
+            and (r.get('Наличие') or 'да').strip().lower() != 'нет' and (r.get('Цена') or '').strip()]
+    num = lambda v: int(re.sub(r'[^0-9]', '', v or '') or 0)
+    vs = [r for r in rows if r.get('Цвет', '').strip() == 'Burgundy'] or rows
+    vs = [r for r in vs if num(r['Цена'])]
+    if not vs:
+        return
+    rub = lambda n: f'{round(n):,}'.replace(',', '\u00a0') + '\u00a0₽'
+    p = min(num(r['Цена']) for r in vs)
+    c = min(num(r.get('Цена по карте')) or num(r['Цена']) for r in vs)
+    t = m.read_text(encoding='utf-8')
+    t2 = re.sub(r'(id="heroP">)[^<]*', lambda x: x.group(1) + 'от ' + rub(p), t)
+    t2 = re.sub(r'(id="heroM">)[^<]*', lambda x: x.group(1) + 'от ' + rub(c / 36) + '/мес', t2)
+    if t2 != t:
+        m.write_text(t2, encoding='utf-8')
+
+hero_price()
+
 OPIS = json.loads((HERE / 'model-opisaniya.json').read_text(encoding='utf-8'))
 def hs(t):
     h = 0
