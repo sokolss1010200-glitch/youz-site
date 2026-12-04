@@ -388,10 +388,13 @@ const badgeCls=b=>/нов/i.test(b)?'n':/пред|заказ/i.test(b)?'s':/уц
 const stockTxt=(s,ex)=>!ex?['wait','Под заказ 1–3 дня']:s==='да'?['','В наличии']:s==='предзаказ'?['wait','Предзаказ']:s==='под заказ'?['wait','Под заказ 1–3 дня']:['no','Нет в наличии'];
 function shortName(p){return p.n.replace(/^(Samsung Galaxy|Google Pixel|Apple Watch|Стайлер Dyson|Фен Dyson|Выпрямитель Dyson|Ray-Ban Meta|LEGO)\s*/i,'')||p.n}
 /* фото цвета; если у цвета нет фото — фото этой же модели в другом цвете; нарисованных заглушек нет */
+/* уменьшенные копии фото для карточек (site/s/, до 500 px) — только на youz.store; если копии нет, onerror вернёт полное фото */
+function thumb(u){if(!/(^|\.)youz\.store$/.test(location.hostname))return u;let m=/jsdelivr\.net\/gh\/.*\/img\/([\w.-]+\.webp)$/.exec(u);if(m)return '/s/'+m[1];
+  m=/^(?:https:\/\/youz\.store)?\/t\/([\w.-]+\.webp)$/.exec(u);return m?'/s/t-'+m[1]:u}
 function photoAny(p,c){return photoOf(c)||((p.cols||[]).map(photoOf).find(Boolean))||''}
 function art(p,c){
   const ph=photoAny(p,c);
-  if(ph)return `<img class="pimg" src="${htm(ph)}" alt="${htm(p.n)}, ${htm(c.name)}" loading="lazy" decoding="async">`;
+  if(ph){const s=thumb(ph);return `<img class="pimg" src="${htm(s)}"${s!==ph?` data-full="${htm(ph)}" onerror="if(this.dataset.full){this.src=this.dataset.full;this.removeAttribute('data-full')}"`:''} alt="${htm(p.n)}, ${htm(c.name)}" loading="lazy" decoding="async">`}
   return '';
   if(p.art==='ip')return `<div class="iphone" style="--pc:${htm(c.hex)}"><div class="plateau"><i class="lens l1"></i><i class="lens l2"></i><i class="lens l3"></i><i class="flash"></i><i class="mic"></i></div></div>`;
   if(p.art==='duo'){const dark=/night|чёрн|черн/i.test(c.name);return `<div class="duo-mini" style="--c1:${dark?'#1C2233':'#EEECE6'};--c2:${dark?'#2C3550':'#D6D3CB'};--c3:${dark?'#11151F':'#BDB9AF'}"><i></i><i></i></div>`}
