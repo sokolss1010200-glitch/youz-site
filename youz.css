@@ -1263,3 +1263,8 @@ body:has(.lm:not([hidden])) .yzc,body:has(.mega:not([hidden])) .yzc{visibility:h
 .cm2-c,.cm2-m{transition:none}
 body.mega-open main *,body.mega-open main *::before,body.mega-open main *::after,body.mega-open .ticker *{animation-play-state:paused!important;transition:none!important}
 .mega-panel{contain:layout paint}
+
+/* Скорость (PageSpeed, 04.12.2026): блоки ниже первого экрана браузер не верстает и не рисует, пока до них не докрутили.
+   contain-intrinsic-size «auto» запоминает настоящую высоту после первого показа — прокрутка и якоря не прыгают.
+   Переход по якорю (#tradein и т.п.) включает класс cv-off у <html> — всё верстается сразу, и прокрутка попадает точно (youz.js). */
+html:not(.cv-off) #hits,html:not(.cv-off) #budget,html:not(.cv-off) #tradein,html:not(.cv-off) #reviews,html:not(.cv-off) #repair,html:not(.cv-off) #faq,html:not(.cv-off) #tg,html:not(.cv-off) #contacts,html:not(.cv-off) footer{content-visibility:auto;contain-intrinsic-size:auto 900px}

@@ -3,6 +3,10 @@
 (function(){
 /* База файлов: загрузчик задаёт window.YZ_BASE (jsDelivr по коммиту); без него — @main */
 const YZB=window.YZ_BASE||'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/';
+/* скорость: content-visibility в youz.css; при переходе по якорю — верстаем всё сразу, чтобы прокрутка попала точно */
+(function(){var h=document.documentElement,off=function(){h.classList.add('cv-off')};if(location.hash)off();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a&&a.pathname===location.pathname&&a.hash)off()},true);
+  addEventListener('hashchange',off)})();
 /* ================= ФОТО =================
    Для Тильды: загрузите файлы из папки photos-web в Тильду,
    скопируйте ссылку https://static.tildacdn.com/... и вставьте в кавычки напротив имени файла.
