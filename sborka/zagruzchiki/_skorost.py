@@ -110,6 +110,11 @@ class Skorost:
             t = s and self._thumb(s.group(1))
             return tag.replace(s.group(0), 'src="%s"' % t) if t else tag
         page = re.sub(r'<img\b[^>]*>', img, page)
+        # 3б) Метрика: запуск после полной загрузки страницы + 1,5 с (раньше — через 2 с после разбора HTML,
+        #     и на медленном мобильном её tag.js 70 КБ делил канал с главным фото). Визиты и Вебвизор считаются как раньше.
+        page = re.sub(r'(<!-- Yandex\.Metrika counter \d+ -->\n<script>)setTimeout\(function\(\)\{(.*?)\},2000\);(</script>)',
+                      lambda m: m.group(1) + "(function(f){function g(){setTimeout(f,1500)}if(document.readyState==='complete')g();else addEventListener('load',g)})(function(){"
+                      + m.group(2) + '});' + m.group(3), page, count=1, flags=re.S)
         # 4) главное фото первого экрана: телефонам — уменьшенная копия (srcset), и её же грузим заранее (preload).
         #    Шрифт заранее не грузим: на медленной сети он отбирал канал у фото (LCP).
         pre = ''
