@@ -8,7 +8,7 @@ const YZB=window.YZ_BASE||'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/you
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a&&a.pathname===location.pathname&&a.hash)off()},true);
   addEventListener('hashchange',off);
   /* украшающие анимации первого экрана — после первого движения посетителя или через 8 с (youz.css, yz-move) */
-  var mv=function(){h.classList.add('yz-move')};['pointerdown','pointermove','touchstart','wheel','scroll','keydown'].forEach(function(e){addEventListener(e,mv,{once:true,passive:true})});setTimeout(mv,8000)})();
+  var mv=function(){if(h.classList.contains('yz-move'))return;h.classList.add('yz-move');dispatchEvent(new Event('yz-move'))};['pointerdown','pointermove','touchstart','wheel','scroll','keydown'].forEach(function(e){addEventListener(e,mv,{once:true,passive:true})});setTimeout(mv,8000)})();
 /* ================= ФОТО =================
    Для Тильды: загрузите файлы из папки photos-web в Тильду,
    скопируйте ссылку https://static.tildacdn.com/... и вставьте в кавычки напротив имени файла.
@@ -533,7 +533,8 @@ function homeExtras(){
   document.addEventListener('visibilitychange',restart);
   box.querySelectorAll('.dsw').forEach(b=>b.addEventListener('click',()=>{box.querySelectorAll('.dsw').forEach(x=>x.setAttribute('aria-pressed',x===b));
     box.querySelector('.duo-hero-img').src=b.dataset.img;box.querySelector('.dsw-name b').textContent=b.dataset.n}));
-  restart()})();
+  /* автосмена слайдов — с первого движения посетителя (или через 8 с): пока страница грузится, первый экран не меняется */
+  if(document.documentElement.classList.contains('yz-move'))restart();else addEventListener('yz-move',restart,{once:true})})();
 
 /* promos */
 const pbar=document.getElementById('pbar'), psec=document.getElementById('promos'), pgrid=document.getElementById('promosGrid');
@@ -1088,7 +1089,7 @@ initDuoFold();
 const els=[...document.querySelectorAll('.rv-in')];
 if(!reduce && 'IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  els.forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.add('shown');else io.observe(el)});
+  els.forEach(el=>io.observe(el)); /* без getBoundingClientRect: не заставляем браузер пересчитывать раскладку при загрузке */
 }else els.forEach(el=>el.classList.add('shown'));
 
 /* stylised map */
@@ -1118,7 +1119,7 @@ try{drawMap();addEventListener('resize',()=>{clearTimeout(drawMap.t);drawMap.t=s
       nav.innerHTML='<button type="button" aria-label="Предыдущие отзывы">←</button><button type="button" aria-label="Следующие отзывы">→</button>';
       const [pv,nx]=nav.querySelectorAll('button');const step=()=>Math.max(260,rq.clientWidth*.8);
       pv.onclick=()=>rq.scrollBy({left:-step(),behavior:reduce?'auto':'smooth'});nx.onclick=()=>rq.scrollBy({left:step(),behavior:reduce?'auto':'smooth'});
-      const upd=()=>{pv.disabled=rq.scrollLeft<4;nx.disabled=rq.scrollLeft+rq.clientWidth>=rq.scrollWidth-4};rq.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+      const upd=()=>{pv.disabled=rq.scrollLeft<4;nx.disabled=rq.scrollLeft+rq.clientWidth>=rq.scrollWidth-4};rq.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);pv.disabled=true;
       head.appendChild(nav)}}
   /* C8: «Популярные запросы» на главной свёрнуты, ссылки остаются в разметке */
   const pl=document.querySelector('.popq .popq-l');
