@@ -184,6 +184,11 @@ const IMG = {
 /* Фото Apple в высоком разрешении (оригиналы с сервера Apple, до 1100 px, img/yz-hNNN.webp).
    Заменяют уменьшенные копии yz-aNNN с Тильды (270–800 px), которые на больших карточках выглядели мыльно. */
 const HI=n=>YZB+'img/yz-h'+n+'.webp';
+/* Если картинка с jsDelivr не загрузилась (после нового коммита CDN тянет файлы заново, и первый запрос иногда срывается) —
+   пробуем ещё раз: сначала зеркало fastly.jsdelivr.net, потом ту же картинку из ветки main. Иначе вместо фото остаётся подпись. */
+addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG')return;const s=i.currentSrc||i.src,t=+(i.dataset.yzRetry||0);
+  if(t>=2||!/jsdelivr\.net\/gh\//.test(s))return;i.dataset.yzRetry=t+1;i.removeAttribute('srcset');
+  setTimeout(()=>{i.src=t===0?s.replace('//cdn.jsdelivr.net/','//fastly.jsdelivr.net/'):s.replace('//fastly.jsdelivr.net/','//cdn.jsdelivr.net/').replace(/@[0-9a-f]{7,40}\//,'@main/')},400)},true);
 for(let i=1;i<=96;i++){const n=String(i).padStart(3,'0');IMG['yz-a'+n]=HI(n)}
 const PHOTOS = {
   hero: { "Burgundy":IMG["iphone-18-pro-burgundy"], "Glacier":IMG["iphone-18-pro-glacier"], "Silver":IMG["iphone-18-pro-silver"], "Black":IMG["iphone-18-pro-black"] },
