@@ -45,6 +45,9 @@ def meta_block(slug, title, descr, og_image=None):
         m += f'<meta property="og:image" content="{og_image}" /> '
     return m + f'<link rel="canonical" href="{url}">'
 
+sys.path.insert(0, str(HERE))
+from _skorost import Skorost
+SK = Skorost(REPO, SITE, local)  # шрифты, стили и youz.js со своего домена, миниатюры фото — см. _skorost.py
 TEMPLATE = (SITE / 'iphone-18-pro.html').read_text(encoding='utf-8')
 HEAD_RE = re.compile(r'(<meta name="viewport"[^>]*>\n)(.*?)(\n<meta name="format-detection")', re.S)
 BODY_RE = re.compile(r'(<body>\n)(.*?)(\n<!-- Yandex\.Metrika)', re.S)
@@ -76,8 +79,9 @@ for f in sorted((HERE / 'seo').glob('*.txt')):
         if im:
             og = im.group(1)
         page2 = HEAD_RE.sub(lambda m: m.group(1) + meta_block(slug, SEO[slug]['title'], SEO[slug]['descr'], og) + m.group(3), page2, count=1)
+    page2 = SK.page(page2)
     norm = lambda t: re.sub(r'[0-9a-f]{7,40}', '', re.sub(r'\s+', ' ', t))  # без хешей коммитов и переносов
-    if slug in new or FULL or norm(page2) != norm(page):
+    if slug in new or FULL or norm(page2) != norm(page) or ('youz.js?v=%s"' % SK.jsv) not in page:
         out.write_text(page2, encoding='utf-8')
         changed.append(slug)
 

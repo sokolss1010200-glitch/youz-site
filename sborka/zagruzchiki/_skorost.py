@@ -1,0 +1,103 @@
+# Ускорение страниц youz.store (PageSpeed). Вызывается из _sobrat-sait.py для каждой страницы.
+#   - шрифты Onest/Unbounded лежат у нас (site/fonts/), без запросов к Google Fonts;
+#   - youz.css встраивается в <head> (нет запроса, блокирующего отрисовку);
+#   - youz.js отдаётся с нашего домена (site/youz.js?v=<хеш>), без запроса к GitHub API и повторной загрузки стилей;
+#   - картинки tildacdn в youz.js заменяются на локальные /t/…;
+#   - для фото в карточках и плитках — уменьшенные копии site/s/ (до 500 px), большие остаются для страниц товара;
+#   - главное фото первого экрана (fetchpriority="high") загружается заранее (preload).
+import hashlib, json, pathlib, re
+
+BOX = 500  # максимальная сторона уменьшенной копии
+
+class Skorost:
+    def __init__(self, repo, site, local):
+        self.repo, self.site = repo, site
+        self.fonts = (site / 'fonts' / 'fonts.css').read_text(encoding='utf-8').strip()
+        css = (repo / 'youz.css').read_text(encoding='utf-8')
+        css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
+        self.css = re.sub(r'\n\s*', '\n', css).strip().replace('</', '<\\/')
+        js = (repo / 'youz.js').read_text(encoding='utf-8')
+        js = re.sub(r'https://static\.tildacdn\.(?:com|net)/[^"\'\s)<>]+', lambda m: self._loc(local, m.group(0)), js)
+        self.jsv = hashlib.md5(js.encode()).hexdigest()[:10]
+        p = site / 'youz.js'
+        if not p.exists() or p.read_text(encoding='utf-8') != js:
+            p.write_text(js, encoding='utf-8')
+        self.thumbs = self._miniatury()
+
+    @staticmethod
+    def _loc(local, u):
+        try:
+            return local(u)
+        except Exception:
+            return u
+
+    def _miniatury(self):
+        out = self.site / 's'
+        out.mkdir(exist_ok=True)
+        idx_p = out / 'index.json'
+        idx = json.loads(idx_p.read_text()) if idx_p.exists() else {}
+        try:
+            from PIL import Image
+        except Exception:
+            Image = None
+        src = [(p, p.name) for p in sorted((self.repo / 'img').glob('*.webp'))]
+        src += [(p, 't-' + p.name) for p in sorted((self.site / 't').glob('*.webp'))]
+        for p, name in src:
+            h = hashlib.md5(p.read_bytes()).hexdigest()[:10]
+            dst = out / name
+            if idx.get(name) == h and dst.exists():
+                continue
+            if Image is None:
+                continue
+            try:
+                im = Image.open(p)
+                if max(im.size) <= BOX:
+                    dst.write_bytes(p.read_bytes())
+                else:
+                    im.thumbnail((BOX, BOX), Image.LANCZOS)
+                    im.save(dst, 'WEBP', quality=78, method=4)
+                idx[name] = h
+            except Exception as e:
+                print('миниатюра не сделана', name, e)
+        idx_p.write_text(json.dumps(idx, ensure_ascii=False, indent=0, sort_keys=True))
+        return {n for n in idx if (out / n).exists()}
+
+    def _thumb(self, u):
+        m = re.search(r'/img/([\w.-]+\.webp)$', u) if 'jsdelivr.net/gh/' in u else None
+        if m and m.group(1) in self.thumbs:
+            return '/s/' + m.group(1)
+        m = re.match(r'(?:https://youz\.store)?/t/([\w.-]+\.webp)$', u)
+        if m and 't-' + m.group(1) in self.thumbs:
+            return '/s/t-' + m.group(1)
+        return None
+
+    def page(self, page):
+        # 1) убрать из тела шрифты Google, preconnect и внешний youz.css
+        page = re.sub(r'<link rel="preconnect" href="https://(?:fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net)"[^>]*>\n?', '', page)
+        page = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/[^"]*">\n?', '', page)
+        page = re.sub(r'<link id="yz-css0" rel="stylesheet" href="[^"]*">\n?', '', page)
+        # 2) загрузчик → прямое подключение youz.js с нашего домена
+        def loader(m):
+            model, repo, sha = m.group(1), m.group(2), m.group(3)
+            return ('<script>%swindow.YZ_BASE=\'https://cdn.jsdelivr.net/gh/%s@%s/\';</script>\n'
+                    '<script src="/youz.js?v=%s" defer></script>' % (model, repo, sha, self.jsv))
+        page = re.sub(r"<script>\n\(function\(\)\{(.*?)var R='([^']+)',P='[^']*',K='yz-ref',S='([0-9a-f]{40})'.*?\n\}\)\(\);\n</script>",
+                      loader, page, count=1, flags=re.S)
+        page = re.sub(r'<script src="/youz\.js\?v=[0-9a-f]+" defer>', '<script src="/youz.js?v=%s" defer>' % self.jsv, page)
+        # 3) уменьшенные копии для ленивых картинок (карточки, плитки)
+        def img(m):
+            tag = m.group(0)
+            if 'loading="lazy"' not in tag:
+                return tag
+            s = re.search(r'src="([^"]+)"', tag)
+            t = s and self._thumb(s.group(1))
+            return tag.replace(s.group(0), 'src="%s"' % t) if t else tag
+        page = re.sub(r'<img\b[^>]*>', img, page)
+        # 4) шапка: шрифты, стили, предзагрузка главного фото
+        hero = re.search(r'<img\b[^>]*fetchpriority="high"[^>]*>', page)
+        hero = hero and re.search(r'src="([^"]+)"', hero.group(0))
+        block = ('<!--yz-speed-->\n<link rel="preload" href="/fonts/onest-8faa2f.woff2" as="font" type="font/woff2" crossorigin>\n'
+                 + ('<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % hero.group(1) if hero else '')
+                 + '<style id="yz-fonts">%s</style>\n<style id="yz-css0">\n%s\n</style>\n<!--/yz-speed-->\n' % (self.fonts, self.css))
+        page = re.sub(r'<!--yz-speed-->.*?<!--/yz-speed-->\n', '', page, flags=re.S)
+        return page.replace('</head>', block + '</head>', 1)
