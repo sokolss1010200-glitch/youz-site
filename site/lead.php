@@ -19,6 +19,12 @@ if (strlen(preg_replace('/\D/', '', $phone)) < 10) { http_response_code(400); ec
 
 // не больше 10 заявок в час с одного адреса
 $ip = $_SERVER['REMOTE_ADDR'] ?? '';
+// на reg.ru запросы приходят через nginx: если видим внутренний адрес — берём адрес посетителя из заголовка nginx,
+// иначе все посетители делили бы один лимит «10 заявок в час»
+if (!filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE)) {
+    $fwd = trim(explode(',', $_SERVER['HTTP_X_REAL_IP'] ?? ($_SERVER['HTTP_X_FORWARDED_FOR'] ?? ''))[0]);
+    if (filter_var($fwd, FILTER_VALIDATE_IP)) $ip = $fwd;
+}
 $dir = dirname(__DIR__) . '/lead-data';
 @mkdir($dir, 0700, true);
 $rl = $dir . '/rl-' . md5($ip) . '.txt';
@@ -91,4 +97,4 @@ if (!empty($cfg['email'])) {
 }
 // ошибки отправки — в журнал (без токенов)
 if (!$sent) file_put_contents($dir . '/errors.log', date('d.m.Y H:i') . ' ' . json_encode($diag, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND);
-echo json_encode(['ok' => true, 'sent' => $sent] + (!empty($d['diag']) ? ['diag' => $diag] : []), JSON_UNESCAPED_UNICODE);
+echo json_encode(['ok' => true, 'sent' => $sent], JSON_UNESCAPED_UNICODE);   // подробности ошибок — только в errors.log

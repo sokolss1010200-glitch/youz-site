@@ -5,6 +5,9 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
+# служебные файлы заливки (список файлов сайта) и любые скрытые файлы — не отдавать в интернет
+RewriteRule (^|/)\.(ftp-deploy|git|env|ht) - [F,L]
+
 # https и без www. На reg.ru запросы приходят через nginx, поэтому схему берём из X-Forwarded-Proto
 # (без заголовка не перенаправляем, чтобы не было бесконечной переадресации)
 RewriteCond %{HTTP:X-Forwarded-Proto} =http [OR]
@@ -39,6 +42,13 @@ RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^([a-z0-9-]+)$ /$1.html [L]
 
 <IfModule mod_headers.c>
+  # защита: браузер не угадывает тип файлов, сайт нельзя встроить в чужую страницу (кроме Вебвизора Метрики),
+  # только https на год, лишние разрешения браузера выключены
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Content-Security-Policy "frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://metrica.yandex.com.tr https://webvisor.com https://*.webvisor.com"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
