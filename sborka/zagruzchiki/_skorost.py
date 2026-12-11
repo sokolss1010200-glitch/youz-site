@@ -127,7 +127,12 @@ class Skorost:
                 page = page.replace(tag, tag.replace('<img ', '<img srcset="%s" sizes="%s" ' % (ss, HERO_SIZES), 1), 1)
             pre = ('<link rel="preload" as="image" imagesrcset="%s" imagesizes="%s" fetchpriority="high">\n' % (ss, HERO_SIZES) if ss
                    else '<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % src)
-        block = ('<!--yz-speed-->\n' + pre
+        # предзагрузка страницы, когда посетитель навёл курсор на ссылку (или коснулся её) — переход почти мгновенный.
+        # Только prefetch (HTML), без prerender: скрипты и Метрика не запускаются заранее.
+        spec = ('<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},'
+                '{"not":{"href_matches":"/*.php"}},{"not":{"selector_matches":"[target=_blank],[download]"}}]},'
+                '"eagerness":"moderate"}]}</script>\n')
+        block = ('<!--yz-speed-->\n' + pre + spec
                  + '<style id="yz-fonts">%s</style>\n<style id="yz-css0">\n%s\n</style>\n<!--/yz-speed-->\n' % (self.fonts, self.css))
         page = re.sub(r'<!--yz-speed-->.*?<!--/yz-speed-->\n', '', page, flags=re.S)
         return page.replace('</head>', block + '</head>', 1)
