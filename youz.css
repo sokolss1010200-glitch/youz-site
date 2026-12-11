@@ -1278,3 +1278,12 @@ a.mx{display:inline-grid;place-items:center}
 a.mx svg{width:88%;height:88%}
 .soc .mx,.socials a.mx{background:linear-gradient(135deg,#3FA9FF,#7A3CF0);color:#fff}
 .soc .mx svg{width:26px;height:26px}
+
+/* Переходы между страницами: шапка остаётся на месте, меняется только содержимое (Chrome, Яндекс Браузер, Safari 18.2+) */
+@view-transition{navigation:auto}
+header.top{view-transition-name:yz-hdr}
+::view-transition-group(yz-hdr){animation:none}
+::view-transition-old(yz-hdr){display:none}
+::view-transition-new(yz-hdr){animation:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
