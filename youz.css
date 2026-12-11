@@ -1272,3 +1272,9 @@ html:not(.cv-off) #hits,html:not(.cv-off) #budget,html:not(.cv-off) #tradein,htm
 /* Скорость (Speed Index): «вечные» анимации первого экрана (плавающее фото, кольца, чипы) стартуют после первого
    движения посетителя (мышь, касание, прокрутка, клавиша) или через 8 с — класс yz-move у <html> ставит youz.js. */
 html:not(.yz-move) .hero-img,html:not(.yz-move) .float,html:not(.yz-move) .ring,html:not(.yz-move) .swap,html:not(.yz-move) .chip-float,html:not(.yz-move) .cf1,html:not(.yz-move) .cf2{animation-play-state:paused!important}
+
+/* MAX (мессенджер) — значок рядом с Telegram и ВК */
+a.mx{display:inline-grid;place-items:center}
+a.mx svg{width:88%;height:88%}
+.soc .mx,.socials a.mx{background:linear-gradient(135deg,#3FA9FF,#7A3CF0);color:#fff}
+.soc .mx svg{width:26px;height:26px}
