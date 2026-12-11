@@ -139,6 +139,26 @@ if FEED.exists():
         sq = src.with_name(src.stem + '-sq' + src.suffix)
         if (REPO / 'img' / sq.name).exists():
             src = REPO / 'img' / sq.name
+        # Google: с 2027 г. фото меньше 500x500 отклоняются — маленькие кладём на белый квадрат 500x500 (или по большей стороне)
+        try:
+            from PIL import Image
+            im = Image.open(src); w, h = im.size
+        except Exception:
+            Image = None; w = h = 10 ** 4
+        if Image is not None and min(w, h) < 500:
+            import hashlib
+            name = '%s-p%s.webp' % (src.stem, hashlib.md5(src.read_bytes()).hexdigest()[:6])
+            out = GDIR / name
+            if not out.exists():
+                side = max(500, w, h)
+                k = max(1.0, side * 0.9 / max(w, h))
+                im = im.convert('RGBA')
+                if k > 1:
+                    im = im.resize((round(w * k), round(h * k)), Image.LANCZOS)
+                bg = Image.new('RGB', (side, side), (255, 255, 255))
+                bg.paste(im, ((side - im.size[0]) // 2, (side - im.size[1]) // 2), im)
+                bg.save(out, 'WEBP', quality=88, method=4)
+            return 'https://youz.store/g/' + name
         out = GDIR / src.name
         if not out.exists() or out.stat().st_size != src.stat().st_size:
             shutil.copyfile(src, out)
