@@ -97,7 +97,7 @@ STORE = {
         {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "20:00"},
         {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "18:00"}],
     "sameAs": ["https://yandex.ru/maps/org/yuz/103143665209/", "https://2gis.ru/kh_mansiysk/firm/70000001042751106",
-               "https://vk.com/youz.ru_hm", "https://t.me/uzstorehm"]}
+               "https://vk.com/youz.ru_hm", "https://t.me/uzstorehm", "https://max.ru/id861900434034_biz"]}
 def txt(x):
     return _re.sub(r'\s+', ' ', _h.unescape(_re.sub(r'<[^>]+>', ' ', x))).strip()
 def ld_for(html_text):
