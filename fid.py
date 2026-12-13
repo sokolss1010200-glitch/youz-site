@@ -88,6 +88,14 @@ for r in rows:
                        old=old if old > price else 0, pic=pic, name=name, model=model, acc=bool(r.get('_acc')),
                        vendor=next((b for b in ACC_BRANDS if b.lower() in model.lower()), '') if r.get('_acc') else vendor(model, cat)))
 
+# подарочные сертификаты магазина (страница /podarochnyy-sertifikat)
+cats.setdefault('Подарочные сертификаты', len(cats) + 1)
+for n in (3000, 5000, 10000):
+    nm = 'Подарочный сертификат ЮZ на %s ₽' % format(n, ',').replace(',', ' ')
+    offers.append(dict(id='sert%d' % n, cat=cats['Подарочные сертификаты'], url=SITE + '/podarochnyy-sertifikat',
+                       price=n, old=0, pic=IMGBASE + 'img/yz-sertifikat-%d.jpg' % n, name=nm, model=nm, acc=False,
+                       vendor='', sert=True))
+
 e = lambda s: html.escape(str(s), quote=True)
 now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).strftime('%Y-%m-%dT%H:%M:%S+03:00')
 out = ['<?xml version="1.0" encoding="UTF-8"?>', '<yml_catalog date="%s">' % now, '<shop>',
@@ -103,7 +111,11 @@ for o in offers:
     out.append('<currencyId>RUR</currencyId><categoryId>%d</categoryId><picture>%s</picture>' % (o['cat'], e(o['pic'])))
     out.append('<store>true</store><pickup>true</pickup><delivery>true</delivery>')
     out.append('<name>%s</name>' % e(o['name']) + ('<vendor>%s</vendor>' % e(o['vendor']) if o['vendor'] else ''))
-    if o['acc']:
+    if o.get('sert'):
+        out.append('<description>Подарочный сертификат на любую технику и аксессуары в магазине ЮZ, Ханты-Мансийск, '
+                   'Комсомольская, 49. Действует 12 месяцев, имя и поздравление на сертификате, оформление за 10 минут. '
+                   'Для компаний — оплата по счёту.</description>')
+    elif o['acc']:
         out.append('<description>%s — в наличии в магазине ЮZ, Ханты-Мансийск, Комсомольская, 49. '
                    'Самовывоз и доставка по ХМАО.</description>' % e(o['name']))
     else:
