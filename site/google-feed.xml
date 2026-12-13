@@ -14866,5 +14866,44 @@
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Аксессуары</g:product_type>
 </item>
+<item>
+<g:id>sert3000</g:id>
+<g:title>Подарочный сертификат ЮZ на 3 000 ₽</g:title>
+<g:description>Подарочный сертификат на любую технику и аксессуары в магазине ЮZ, Ханты-Мансийск, Комсомольская, 49. Действует 12 месяцев, имя и поздравление на сертификате, оформление за 10 минут. Для компаний — оплата по счёту.</g:description>
+<g:link>https://youz.store/podarochnyy-sertifikat</g:link>
+<g:image_link>https://youz.store/g/yz-sertifikat-3000.jpg</g:image_link>
+<g:price>3000 RUB</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>ЮZ Store</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Подарочные сертификаты</g:product_type>
+</item>
+<item>
+<g:id>sert5000</g:id>
+<g:title>Подарочный сертификат ЮZ на 5 000 ₽</g:title>
+<g:description>Подарочный сертификат на любую технику и аксессуары в магазине ЮZ, Ханты-Мансийск, Комсомольская, 49. Действует 12 месяцев, имя и поздравление на сертификате, оформление за 10 минут. Для компаний — оплата по счёту.</g:description>
+<g:link>https://youz.store/podarochnyy-sertifikat</g:link>
+<g:image_link>https://youz.store/g/yz-sertifikat-5000.jpg</g:image_link>
+<g:price>5000 RUB</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>ЮZ Store</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Подарочные сертификаты</g:product_type>
+</item>
+<item>
+<g:id>sert10000</g:id>
+<g:title>Подарочный сертификат ЮZ на 10 000 ₽</g:title>
+<g:description>Подарочный сертификат на любую технику и аксессуары в магазине ЮZ, Ханты-Мансийск, Комсомольская, 49. Действует 12 месяцев, имя и поздравление на сертификате, оформление за 10 минут. Для компаний — оплата по счёту.</g:description>
+<g:link>https://youz.store/podarochnyy-sertifikat</g:link>
+<g:image_link>https://youz.store/g/yz-sertifikat-10000.jpg</g:image_link>
+<g:price>10000 RUB</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>ЮZ Store</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Подарочные сертификаты</g:product_type>
+</item>
 </channel>
 </rss>
