@@ -409,7 +409,7 @@ cert_faq = [('Где купить подарочный сертификат в �
             ('На что можно потратить сертификат?', 'На любую технику и аксессуары в магазине ЮZ: iPhone, AirPods, Apple Watch, iPad, MacBook, Samsung, Dyson, чехлы uBear и другое.'),
             ('Сколько действует сертификат?', '12 месяцев с даты покупки. Дата указана на сертификате.'),
             ('Что если покупка дороже сертификата?', 'Разницу можно доплатить любым способом, в том числе оформить в <a href="/rassrochka">рассрочку 0%</a>.'),
-            ('Можно купить сертификат для сотрудников?', 'Да. Для компаний выставим счёт, оплата по безналу, подготовим нужное количество сертификатов к нужной дате.'),
+            ('Можно купить сертификат для сотрудников?', 'Да. Для компаний выставим счёт, оплата по безналу, подготовим нужное количество сертификатов к нужной дате. Подробнее — на странице <a href="/dlya-kompaniy">для компаний</a>.'),
             ('Как получить сертификат?', 'В магазине на Комсомольской, 49 — в подарочном конверте. Или электронный сертификат в мессенджер, если дарите в другой город.'),
             ('Это подарочная карта Apple (Apple Gift Card)?', 'Нет. Это подарочный сертификат магазина ЮZ: им оплачивают технику Apple и другие товары у нас в магазине. Для оплаты App Store, iCloud и подписок Apple он не подходит.'),
             ('Можно ли вернуть сертификат или обменять на деньги?', 'Сертификат не обменивается на деньги, но его можно подарить другому человеку — он действует для любого владельца.')]
@@ -418,7 +418,7 @@ cert_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<span class="eyebrow">Подарок на Новый год</span><h1>Подарочный сертификат на iPhone и технику Apple в Ханты-Мансийске</h1>'
              '<p class="pg-lead">Подарочный сертификат магазина ЮZ (Комсомольская, 49) — номиналом от 3 000 ₽, действует 12 месяцев. Не знаете модель, цвет или объём памяти? Подарите сертификат на айфон — человек сам выберет iPhone, AirPods, Apple Watch или любую другую технику.</p>'
              '<div class="cta-row"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Подарочный сертификат" data-title="Заказать сертификат" data-source="Подарочный сертификат">Заказать сертификат <span class="arr">→</span></a>'
-             '<a class="btn btn-ghost" href="#corp">Для компаний</a></div></div>'
+             '<a class="btn btn-ghost" href="/dlya-kompaniy">Для компаний</a></div></div>'
              '<aside class="pg-side"><div><span>Номинал</span><b>от 3 000 ₽</b></div><div><span>Срок действия</span><b>12 месяцев</b></div>'
              '<div><span>Можно потратить</span><b>на любую технику</b></div><div><span>Доплата</span><b>в рассрочку 0%%</b></div></aside></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Выберите номинал</h2><div class="pg-cards">%s</div></div></section>'
@@ -431,7 +431,7 @@ cert_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<div class="pg-cards"><div class="pg-card"><b>Оплата по счёту</b><p>Работаем с юрлицами и ИП, закрывающие документы.</p></div>'
              '<div class="pg-card"><b>Любое количество</b><p>Подготовим сертификаты на нужные номиналы к дате корпоратива.</p></div>'
              '<div class="pg-card"><b>Персонально</b><p>Имя сотрудника и поздравление от компании на сертификате.</p></div></div>'
-             '<div class="cta-row" style="margin-top:20px"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Сертификаты для компаний" data-title="Корпоративные сертификаты" data-source="Сертификат: для компании">Запросить счёт <span class="arr">→</span></a></div></div></section>'
+             '<div class="cta-row" style="margin-top:20px"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Сертификаты для компаний" data-title="Корпоративные сертификаты" data-source="Сертификат: для компании">Запросить счёт <span class="arr">→</span></a><a class="btn btn-ghost" href="/dlya-kompaniy">Подарки сотрудникам: подборки по бюджету</a></div></div></section>'
              '<section class="pg-sec"><div class="wrap faq"><div style="display:grid;gap:16px;align-content:start"><h2>Вопросы о сертификатах</h2>'
              '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>') % (cert_cards, faq_html(cert_faq))
 cert_title = 'Подарочный сертификат на iPhone и технику Apple в Ханты-Мансийске | ЮZ Store'
@@ -453,6 +453,21 @@ corp_gifts = [('Подарочные сертификаты', 'от 3 000 ₽', 
               ('iPhone', 'от 80 990 ₽', 'iPhone 17, 17 Pro, 18 Pro — для ключевых сотрудников и партнёров.', '/iphone'),
               ('Аксессуары', 'по бюджету', 'Чехлы, зарядки и пауэрбанки uBear и Magssory — подарок к технике или отдельно.', '/aksessuary')]
 corp_cards = ''.join('<div class="pg-card"><b>%s</b><p><b>%s</b></p><p>%s</p><a href="%s">Подробнее →</a></div>' % (esc(a), esc(b), esc(c), d) for a, b, c, d in corp_gifts)
+# подборки по бюджету на сотрудника — цены из прайса (MIN), позиции без цены пропускаются
+corp_budgets = [('До 5 000 ₽', 'Массовый подарок всему коллективу', [('Подарочный сертификат', 3000, '/podarochnyy-sertifikat'), ('AirTag', 'AirTag 1Pac 2Gen', None), ('Зарядка MagSafe', 'MagSafe Charger 1m', None), ('Блок питания Apple 20W', 'Apple USB-C 20W Power Adapter', None)]),
+                ('До 10 000 ₽', 'Подарок сотрудникам и партнёрам', [('Яндекс Станция Лайт 2', 'Яндекс Станция Лайт 2', None), ('Наушники Marshall Major V', 'Marshall Major V Black', None), ('Instax Mini 13', 'Instax Mini 13 Blue', None), ('AirTag, набор из 4', 'AirTag 4Pack 2Gen', None)]),
+                ('До 20 000 ₽', 'Лучшим сотрудникам', [('AirPods 4', 'AirPods 4', '/airpods'), ('AirPods 4 с шумоподавлением', 'AirPods 4 ANC', '/airpods'), ('Sony WH-1000XM5', 'Sony WH-1000XM5 Black', None), ('Galaxy Watch 8', 'Samsung Galaxy Watch 8', None)]),
+                ('До 30 000 ₽', 'Руководителям отделов', [('AirPods Pro 3', 'AirPods Pro 3', '/airpods'), ('Apple Watch SE 3', 'Apple Watch SE 3', '/apple-watch'), ('Dyson Airwrap', 'Стайлер Dyson Airwrap HS05 Long', None), ('Nintendo Switch OLED', 'Nintendo Switch OLED 64GB White', None)]),
+                ('От 30 000 ₽', 'Руководству и ключевым партнёрам', [('Apple Watch Series 11', 'Apple Watch Series 11', '/apple-watch'), ('iPad 11', 'iPad 11', '/ipad'), ('AirPods Max', 'AirPods Max', '/airpods'), ('iPhone 17', 'iPhone 17', '/iphone')])]
+def _bprice(m):
+    return m if isinstance(m, int) else MIN.get(m)
+corp_budget_html = ''
+CORP_BUDGETS = []
+for _t, _who, _items in corp_budgets:
+    _li = [(n, _bprice(m), u) for n, m, u in _items if _bprice(m)]
+    CORP_BUDGETS.append((_t, _who, _li))
+    corp_budget_html += ('<div class="pg-card"><b>%s</b><p>%s</p><ul style="margin:8px 0 0;padding-left:18px;line-height:1.7">%s</ul></div>'
+                         % (esc(_t), esc(_who), ''.join('<li>%s — %s</li>' % (('<a href="%s">%s</a>' % (u, esc(n))) if u else esc(n), 'от ' + rub(p)) for n, p, u in _li)))
 corp_faq = [('Можно ли оплатить подарки по счёту?', 'Да. Работаем с юрлицами и ИП: выставим счёт по вашим реквизитам, оплата по безналу, передадим закрывающие документы.'),
             ('Сколько подарков можно заказать?', 'Любое количество — от одного до нескольких сотен. Подготовим к дате корпоратива и привезём в офис по Ханты-Мансийску или выдадим в магазине.'),
             ('Что лучше подарить — технику или сертификаты?', 'Если не знаете вкусов сотрудников, лучше <a href="/podarochnyy-sertifikat">подарочные сертификаты</a>: каждый выберет сам. Можно сочетать — руководителям технику, остальным сертификаты.'),
@@ -468,13 +483,14 @@ corp_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<aside class="pg-side"><div><span>Оплата</span><b>по счёту</b></div><div><span>Документы</span><b>закрывающие</b></div>'
              '<div><span>Доставка</span><b>в офис по городу</b></div><div><span>Гарантия</span><b>12 месяцев</b></div></aside></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Что можно подарить</h2><div class="pg-cards">%s</div></div></section>'
+             '<section class="pg-sec" id="podborki"><div class="wrap"><h2 class="pg-h2">Готовые подборки по бюджету на сотрудника</h2><p style="color:var(--muted);margin:-8px 0 18px">Цены на сегодня, в наличии в магазине. Можно сочетать: руководителям технику, остальным сертификаты.</p><div class="pg-cards">BUDGETS</div></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Как заказать</h2><ol class="pg-steps">'
              '<li><b>Напишите или позвоните</b><span><a href="tel:+73467362404">+7 (3467) 36-24-04</a> — сколько нужно подарков и бюджет на человека.</span></li>'
              '<li><b>Получите подборку</b><span>Пришлём варианты под бюджет: техника, сертификаты или их сочетание.</span></li>'
              '<li><b>Оплатите по счёту</b><span>Выставим счёт по вашим реквизитам, передадим закрывающие документы.</span></li>'
              '<li><b>Получите подарки</b><span>Привезём в офис по Ханты-Мансийску или выдадим в магазине.</span></li></ol></div></section>'
              '<section class="pg-sec"><div class="wrap faq"><div style="display:grid;gap:16px;align-content:start"><h2>Вопросы компаний</h2>'
-             '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>').replace('PDFURL', 'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/docs/kp-youz-korporativnye-podarki.pdf') % (corp_cards, faq_html(corp_faq))
+             '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>').replace('BUDGETS', corp_budget_html).replace('PDFURL', 'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/docs/kp-youz-korporativnye-podarki.pdf') % (corp_cards, faq_html(corp_faq))
 corp_title = 'Корпоративные подарки сотрудникам в Ханты-Мансийске — техника Apple и сертификаты | ЮZ Store'
 emit('dlya-kompaniy', page_shell(corp_main, corp_title), corp_title,
      'Корпоративные подарки в Ханты-Мансийске: подарочные сертификаты от 3 000 ₽, AirPods, Apple Watch, iPhone. Оплата по счёту, закрывающие документы, доставка в офис. Магазин ЮZ, Комсомольская, 49.',
