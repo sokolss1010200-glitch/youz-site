@@ -104,6 +104,21 @@ def ld_for(html_text):
     out = [STORE]
     qa = _re.findall(r'<details[^>]*>\s*<summary>(.*?)</summary>(.*?)</details>', html_text, _re.S)
     qa = [(txt(q), txt(a)) for q, a in qa if txt(q) and txt(a)]
+    # хлебные крошки: из видимой строки <div class="crumbs"> (Главная / … / текущая страница)
+    cr = _re.search(r'<div class="crumbs">(.*?)</div>', html_text, _re.S)
+    if cr:
+        items = []
+        for part in _re.split(r'<span>/</span>', cr.group(1)):
+            a = _re.search(r'<a href="(/[^"]*)">(.*?)</a>', part)
+            name = txt(a.group(2) if a else part)
+            if not name:
+                continue
+            it = {"@type": "ListItem", "position": len(items) + 1, "name": name}
+            if a:
+                it["item"] = "https://youz.store" + (a.group(1) if a.group(1) != '/' else '/')
+            items.append(it)
+        if len(items) > 1:
+            out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
     if qa:
         out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]})
