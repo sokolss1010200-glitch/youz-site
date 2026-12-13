@@ -445,6 +445,42 @@ emit('podarochnyy-sertifikat', page_shell(cert_main, cert_title), cert_title,
                   "availability": "https://schema.org/InStock", "url": "https://youz.store/podarochnyy-sertifikat"}}])
 manifest[-1]['kind'] = 'info'
 
+# --- «Для компаний»: корпоративные подарки, оплата по счёту ---
+corp_gifts = [('Подарочные сертификаты', 'от 3 000 ₽', 'Сотрудник сам выберет технику. Имя и поздравление от компании на сертификате, действует 12 месяцев.', '/podarochnyy-sertifikat'),
+              ('AirPods', 'от 14 990 ₽', 'Самый популярный подарок: AirPods 4 или AirPods Pro 3 с шумоподавлением.', '/airpods'),
+              ('Apple Watch', 'от 21 990 ₽', 'Apple Watch SE 3 и старшие модели для руководителей и лучших сотрудников.', '/apple-watch'),
+              ('iPad', 'от 44 990 ₽', 'Для работы, учёбы и поездок.', '/ipad'),
+              ('iPhone', 'от 80 990 ₽', 'iPhone 17, 17 Pro, 18 Pro — для ключевых сотрудников и партнёров.', '/iphone'),
+              ('Аксессуары', 'по бюджету', 'Чехлы, зарядки и пауэрбанки uBear и Magssory — подарок к технике или отдельно.', '/aksessuary')]
+corp_cards = ''.join('<div class="pg-card"><b>%s</b><p><b>%s</b></p><p>%s</p><a href="%s">Подробнее →</a></div>' % (esc(a), esc(b), esc(c), d) for a, b, c, d in corp_gifts)
+corp_faq = [('Можно ли оплатить подарки по счёту?', 'Да. Работаем с юрлицами и ИП: выставим счёт по вашим реквизитам, оплата по безналу, передадим закрывающие документы.'),
+            ('Сколько подарков можно заказать?', 'Любое количество — от одного до нескольких сотен. Подготовим к дате корпоратива и привезём в офис по Ханты-Мансийску или выдадим в магазине.'),
+            ('Что лучше подарить — технику или сертификаты?', 'Если не знаете вкусов сотрудников, лучше <a href="/podarochnyy-sertifikat">подарочные сертификаты</a>: каждый выберет сам. Можно сочетать — руководителям технику, остальным сертификаты.'),
+            ('Техника оригинальная?', 'Да, только новая оригинальная техника с гарантией магазина 12 месяцев.'),
+            ('Работаете с профсоюзами и бюджетными организациями?', 'Да. Профкомам удобно брать сертификаты на 3 000–10 000 ₽: на один счёт выходит много подарков, и каждый выбирает сам.'),
+            ('Как быстро подготовите заказ?', 'Сертификаты — в день оплаты. Технику из наличия — в течение 1–2 дней, по крупным заказам назовём срок в подборке.')]
+corp_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wrap pg-hero-in has-side"><div class="pg-hero-copy">'
+             '<div class="crumbs"><a href="/">Главная</a><span>/</span>Для компаний</div>'
+             '<span class="eyebrow">Корпоративным клиентам</span><h1>Корпоративные подарки сотрудникам и партнёрам в Ханты-Мансийске</h1>'
+             '<p class="pg-lead">Техника Apple и подарочные сертификаты магазина ЮZ (Комсомольская, 49) для компаний, ИП и профсоюзов. Подберём подарки под бюджет на одного сотрудника, выставим счёт и подготовим к нужной дате.</p>'
+             '<div class="cta-row"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Для компаний" data-title="Корпоративные подарки" data-source="Для компаний: заявка">Получить подборку <span class="arr">→</span></a>'
+             '<a class="btn btn-ghost" href="PDFURL" target="_blank" rel="noopener">Скачать предложение (PDF)</a></div></div>'
+             '<aside class="pg-side"><div><span>Оплата</span><b>по счёту</b></div><div><span>Документы</span><b>закрывающие</b></div>'
+             '<div><span>Доставка</span><b>в офис по городу</b></div><div><span>Гарантия</span><b>12 месяцев</b></div></aside></div></section>'
+             '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Что можно подарить</h2><div class="pg-cards">%s</div></div></section>'
+             '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Как заказать</h2><ol class="pg-steps">'
+             '<li><b>Напишите или позвоните</b><span><a href="tel:+73467362404">+7 (3467) 36-24-04</a> — сколько нужно подарков и бюджет на человека.</span></li>'
+             '<li><b>Получите подборку</b><span>Пришлём варианты под бюджет: техника, сертификаты или их сочетание.</span></li>'
+             '<li><b>Оплатите по счёту</b><span>Выставим счёт по вашим реквизитам, передадим закрывающие документы.</span></li>'
+             '<li><b>Получите подарки</b><span>Привезём в офис по Ханты-Мансийску или выдадим в магазине.</span></li></ol></div></section>'
+             '<section class="pg-sec"><div class="wrap faq"><div style="display:grid;gap:16px;align-content:start"><h2>Вопросы компаний</h2>'
+             '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>').replace('PDFURL', 'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/docs/kp-youz-korporativnye-podarki.pdf') % (corp_cards, faq_html(corp_faq))
+corp_title = 'Корпоративные подарки сотрудникам в Ханты-Мансийске — техника Apple и сертификаты | ЮZ Store'
+emit('dlya-kompaniy', page_shell(corp_main, corp_title), corp_title,
+     'Корпоративные подарки в Ханты-Мансийске: подарочные сертификаты от 3 000 ₽, AirPods, Apple Watch, iPhone. Оплата по счёту, закрывающие документы, доставка в офис. Магазин ЮZ, Комсомольская, 49.',
+     [('Главная', '/'), ('Для компаний', '')], corp_faq)
+manifest[-1]['kind'] = 'info'
+
 # статьи блога — заголовки и описания для новых страниц в Тильде
 for a_ in json.loads((HERE / 'stati.json').read_text(encoding='utf-8')):
     manifest.append({'slug': a_['slug'], 'kind': 'blog', 'title': a_['title'], 'descr': a_['descr']})
