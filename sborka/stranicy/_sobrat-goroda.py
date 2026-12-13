@@ -303,13 +303,14 @@ def txt(x):
 
 OUT = ZAG / 'seo'; OUT.mkdir(exist_ok=True)
 manifest = []
-def emit(slug, page_html, title, descr, crumbs, faq):
+def emit(slug, page_html, title, descr, crumbs, faq, extra_ld=None):
     (REPO / 'pages' / (slug + '.html')).write_text(page_html, encoding='utf-8')
     lds = [STORE, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": t_, **({"item": "https://youz.store" + u} if u else {})} for i, (t_, u) in enumerate(crumbs)]}]
     if faq:
         lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": txt(b)}} for a, b in faq]})
+    lds += extra_ld or []
     blk = TPL.format(name=slug, repo=REPO_NAME, page='pages/%s.html' % slug, model='', sha=SHA, s7=SHA[:7], html=page_html.strip(), h=hs(page_html), ld=ld_tags(lds))
     (OUT / (slug + '.txt')).write_text(blk, encoding='utf-8')
     manifest.append({'slug': slug, 'kind': 'city', 'title': title, 'descr': descr})
@@ -402,7 +403,8 @@ cert_noms = [('5 000 ₽', 'AirPods, чехлы, зарядки, стёкла'),
              ('30 000 ₽', 'Apple Watch, iPad, часть iPhone'), ('50 000 ₽', 'Большая часть стоимости iPhone'), ('Своя сумма', 'Любой номинал от 3 000 ₽')]
 cert_cards = ''.join('<div class="pg-card"><b>%s</b><p>%s</p><a href="#" data-lead="call" data-eyebrow="Подарочный сертификат" data-title="Сертификат %s" data-source="Сертификат: %s">Заказать →</a></div>'
                      % (esc(n), esc(d), esc(n), esc(n)) for n, d in cert_noms)
-cert_faq = [('На что можно потратить сертификат?', 'На любую технику и аксессуары в магазине ЮZ: iPhone, AirPods, Apple Watch, iPad, MacBook, Samsung, Dyson, чехлы uBear и другое.'),
+cert_faq = [('Можно ли купить сертификат на айфон?', 'Да. Сертификат номиналом 50 000 ₽ покрывает большую часть стоимости iPhone, остаток можно доплатить или оформить в <a href="/rassrochka">рассрочку 0%</a>. Можно выбрать и свою сумму.'),
+            ('На что можно потратить сертификат?', 'На любую технику и аксессуары в магазине ЮZ: iPhone, AirPods, Apple Watch, iPad, MacBook, Samsung, Dyson, чехлы uBear и другое.'),
             ('Сколько действует сертификат?', '12 месяцев с даты покупки. Дата указана на сертификате.'),
             ('Что если покупка дороже сертификата?', 'Разницу можно доплатить любым способом, в том числе оформить в <a href="/rassrochka">рассрочку 0%</a>.'),
             ('Можно купить сертификат для сотрудников?', 'Да. Для компаний выставим счёт, оплата по безналу, подготовим нужное количество сертификатов к нужной дате.'),
@@ -410,8 +412,8 @@ cert_faq = [('На что можно потратить сертификат?', 
             ('Можно ли вернуть сертификат или обменять на деньги?', 'Сертификат не обменивается на деньги, но его можно подарить другому человеку — он действует для любого владельца.')]
 cert_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wrap pg-hero-in has-side"><div class="pg-hero-copy">'
              '<div class="crumbs"><a href="/">Главная</a><span>/</span>Подарочный сертификат</div>'
-             '<span class="eyebrow">Подарок на Новый год</span><h1>Подарочный сертификат ЮZ</h1>'
-             '<p class="pg-lead">Не знаете, какую модель, цвет или объём памяти выбрать? Подарите сертификат — человек сам выберет iPhone, AirPods, Apple Watch или любую другую технику в магазине ЮZ. Номинал от 3 000 ₽, действует 12 месяцев.</p>'
+             '<span class="eyebrow">Подарок на Новый год</span><h1>Подарочный сертификат на iPhone и технику Apple в Ханты-Мансийске</h1>'
+             '<p class="pg-lead">Подарочный сертификат магазина ЮZ (Комсомольская, 49) — номиналом от 3 000 ₽, действует 12 месяцев. Не знаете модель, цвет или объём памяти? Подарите сертификат на айфон — человек сам выберет iPhone, AirPods, Apple Watch или любую другую технику.</p>'
              '<div class="cta-row"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Подарочный сертификат" data-title="Заказать сертификат" data-source="Подарочный сертификат">Заказать сертификат <span class="arr">→</span></a>'
              '<a class="btn btn-ghost" href="#corp">Для компаний</a></div></div>'
              '<aside class="pg-side"><div><span>Номинал</span><b>от 3 000 ₽</b></div><div><span>Срок действия</span><b>12 месяцев</b></div>'
@@ -432,7 +434,12 @@ cert_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
 cert_title = 'Подарочный сертификат на iPhone и технику Apple в Ханты-Мансийске | ЮZ Store'
 emit('podarochnyy-sertifikat', page_shell(cert_main, cert_title), cert_title,
      'Подарочный сертификат магазина ЮZ в Ханты-Мансийске: от 3 000 ₽, действует 12 месяцев, на iPhone, AirPods, Apple Watch и любую технику. Для компаний — оплата по счёту.',
-     [('Главная', '/'), ('Подарочный сертификат', '')], cert_faq)
+     [('Главная', '/'), ('Подарочный сертификат', '')], cert_faq,
+     [{"@context": "https://schema.org", "@type": "Product", "name": "Подарочный сертификат ЮZ",
+       "description": "Подарочный сертификат на iPhone, AirPods, Apple Watch и любую технику в магазине ЮZ, Ханты-Мансийск. Действует 12 месяцев.",
+       "brand": {"@type": "Brand", "name": "ЮZ"}, "image": "https://youz.store/t/14a18798-og-youz.jpg",
+       "offers": {"@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "3000", "highPrice": "50000", "offerCount": "6",
+                  "availability": "https://schema.org/InStock", "url": "https://youz.store/podarochnyy-sertifikat"}}])
 manifest[-1]['kind'] = 'info'
 
 # статьи блога — заголовки и описания для новых страниц в Тильде
