@@ -265,7 +265,8 @@ SERIES = [
      None, 'iPhone 18'),
 ]
 CAT_OF = {c[1]: c for c in CATS}
-MODEL_CATS = ['iPhone', 'Mac', 'iPad', 'Apple Watch', 'AirPods', 'Samsung', 'Dyson', 'Android', ACC]
+NEW_CATS = ('Консоли', 'Фото и видео', 'Умные очки', 'Умные часы', 'Аудио')  # страницы моделей с 14.12.2026
+MODEL_CATS = ['iPhone', 'Mac', 'iPad', 'Apple Watch', 'AirPods', 'Samsung', 'Dyson', 'Android', *NEW_CATS, ACC]
 TR = dict(zip('абвгдеёжзийклмнопрстуфхцчшщъыьэюя', ['a', 'b', 'v', 'g', 'd', 'e', 'e', 'zh', 'z', 'i', 'y', 'k', 'l', 'm', 'n', 'o', 'p', 'r',
               's', 't', 'u', 'f', 'kh', 'ts', 'ch', 'sh', 'shch', '', 'y', '', 'e', 'yu', 'ya']))
 def acc_url(n):
@@ -306,6 +307,9 @@ for name, m in M.items():
     mn = min(x['price'] for x in v); mx = max(x['price'] for x in v)
     mems = uniq(x['mem'] for x in v); cols = uniq(x['col'] for x in v); opts = uniq(x['opt'] for x in v)
     url = re.sub(r'^(стайлер|фен|выпрямитель)-', '', slugify(name.replace('+', ' plus')))  # адрес страницы — только латиница
+    if m['cat'] in NEW_CATS:  # в новых разделах русские буквы в названии переводим в латиницу, а не выкидываем
+        nm = name.replace('Х', 'X').replace('ТБ', 'TB').replace('ГБ', 'GB').replace('рев', 'rev')
+        url = re.sub(r'-+', '-', ''.join(TR.get(ch, ch) for ch in slugify(nm.replace('+', ' plus'))))
     url = re.sub(r'[^a-z0-9-]+', '', url).strip('-')
     if m['cat'] == ACC:
         url = acc_url(name)
