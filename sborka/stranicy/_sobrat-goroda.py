@@ -418,7 +418,7 @@ cert_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<span class="eyebrow">Подарок на Новый год</span><h1>Подарочный сертификат на iPhone и технику Apple в Ханты-Мансийске</h1>'
              '<p class="pg-lead">Подарочный сертификат магазина ЮZ (Комсомольская, 49) — номиналом от 3 000 ₽, действует 12 месяцев. Не знаете модель, цвет или объём памяти? Подарите сертификат на айфон — человек сам выберет iPhone, AirPods, Apple Watch или любую другую технику.</p>'
              '<div class="cta-row"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Подарочный сертификат" data-title="Заказать сертификат" data-source="Подарочный сертификат">Заказать сертификат <span class="arr">→</span></a>'
-             '<a class="btn btn-ghost" href="/dlya-kompaniy">Для компаний</a></div></div>'
+             '<a class="btn btn-ghost" href="/dlya-kompaniy">Для компаний</a></div><p style="margin-top:14px"><a href="/podarki-na-novyy-god">Идеи подарков на Новый год по бюджету →</a></p></div>'
              '<aside class="pg-side"><div><span>Номинал</span><b>от 3 000 ₽</b></div><div><span>Срок действия</span><b>12 месяцев</b></div>'
              '<div><span>Можно потратить</span><b>на любую технику</b></div><div><span>Доплата</span><b>в рассрочку 0%%</b></div></aside></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Выберите номинал</h2><div class="pg-cards">%s</div></div></section>'
@@ -495,6 +495,48 @@ corp_title = 'Корпоративные подарки сотрудникам �
 emit('dlya-kompaniy', page_shell(corp_main, corp_title), corp_title,
      'Корпоративные подарки в Ханты-Мансийске: подарочные сертификаты от 3 000 ₽, AirPods, Apple Watch, iPhone. Оплата по счёту, закрывающие документы, доставка в офис. Магазин ЮZ, Комсомольская, 49.',
      [('Главная', '/'), ('Для компаний', '')], corp_faq)
+manifest[-1]['kind'] = 'info'
+
+# --- «Подарки на Новый год»: идеи по бюджету + как успеть (только факты со страницы /dostavka) ---
+ny_who = {'До 5 000 ₽': 'Коллеге, другу, однокласснику', 'До 10 000 ₽': 'Другу, подруге, брату или сестре',
+          'До 20 000 ₽': 'Маме, папе, второй половинке', 'До 30 000 ₽': 'Самым близким', 'От 30 000 ₽': 'Главный подарок года'}
+ny_budget_html = ''.join('<div class="pg-card"><b>%s</b><p>%s</p><ul style="margin:8px 0 0;padding-left:18px;line-height:1.7">%s</ul></div>'
+                         % (esc(_t), esc(ny_who.get(_t, _who)), ''.join('<li>%s — %s</li>' % (('<a href="%s">%s</a>' % (u, esc(n))) if u else esc(n), 'от ' + rub(p_)) for n, p_, u in _li))
+                         for _t, _who, _li in CORP_BUDGETS)
+ny_faq = [('Успею купить подарок до Нового года?', 'Да. В магазине на Комсомольской, 49 технику из наличия забираете сразу. Курьер по Ханты-Мансийску привезёт в день заказа. В Сургут и другие города срок назовёт менеджер — лучше заказать заранее.'),
+          ('Сколько стоит доставка по Ханты-Мансийску?', 'Бесплатно при заказе от 10 000 ₽. Привезём в день заказа, технику проверите при курьере.'),
+          ('Что подарить, если не знаю модель или цвет?', '<a href="/podarochnyy-sertifikat">Подарочный сертификат</a> от 3 000 ₽: человек сам выберет iPhone, AirPods, Apple Watch или другую технику. Действует 12 месяцев.'),
+          ('Не успеваю приехать в магазин — что делать?', 'Закажите электронный сертификат — пришлём его в мессенджер, можно подарить в другой город.'),
+          ('Можно купить подарок в рассрочку?', 'Да, <a href="/rassrochka">рассрочка 0%</a> без первого взноса до 36 месяцев.'),
+          ('Как сдать старый телефон и купить новый в подарок?', 'По <a href="/trade-in">trade-in</a>: оценим старое устройство в магазине и зачтём его стоимость в покупку.'),
+          ('Как вы работаете в праздники?', 'Обычно пн–пт с 10:00 до 20:00, сб–вс с 10:00 до 18:00. График 31 декабря и в январские праздники уточняйте по телефону <a href="tel:+73467362404">+7 (3467) 36-24-04</a>.'),
+          ('Нужны подарки сотрудникам?', 'Для компаний — оплата по счёту и подборки по бюджету на сотрудника: <a href="/dlya-kompaniy">подарки для компаний</a>.')]
+ny_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wrap pg-hero-in has-side"><div class="pg-hero-copy">'
+           '<div class="crumbs"><a href="/">Главная</a><span>/</span>Подарки на Новый год</div>'
+           '<span class="eyebrow">Новый год 2027</span><h1>Подарки на Новый год в Ханты-Мансийске: техника Apple и сертификаты</h1>'
+           '<p class="pg-lead">Готовые идеи подарков по бюджету — от 3 000 ₽ до iPhone. Магазин ЮZ на Комсомольской, 49: технику из наличия забираете сразу, курьер по городу привезёт в день заказа. Не знаете, что выбрать, — подарите сертификат.</p>'
+           '<div class="cta-row"><a class="btn btn-lime" href="#" data-lead="call" data-eyebrow="Подарки на Новый год" data-title="Подобрать подарок" data-source="Новый год: подбор подарка">Подобрать подарок <span class="arr">→</span></a>'
+           '<a class="btn btn-ghost" href="/podarochnyy-sertifikat">Подарочный сертификат</a></div></div>'
+           '<aside class="pg-side"><div><span>Курьер по городу</span><b>в день заказа</b></div><div><span>Доставка</span><b>бесплатно от 10 000 ₽</b></div>'
+           '<div><span>Сертификат</span><b>от 3 000 ₽</b></div><div><span>Рассрочка</span><b>0%% до 36 мес</b></div></aside></div></section>'
+           '<section class="pg-sec" id="idei"><div class="wrap"><h2 class="pg-h2">Идеи подарков по бюджету</h2><p style="color:var(--muted);margin:-8px 0 18px">Цены на сегодня, техника в наличии в магазине.</p><div class="pg-cards">%s</div></div></section>'
+           '<section class="pg-sec" id="uspet"><div class="wrap"><h2 class="pg-h2">Как успеть до Нового года</h2><ol class="pg-steps">'
+           '<li><b>Заберите в магазине</b><span>Комсомольская, 49: пн–пт 10:00–20:00, сб–вс 10:00–18:00. Оставьте заявку — отложим нужную модель и цвет.</span></li>'
+           '<li><b>Курьер по Ханты-Мансийску</b><span>Привезём в день заказа, бесплатно от 10 000 ₽. Технику проверите при курьере.</span></li>'
+           '<li><b>Сургут и другие города</b><span>Сургут — курьером до двери, в другие города — транспортной компанией. Срок назовёт менеджер, бесплатно от 50 000 ₽. Заказывайте заранее.</span></li>'
+           '<li><b>Совсем не успеваете</b><span>Электронный <a href="/podarochnyy-sertifikat">подарочный сертификат</a> пришлём в мессенджер.</span></li></ol>'
+           '<p style="color:var(--muted);margin-top:14px">График работы 31 декабря и в праздники уточняйте по телефону <a href="tel:+73467362404">+7 (3467) 36-24-04</a>.</p></div></section>'
+           '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Что ещё</h2><div class="pg-cards">'
+           '<div class="pg-card"><b>Рассрочка 0%%</b><p>Без первого взноса до 36 месяцев.</p><a href="/rassrochka">Посчитать платёж →</a></div>'
+           '<div class="pg-card"><b>Trade-in</b><p>Сдайте старый телефон и доплатите разницу за новый.</p><a href="/trade-in">Оценить →</a></div>'
+           '<div class="pg-card"><b>Подарки сотрудникам</b><p>Оплата по счёту, подборки по бюджету на человека.</p><a href="/dlya-kompaniy">Для компаний →</a></div>'
+           '<div class="pg-card"><b>Что подарить</b><p>Статья: как выбрать подарок из техники под человека и бюджет.</p><a href="/blog-chto-podarit-na-novyy-god">Читать →</a></div></div></div></section>'
+           '<section class="pg-sec"><div class="wrap faq"><div style="display:grid;gap:16px;align-content:start"><h2>Вопросы о новогодних подарках</h2>'
+           '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>') % (ny_budget_html, faq_html(ny_faq))
+ny_title = 'Подарки на Новый год 2027 в Ханты-Мансийске — техника Apple и сертификаты | ЮZ Store'
+emit('podarki-na-novyy-god', page_shell(ny_main, ny_title), ny_title,
+     'Что подарить на Новый год: идеи по бюджету от 3 000 ₽ — AirPods, Apple Watch, iPhone, сертификаты. Курьер по Ханты-Мансийску в день заказа, бесплатно от 10 000 ₽. Магазин ЮZ, Комсомольская, 49.',
+     [('Главная', '/'), ('Подарки на Новый год', '')], ny_faq)
 manifest[-1]['kind'] = 'info'
 
 # статьи блога — заголовки и описания для новых страниц в Тильде
