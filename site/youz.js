@@ -318,6 +318,9 @@ async function loadSheets(){
     if(k==='products'&&rows&&await snapStale()){try{const l=cleanLive(await getCSV(u,true));if(l.length>=rows.length*0.6)rows=l}catch(e){}}
     if(!rows){try{rows=await getCSV(u,true)}catch(e){}}
     if(rows){DATA[k]=rows;cacheSet(k,rows)}}));
+  /* доп. товары, которые не распознаёт таблица (пылесосы Dyson, Ray-Ban Meta Gen 3 и др.): site/dop-tovary.csv, собирается при «Сборке сайта» */
+  try{const d=await getCSV('/dop-tovary.csv?t='+Math.floor(Date.now()/600000),false);const P=DATA.products||[];const key=r=>[r['Модель'],r['Память'],r['Опция'],r['Цвет']].join('|');const have=new Set(P.map(key));
+    const add=d.filter(r=>!have.has(key(r)));if(add.length){DATA.products=P.concat(add);cacheSet('products',DATA.products)}}catch(e){}
   /* аксессуары: data/accessories.csv собирается из выгрузки склада (скрипт aksessuary-2026-11/acc_csv.py); фото — img/ в репозитории */
   try{const a=await getCSV(SNAP_ACC,false);a.forEach(r=>{if(r['Фото']&&!/^https?:/.test(r['Фото']))r['Фото']=YZB+r['Фото']});DATA.acc=a;cacheSet('acc',a)}catch(e){}
   applyData();
