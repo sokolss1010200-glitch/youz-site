@@ -48,6 +48,13 @@ def vendor(model, cat):
     return model.split()[0]
 
 rows = list(csv.DictReader(open('data/products.csv', encoding='utf-8-sig')))
+# доп. товары, которые не распознаёт таблица (site/dop-tovary.csv из прошлой «Сборки сайта»)
+try:
+    _k = lambda r: (r['Модель'], r['Память'], r['Опция'], r['Цвет'])
+    _have = {_k(r) for r in rows}
+    rows += [r for r in csv.DictReader(open('site/dop-tovary.csv', encoding='utf-8')) if _k(r) not in _have]
+except FileNotFoundError:
+    pass
 # аксессуары (uBear, Magssory, Airity, Remax): data/accessories.csv, фото — относительные img/… в репозитории
 try:
     acc = list(csv.DictReader(open('data/accessories.csv', encoding='utf-8-sig')))

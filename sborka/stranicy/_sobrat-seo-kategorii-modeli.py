@@ -33,6 +33,40 @@ def rub(v):
 def esc(s):
     return H.escape(str(s), quote=True)
 
+# --- дополнительные товары, которые не распознаёт таблица (site/dop-tovary.csv, см. ../zagruzchiki/_dop_tovary.py) ---
+sys.path.insert(0, str(ZAG))
+try:
+    import _dop_tovary
+    _dop_tovary.build(REPO)
+except Exception as e:
+    print('dop-tovary: ошибка', e)
+
+# --- фото как на сайте: столбец «Фото», замены PHOTO_FIX, запасные PHOTO_EXTRA и WATCH_PH из youz.js ---
+_JS = (REPO / 'youz.js').read_text(encoding='utf-8')
+_IMGB = 'https://cdn.jsdelivr.net/gh/%s@main/' % REPO_NAME
+def _jsobj(name):
+    mm = re.search(r'const ' + name + r'\s*=\s*(\{.*?\});', _JS, re.S)
+    if not mm:
+        return {}
+    try:
+        return json.loads(re.sub(r',\s*}', '}', mm.group(1).replace('YZB+"', '"' + _IMGB)))
+    except Exception:
+        return {}
+PH_FIX, PH_EXTRA, PH_WATCH = _jsobj('PHOTO_FIX'), _jsobj('PHOTO_EXTRA'), _jsobj('WATCH_PH')
+def photo_of(r):
+    u = r.get('Фото') or ''
+    mm = re.search(r'yz-a(\d{3})', u)
+    if mm:
+        if 'yz-a' + mm.group(1) in PH_FIX:
+            return PH_FIX['yz-a' + mm.group(1)]
+        return 'https://cdn.jsdelivr.net/gh/%s@main/img/yz-h%s.webp' % (REPO_NAME, mm.group(1))
+    w = PH_WATCH.get(r['Модель'] + '|' + r['Цвет'])
+    if w:
+        return _IMGB + 'img/yz-w-' + w + '.webp'
+    if u.startswith('http'):
+        return u
+    return PH_EXTRA.get(r['Модель'] + '|' + r['Цвет']) or PH_EXTRA.get(r['Модель'] + '|') or ''
+
 # --- данные прайса ---
 rows = [r for r in csv.DictReader(open(REPO / 'data/products.csv', encoding='utf-8'))
         if r['Цена'].strip() and r['Наличие'].strip().lower() != 'нет']
@@ -48,9 +82,7 @@ for r in rows:
     m['v'].append({'mem': r['Память'].strip(), 'opt': r['Опция'].strip(), 'col': r['Цвет'].strip(), 'price': p,
                    'card': num(r.get('Цена по карте', ''))})
     if not m['photo']:
-        mm = re.search(r'yz-a(\d{3})', r['Фото'] or '')
-        if mm:
-            m['photo'] = 'https://cdn.jsdelivr.net/gh/%s@main/img/yz-h%s.webp' % (REPO_NAME, mm.group(1))
+        m['photo'] = photo_of(r)
 
 # --- аксессуары: свой прайс data/accessories.csv (собирается из склада, aksessuary-2026-11/acc_csv.py) ---
 # Цены Apple-аксессуаров — в products.csv, а тип и совместимость («Подходит к») — в accessories.csv.
@@ -115,9 +147,10 @@ CATS = [  # адрес, категория в прайсе, H1, название
      [('Какие Samsung есть в наличии?', 'Galaxy S26 Ultra, S26+, S26, S26 FE, S25 Ultra, S25, Z Fold 8, Z Fold 8 Ultra, Z Fold 7, Z Flip 8 и линейка Galaxy A.'),
       ('Можно сдать старый телефон в trade-in?', 'Да, оценим при вас за 15 минут и зачтём в стоимость нового Samsung.')]),
     ('dyson', 'Dyson', 'Купить Dyson в Ханты-Мансийске', 'Dyson',
-     ['Оригинальная техника Dyson для волос в магазине ЮZ: стайлеры Airwrap, фен Supersonic, выпрямитель Airstrait.',
+     ['Оригинальная техника Dyson в магазине ЮZ: стайлеры Airwrap, фен Supersonic, выпрямитель Airstrait, беспроводные пылесосы V8–V16 и Gen5, очистители воздуха.',
       'Покажем, как пользоваться насадками, и поможем выбрать комплект под ваш тип волос. Гарантия магазина 12 месяцев.'],
      [('Dyson оригинальный?', 'Да, продаём только оригинальную технику Dyson.'),
+      ('Есть пылесосы Dyson?', 'Да, беспроводные пылесосы Dyson V8, V12, V15, V16 и Gen5, моющий G1 Wash и робот-пылесос. Актуальные модели и цены смотрите в каталоге выше.'),
       ('Что выбрать: Airwrap или Supersonic?', 'Airwrap: сушит и укладывает (локоны, объём). Supersonic: быстрый фен. Airstrait выпрямляет и сушит одновременно.')]),
     ('smartfony-android', 'Android', 'Купить Android-смартфон в Ханты-Мансийске', 'Android-смартфоны',
      ['Смартфоны на Android в магазине ЮZ: Google Pixel, Honor, Huawei, Xiaomi и другие бренды, от доступных моделей до флагманов.',
