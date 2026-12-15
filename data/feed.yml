@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-14T16:44:32+03:00">
+<yml_catalog date="2026-12-15T10:47:12+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -1017,6 +1017,62 @@
 <name>iPhone Air 512 ГБ eSIM White</name><vendor>Apple</vendor>
 <description>iPhone Air 512 ГБ eSIM White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="6fa570ac31f6" available="true">
+<url>https://youz.store/iphone-duo?mem=256+%D0%93%D0%91&amp;opt=eSIM&amp;c=Night+Sky</url><price>201990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 256 ГБ eSIM Night Sky</name><vendor>Apple</vendor>
+<description>iPhone Duo 256 ГБ eSIM Night Sky — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="25e6db236988" available="true">
+<url>https://youz.store/iphone-duo?mem=256+%D0%93%D0%91&amp;opt=eSIM&amp;c=Star+White</url><price>201990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 256 ГБ eSIM Star White</name><vendor>Apple</vendor>
+<description>iPhone Duo 256 ГБ eSIM Star White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="16da3924439f" available="true">
+<url>https://youz.store/iphone-duo?mem=512+%D0%93%D0%91&amp;opt=eSIM&amp;c=Star+White</url><price>221990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 512 ГБ eSIM Star White</name><vendor>Apple</vendor>
+<description>iPhone Duo 512 ГБ eSIM Star White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="744288788689" available="true">
+<url>https://youz.store/iphone-duo?mem=512+%D0%93%D0%91&amp;opt=eSIM&amp;c=Night+Sky</url><price>222990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 512 ГБ eSIM Night Sky</name><vendor>Apple</vendor>
+<description>iPhone Duo 512 ГБ eSIM Night Sky — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="4d6fbeee9d77" available="true">
+<url>https://youz.store/iphone-duo?mem=1+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Star+White</url><price>278990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 1 ТБ eSIM Star White</name><vendor>Apple</vendor>
+<description>iPhone Duo 1 ТБ eSIM Star White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="c9c8a0d2c61c" available="true">
+<url>https://youz.store/iphone-duo?mem=1+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Night+Sky</url><price>279990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 1 ТБ eSIM Night Sky</name><vendor>Apple</vendor>
+<description>iPhone Duo 1 ТБ eSIM Night Sky — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="6039cd86ea4a" available="true">
+<url>https://youz.store/iphone-duo?mem=2+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Star+White</url><price>330990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 2 ТБ eSIM Star White</name><vendor>Apple</vendor>
+<description>iPhone Duo 2 ТБ eSIM Star White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="088f317a6882" available="true">
+<url>https://youz.store/iphone-duo?mem=2+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Night+Sky</url><price>331990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-iphone-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone Duo 2 ТБ eSIM Night Sky</name><vendor>Apple</vendor>
+<description>iPhone Duo 2 ТБ eSIM Night Sky — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="c9db1cc97564" available="true">
 <url>https://youz.store/model?m=macbook-air-15-m5&amp;mem=16+%D0%93%D0%91+%2F+512+%D0%93%D0%91&amp;c=Midnight</url><price>133990</price>
 <currencyId>RUR</currencyId><categoryId>2</categoryId><picture>https://static.tildacdn.com/tila3337-6161-4635-b965-356264663965/yz-a083.webp</picture>
@@ -1184,6 +1240,20 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>MacBook Pro 16 M4 Pro 48 ГБ / 512 ГБ Silver</name><vendor>Apple</vendor>
 <description>MacBook Pro 16 M4 Pro 48 ГБ / 512 ГБ Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="831aa9560d8f" available="true">
+<url>https://youz.store/model?m=macbook-pro-14-m6&amp;mem=16+%D0%93%D0%91+%2F+1+%D0%A2%D0%91&amp;c=Space+Black</url><price>195990</price>
+<currencyId>RUR</currencyId><categoryId>2</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-macbook-pro-14-m6.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>MacBook Pro 14 M6 16 ГБ / 1 ТБ Space Black</name><vendor>Apple</vendor>
+<description>MacBook Pro 14 M6 16 ГБ / 1 ТБ Space Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="5698c44fba9d" available="true">
+<url>https://youz.store/model?m=macbook-pro-14-m6&amp;mem=16+%D0%93%D0%91+%2F+1+%D0%A2%D0%91&amp;c=Silver</url><price>196990</price>
+<currencyId>RUR</currencyId><categoryId>2</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-macbook-pro-14-m6.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>MacBook Pro 14 M6 16 ГБ / 1 ТБ Silver</name><vendor>Apple</vendor>
+<description>MacBook Pro 14 M6 16 ГБ / 1 ТБ Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="1afd119d6f80" available="true">
 <url>https://youz.store/model?m=ipad-11&amp;mem=128+%D0%93%D0%91&amp;opt=Wi-Fi&amp;c=Blue</url><price>43990</price>
@@ -1751,6 +1821,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Samsung Galaxy A27 8/256 ГБ Pink</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy A27 8/256 ГБ Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="8892d3128e94" available="true">
+<url>https://youz.store/model?m=samsung-galaxy-a26&amp;mem=6%2F128+%D0%93%D0%91&amp;c=Black</url><price>25990</price>
+<currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-a26.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Samsung Galaxy A26 6/128 ГБ Black</name><vendor>Samsung</vendor>
+<description>Samsung Galaxy A26 6/128 ГБ Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="fcb41170c599" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-a18&amp;mem=4%2F128+%D0%93%D0%91&amp;c=Black</url><price>18990</price>
@@ -3173,6 +3250,13 @@
 <name>Huawei Nova 15 Pro 12/256 ГБ Black</name><vendor>Huawei</vendor>
 <description>Huawei Nova 15 Pro 12/256 ГБ Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="d88923ffd955" available="true">
+<url>https://youz.store/model?m=huawei-mate-x7&amp;mem=16%2F512+%D0%93%D0%91&amp;c=White</url><price>117990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-huawei-mate-x7.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Huawei Mate X7 16/512 ГБ White</name><vendor>Huawei</vendor>
+<description>Huawei Mate X7 16/512 ГБ White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="54f1376749a9" available="true">
 <url>https://youz.store/model?m=oneplus-15&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Infinite+Black</url><price>69990</price>
 <currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-o-15.webp</picture>
@@ -3221,6 +3305,55 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>OnePlus 15 16/1 ТБ Sand Storm</name><vendor>OnePlus</vendor>
 <description>OnePlus 15 16/1 ТБ Sand Storm — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="1017261ac392" available="true">
+<url>https://youz.store/model?m=oneplus-15t&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Brown</url><price>59990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-15t.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus 15T 12/256 ГБ Brown</name><vendor>OnePlus</vendor>
+<description>OnePlus 15T 12/256 ГБ Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="a796acf395f5" available="true">
+<url>https://youz.store/model?m=oneplus-15t&amp;mem=12%2F256+%D0%93%D0%91&amp;c=White</url><price>59990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-15t.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus 15T 12/256 ГБ White</name><vendor>OnePlus</vendor>
+<description>OnePlus 15T 12/256 ГБ White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="8914f00a0580" available="true">
+<url>https://youz.store/model?m=oneplus-13s&amp;mem=16%2F512+%D0%93%D0%91&amp;c=Black+Velvet</url><price>48990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-13s.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus 13S 16/512 ГБ Black Velvet</name><vendor>OnePlus</vendor>
+<description>OnePlus 13S 16/512 ГБ Black Velvet — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="1689218f80fa" available="true">
+<url>https://youz.store/model?m=oneplus-13s&amp;mem=16%2F512+%D0%93%D0%91&amp;c=Green+Silk</url><price>48990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-13s.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus 13S 16/512 ГБ Green Silk</name><vendor>OnePlus</vendor>
+<description>OnePlus 13S 16/512 ГБ Green Silk — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="1f76a29852ff" available="true">
+<url>https://youz.store/model?m=oneplus-nord-6&amp;mem=12%2F512+%D0%93%D0%91&amp;c=Fresh+Mint</url><price>50990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-nord-6.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus Nord 6 12/512 ГБ Fresh Mint</name><vendor>OnePlus</vendor>
+<description>OnePlus Nord 6 12/512 ГБ Fresh Mint — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="391b4c911325" available="true">
+<url>https://youz.store/model?m=oneplus-nord-6&amp;mem=12%2F512+%D0%93%D0%91&amp;c=Pitch+Black</url><price>50990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-nord-6.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus Nord 6 12/512 ГБ Pitch Black</name><vendor>OnePlus</vendor>
+<description>OnePlus Nord 6 12/512 ГБ Pitch Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="5bf975ff5665" available="true">
+<url>https://youz.store/model?m=oneplus-nord-ce-6&amp;mem=8%2F256+%D0%93%D0%91&amp;c=Fresh+Blue+Slim</url><price>32990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-oneplus-nord-ce-6.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>OnePlus Nord CE 6 8/256 ГБ Fresh Blue Slim</name><vendor>OnePlus</vendor>
+<description>OnePlus Nord CE 6 8/256 ГБ Fresh Blue Slim — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="8f9513754c3c" available="true">
 <url>https://youz.store/model?m=realme-c100i&amp;mem=4%2F64+%D0%93%D0%91&amp;c=Silver</url><price>12990</price>
@@ -3284,6 +3417,20 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Realme C85 Pro 8/256 ГБ Peacock Green</name><vendor>Realme</vendor>
 <description>Realme C85 Pro 8/256 ГБ Peacock Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="3b763e3b7045" available="true">
+<url>https://youz.store/model?m=realme-16&amp;mem=8%2F256+%D0%93%D0%91&amp;c=White+Swan</url><price>28990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-realme-16.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Realme 16 8/256 ГБ White Swan</name><vendor>Realme</vendor>
+<description>Realme 16 8/256 ГБ White Swan — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="cb3596c7bfd7" available="true">
+<url>https://youz.store/model?m=realme-16&amp;mem=8%2F256+%D0%93%D0%91&amp;c=Black+Cloud</url><price>29990</price>
+<currencyId>RUR</currencyId><categoryId>7</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-realme-16.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Realme 16 8/256 ГБ Black Cloud</name><vendor>Realme</vendor>
+<description>Realme 16 8/256 ГБ Black Cloud — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="50ec05f6187e" available="true">
 <url>https://youz.store/model?m=realme-16-pro&amp;mem=8%2F256+%D0%93%D0%91&amp;c=Gold</url><price>32990</price>
@@ -3978,6 +4125,34 @@
 <name>Redmi A7 Pro 4/128 ГБ Mist Blue</name><vendor>Xiaomi</vendor>
 <description>Redmi A7 Pro 4/128 ГБ Mist Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="6150a77d9b46" available="true">
+<url>https://youz.store/model?m=%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-dyson-airstrait-ht03&amp;opt=%D0%B1%D0%B5%D0%B7+%D0%BA%D0%B5%D0%B9%D1%81%D0%B0&amp;c=Ceramic+Pink</url><price>31990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-airstrait-ht03.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Выпрямитель Dyson Airstrait HT03 без кейса Ceramic Pink</name><vendor>Выпрямитель</vendor>
+<description>Выпрямитель Dyson Airstrait HT03 без кейса Ceramic Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="186ac82b2e49" available="true">
+<url>https://youz.store/model?m=%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-dyson-airstrait-ht03&amp;c=Plum%2FCopper</url><price>35990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-airstrait-ht03.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Выпрямитель Dyson Airstrait HT03 Plum/Copper</name><vendor>Выпрямитель</vendor>
+<description>Выпрямитель Dyson Airstrait HT03 Plum/Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="66bd7c2424b9" available="true">
+<url>https://youz.store/model?m=%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-dyson-airstrait-ht02&amp;c=Ceramic+Pink</url><price>33990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-airstrait-ht02.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Выпрямитель Dyson Airstrait HT02 Ceramic Pink</name><vendor>Выпрямитель</vendor>
+<description>Выпрямитель Dyson Airstrait HT02 Ceramic Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="0682d8ba8ac4" available="true">
+<url>https://youz.store/model?m=%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-dyson-airstrait-ht02&amp;c=Jasper+Plum</url><price>33990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-airstrait-ht02.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Выпрямитель Dyson Airstrait HT02 Jasper Plum</name><vendor>Выпрямитель</vendor>
+<description>Выпрямитель Dyson Airstrait HT02 Jasper Plum — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="aa65385817e6" available="true">
 <url>https://youz.store/model?m=%D0%B2%D1%8B%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-dyson-airstrait-ht01&amp;opt=%D0%B1%D0%B5%D0%B7+%D0%BA%D0%B5%D0%B9%D1%81%D0%B0&amp;c=Blue%2FCopper</url><price>32990</price>
 <currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-d-ht01.webp</picture>
@@ -4068,6 +4243,27 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Выпрямитель Dyson Airstrait HT01 Kanzan Pink</name><vendor>Выпрямитель</vendor>
 <description>Выпрямитель Dyson Airstrait HT01 Kanzan Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="d8f8ed00885d" available="true">
+<url>https://youz.store/model?m=%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0-dyson-tp10&amp;c=White%2FSilver</url><price>45990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-tp10.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Очиститель воздуха Dyson TP10 White/Silver</name><vendor>Очиститель</vendor>
+<description>Очиститель воздуха Dyson TP10 White/Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="b4e23adccf70" available="true">
+<url>https://youz.store/model?m=%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0-dyson-ph05&amp;c=Gold%2FWhite</url><price>85990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-ph05-gold-white.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Очиститель воздуха Dyson PH05 Gold/White</name><vendor>Очиститель</vendor>
+<description>Очиститель воздуха Dyson PH05 Gold/White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="63f51a417e9b" available="true">
+<url>https://youz.store/model?m=%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0-dyson-ph05&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Gold%2FWhite</url><price>92990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-ph05-gold-white.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Очиститель воздуха Dyson PH05 RU вилка Gold/White</name><vendor>Очиститель</vendor>
+<description>Очиститель воздуха Dyson PH05 RU вилка Gold/White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="c7299b8064ea" available="true">
 <url>https://youz.store/model?m=%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0-dyson-hushjet&amp;c=Black%2FTeal</url><price>37990</price>
@@ -4209,6 +4405,20 @@
 <name>Beats Solo 4 Cloud Pink</name><vendor>Beats</vendor>
 <description>Beats Solo 4 Cloud Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="a57d0cd63710" available="true">
+<url>https://youz.store/model?m=beats-powerbeats-fit-black</url><price>18990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-beats-powerbeats-fit-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Beats Powerbeats Fit Black</name><vendor>Beats</vendor>
+<description>Beats Powerbeats Fit Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="6861f9ad85ee" available="true">
+<url>https://youz.store/model?m=beats-powerbeats-pro</url><price>17990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-beats-powerbeats-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Beats Powerbeats Pro</name><vendor>Beats</vendor>
+<description>Beats Powerbeats Pro — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="a58c227facb0" available="true">
 <url>https://youz.store/model?m=beats-solo-buds-matte-black</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-bt-solobuds-black.webp</picture>
@@ -4222,6 +4432,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Beats Solo Buds Red</name><vendor>Beats</vendor>
 <description>Beats Solo Buds Red — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="4e0cbde9e976" available="true">
+<url>https://youz.store/model?m=beats-studio-pro-black</url><price>20990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-beats-studio-pro-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Beats Studio Pro Black</name><vendor>Beats</vendor>
+<description>Beats Studio Pro Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="85b510539b7b" available="true">
 <url>https://youz.store/model?m=marshall-major-v-black</url><price>6990</price>
@@ -4293,6 +4510,13 @@
 <name>Samsung Galaxy Buds 3 FE Black</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy Buds 3 FE Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="4d1df36143f4" available="true">
+<url>https://youz.store/model?m=samsung-galaxy-buds-3-pro&amp;c=Silver</url><price>13990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-buds-3-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Samsung Galaxy Buds 3 Pro Silver</name><vendor>Samsung</vendor>
+<description>Samsung Galaxy Buds 3 Pro Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="dc199f36125e" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-buds-core&amp;c=Black</url><price>4990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-sw-budscore.webp</picture>
@@ -4306,6 +4530,76 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Samsung Galaxy Buds Core White</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy Buds Core White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="3cf3d0656c4b" available="true">
+<url>https://youz.store/model?m=sony-wf-1000xm5-black</url><price>18990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wf-1000xm5-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WF-1000XM5 Black</name><vendor>Sony</vendor>
+<description>Sony WF-1000XM5 Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="9448dbe8b968" available="true">
+<url>https://youz.store/model?m=sony-wf-1000xm6-silver</url><price>24990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wf-1000xm6-silver.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WF-1000XM6 Silver</name><vendor>Sony</vendor>
+<description>Sony WF-1000XM6 Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="292b690f89ad" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm5-black</url><price>22990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm5-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM5 Black</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM5 Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="967be2c8dbd7" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm5-blue</url><price>21990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm5-blue.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM5 Blue</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM5 Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="9c01892fa116" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm5-silver</url><price>22990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm5-silver.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM5 Silver</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM5 Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="66eb748fae43" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm6-blue</url><price>28990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm6-blue.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM6 Blue</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM6 Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="4c3fc67d87e6" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm6-pink</url><price>28990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm6-pink.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM6 Pink</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM6 Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="2efaa26a4c5e" available="true">
+<url>https://youz.store/model?m=sony-wh-1000xm6-silver</url><price>28990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-1000xm6-silver.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-1000XM6 Silver</name><vendor>Sony</vendor>
+<description>Sony WH-1000XM6 Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="8ed688c5b3fb" available="true">
+<url>https://youz.store/model?m=sony-wh-ult900n-gray</url><price>14990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-ult900n-gray.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-ULT900N Gray</name><vendor>Sony</vendor>
+<description>Sony WH-ULT900N Gray — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="9ad8a2af54f1" available="true">
+<url>https://youz.store/model?m=sony-wh-ch720n-black</url><price>9990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-sony-wh-ch720n-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Sony WH-CH720N Black</name><vendor>Sony</vendor>
+<description>Sony WH-CH720N Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="60946161e48f" available="true">
 <url>https://youz.store/model?m=sony-wh-ch720n-white</url><price>9990</price>
@@ -4369,6 +4663,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Google Fitbit Air Obsidian</name><vendor>Google</vendor>
 <description>Google Fitbit Air Obsidian — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="5ac10cca2484" available="true">
+<url>https://youz.store/model?m=google-fitbit-air-pokemon-sleep-blue</url><price>13990</price>
+<currencyId>RUR</currencyId><categoryId>10</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-google-fitbit-air-pokemon-sleep-blue.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Google Fitbit Air Pokemon Sleep Blue</name><vendor>Google</vendor>
+<description>Google Fitbit Air Pokemon Sleep Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="785df981f632" available="true">
 <url>https://youz.store/model?m=garmin-cirqa-blue-l-xl-</url><price>24990</price>
@@ -4643,6 +4944,20 @@
 <name>Ray-Ban Meta Wayfarer Gen 2 размер L Shiny Gray, Transitions Sapphire</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Wayfarer Gen 2 размер L Shiny Gray, Transitions Sapphire — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="529bf73abc1b" available="true">
+<url>https://youz.store/model?m=canon-mark-3-powershot-g7x-black</url><price>107990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-canon-powershot-g7x-mark-3-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Canon Mark 3 PowerShot G7X Black</name><vendor>Canon</vendor>
+<description>Canon Mark 3 PowerShot G7X Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="3e8d672e7e5b" available="true">
+<url>https://youz.store/model?m=canon-mark-3-powershot-g7x-silver</url><price>106990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-canon-powershot-g7x-mark-3-silver.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Canon Mark 3 PowerShot G7X Silver</name><vendor>Canon</vendor>
+<description>Canon Mark 3 PowerShot G7X Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="c02f159b28ca" available="true">
 <url>https://youz.store/model?m=dji-osmo-360-2-adventure</url><price>51990</price>
 <currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-cam-dji-osmo-360-2.webp</picture>
@@ -4853,6 +5168,13 @@
 <name>Instax Mini Evo Cinema Black</name><vendor>Instax</vendor>
 <description>Instax Mini Evo Cinema Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="e345ec46d374" available="true">
+<url>https://youz.store/model?m=instax-mini-evo-pink</url><price>23990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-instax-mini-evo-pink.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Instax Mini Evo Pink</name><vendor>Instax</vendor>
+<description>Instax Mini Evo Pink — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="fae5c0f10069" available="true">
 <url>https://youz.store/model?m=gopro-hero-13-black</url><price>36990</price>
 <currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-cam-gopro-h13.webp</picture>
@@ -4866,6 +5188,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>GoPro Hero 13 Black Accessory Bundle 64GB</name><vendor>GoPro</vendor>
 <description>GoPro Hero 13 Black Accessory Bundle 64GB — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="51a85dc4a732" available="true">
+<url>https://youz.store/model?m=gopro-hero-12-black</url><price>28990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-gopro-hero-12-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>GoPro Hero 12 Black</name><vendor>GoPro</vendor>
+<description>GoPro Hero 12 Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="edeba32d2df7" available="true">
 <url>https://youz.store/model?m=gopro-max-2-8k-</url><price>32990</price>
@@ -4895,12 +5224,40 @@
 <name>Insta360 GO 3S 128GB White</name><vendor>Insta360</vendor>
 <description>Insta360 GO 3S 128GB White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="451e3ab5529d" available="true">
+<url>https://youz.store/model?m=insta360-go-3s-retro-bundle-128gb-red</url><price>26990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-insta360-go-3s-retro-bundle-128gb-red.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Insta360 GO 3S Retro Bundle 128GB Red</name><vendor>Insta360</vendor>
+<description>Insta360 GO 3S Retro Bundle 128GB Red — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="4e4aef895ac9" available="true">
+<url>https://youz.store/model?m=insta360-go-3s-retro-bundle-64gb-red</url><price>23990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-insta360-go-3s-retro-bundle-64gb-red.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Insta360 GO 3S Retro Bundle 64GB Red</name><vendor>Insta360</vendor>
+<description>Insta360 GO 3S Retro Bundle 64GB Red — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="86e38d531608" available="true">
 <url>https://youz.store/model?m=insta360-go-3s-retro-bundle-64gb-white</url><price>21990</price>
 <currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-cam-ins-go3s.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Insta360 GO 3S Retro Bundle 64GB White</name><vendor>Insta360</vendor>
 <description>Insta360 GO 3S Retro Bundle 64GB White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="95bf5fabb8bb" available="true">
+<url>https://youz.store/model?m=insta360-go-ultra-standard-black</url><price>29990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-insta360-go-ultra-standard-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Insta360 GO Ultra Standard Black</name><vendor>Insta360</vendor>
+<description>Insta360 GO Ultra Standard Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="185c65a4dac6" available="true">
+<url>https://youz.store/model?m=insta360-go-ultra-standard-white</url><price>29990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-insta360-go-ultra-standard-white.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Insta360 GO Ultra Standard White</name><vendor>Insta360</vendor>
+<description>Insta360 GO Ultra Standard White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="2ab7d3712a80" available="true">
 <url>https://youz.store/model?m=insta360-luna-ultra</url><price>56990</price>
@@ -4929,6 +5286,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Insta360 X4 Air</name><vendor>Insta360</vendor>
 <description>Insta360 X4 Air — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="de482f9a8554" available="true">
+<url>https://youz.store/model?m=insta360-x5</url><price>38990</price>
+<currencyId>RUR</currencyId><categoryId>12</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-insta360-x5.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Insta360 X5</name><vendor>Insta360</vendor>
+<description>Insta360 X5 — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="59c591e68d28" available="true">
 <url>https://youz.store/model?m=insta360-x5-black</url><price>37990</price>
@@ -4999,6 +5363,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Nintendo Switch Lite Coral</name><vendor>Nintendo</vendor>
 <description>Nintendo Switch Lite Coral — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="ccc28b097c40" available="true">
+<url>https://youz.store/model?m=nintendo-switch-lite-gray</url><price>19990</price>
+<currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-nintendo-switch-lite-gray.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Nintendo Switch Lite Gray</name><vendor>Nintendo</vendor>
+<description>Nintendo Switch Lite Gray — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="174fcff35ef0" available="true">
 <url>https://youz.store/model?m=nintendo-switch-lite-torquosie</url><price>19990</price>
@@ -5168,6 +5539,20 @@
 <name>DualSense Edge White</name><vendor>Sony</vendor>
 <description>DualSense Edge White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="7cbb644c91ff" available="true">
+<url>https://youz.store/model?m=dualsense-gta-vi-black</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dualsense-gta-vi-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>DualSense GTA VI Black</name><vendor>Sony</vendor>
+<description>DualSense GTA VI Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="208ca4de233f" available="true">
+<url>https://youz.store/model?m=dualsense-gta-vi-white</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dualsense-gta-vi-white.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>DualSense GTA VI White</name><vendor>Sony</vendor>
+<description>DualSense GTA VI White — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="d60e59e3164b" available="true">
 <url>https://youz.store/model?m=dualsense-remix-green</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-c043.webp</picture>
@@ -5245,6 +5630,13 @@
 <name>MagSafe Charger 2m</name><vendor>MagSafe</vendor>
 <description>MagSafe Charger 2m — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="ad3a4d1e5eec" available="true">
+<url>https://youz.store/model?m=airtag-1pac-2gen</url><price>2990</price>
+<currencyId>RUR</currencyId><categoryId>14</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-airtag-2gen.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>AirTag 1Pac 2Gen</name><vendor>AirTag</vendor>
+<description>AirTag 1Pac 2Gen — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="dfd06edbd97f" available="true">
 <url>https://youz.store/model?m=magsafe-charger-1m</url><price>3990</price>
 <currencyId>RUR</currencyId><categoryId>14</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-c053.webp</picture>
@@ -5265,6 +5657,244 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="200aa5f11626" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-cyclone-v10-total-clean-sv12&amp;c=Red%2FIron</url><price>42990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-cyclone-v10-total-clean-sv12-red-iron.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="31f290787755" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-gen5-sv23-detect-absolute&amp;c=Purple</url><price>72990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-gen5-sv23-detect-absolute-purple.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson Gen5 SV23 Detect Absolute Purple</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson Gen5 SV23 Detect Absolute Purple — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="0409e415fcd4" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-gen5-sv23-detect-absolute&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Purple</url><price>81990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-gen5-sv23-detect-absolute-purple.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson Gen5 SV23 Detect Absolute RU вилка Purple</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson Gen5 SV23 Detect Absolute RU вилка Purple — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="427cb8e6c73a" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v12s-detect-slim-submarine&amp;c=Yellow%2FNickel</url><price>47990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v12s-detect-slim-submarine-yellow-nickel.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="cc2626654cd4" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v15-sv47-detect-absolute&amp;c=Yellow%2FNickel</url><price>57990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v15-sv47-detect-absolute-yellow-nickel.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="d27241194d20" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v15s-sv47-detect-submarine&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Yellow%2FNickel</url><price>65990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v15s-sv47-detect-submarine-yellow-nickel.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson V15s SV47 Detect Submarine RU вилка Yellow/Nickel</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson V15s SV47 Detect Submarine RU вилка Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="74a92c1c0afc" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v16-piston-animal-sv53&amp;c=Matte+Black%2FCopper</url><price>68990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v16-piston-animal-sv53-matte-black-copper.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="31e9c2166250" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v8-absolute-sv25&amp;c=Yellow%2FNickel</url><price>32990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v8-absolute-sv25-yellow-nickel.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="7b87cd220efe" available="true">
+<url>https://youz.store/model?m=%D1%80%D0%BE%D0%B1%D0%BE%D1%82-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-spot-scrub&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Black</url><price>101990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-spot-scrub-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Робот-пылесос Dyson Spot+Scrub RU вилка Black</name><vendor>Робот-пылесос</vendor>
+<description>Робот-пылесос Dyson Spot+Scrub RU вилка Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="7ec10e78b0e4" available="true">
+<url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F512+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>62990</price>
+<currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-s25-edge-titanium-jet-black.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Samsung Galaxy S25 Edge 12/512 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
+<description>Samsung Galaxy S25 Edge 12/512 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="0a91427bd590" available="true">
+<url>https://youz.store/model?m=magsafe-duo</url><price>13990</price>
+<currencyId>RUR</currencyId><categoryId>14</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-magsafe-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>MagSafe Duo</name><vendor>MagSafe</vendor>
+<description>MagSafe Duo — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="ee936b1bdc1c" available="true">
+<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B9</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Яндекс Станция Мини 3 Про Зеленый</name><vendor>Яндекс</vendor>
+<description>Яндекс Станция Мини 3 Про Зеленый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="5ba1c67bbff0" available="true">
+<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B5%D1%80%D1%8B%D0%B9</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Яндекс Станция Мини 3 Про Серый</name><vendor>Яндекс</vendor>
+<description>Яндекс Станция Мини 3 Про Серый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="a131322cd35f" available="true">
+<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B8%D0%BD%D0%B8%D0%B9</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Яндекс Станция Мини 3 Про Синий</name><vendor>Яндекс</vendor>
+<description>Яндекс Станция Мини 3 Про Синий — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="edfec644cae6" available="true">
+<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9</url><price>12990</price>
+<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Яндекс Станция Мини 3 Про Черный</name><vendor>Яндекс</vendor>
+<description>Яндекс Станция Мини 3 Про Черный — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="af8d7666239b" available="true">
+<url>https://youz.store/model?m=logitech-driving-force-shifter</url><price>7990</price>
+<currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-logitech-driving-force-shifter.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Logitech Driving Force Shifter</name><vendor>Logitech</vendor>
+<description>Logitech Driving Force Shifter — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="93cb4c28e1bf" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Havana%2C+Transitions+Brown</url><price>51990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Aviator Gen 3 Havana, Transitions Brown</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Aviator Gen 3 Havana, Transitions Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="f28b94f27a49" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Matte+Black%2C+Clear</url><price>45990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Clear</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="4c21f6dadab7" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Matte+Black%2C+Grey</url><price>45990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="8894dbf0aa22" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Shiny+Black%2C+Polarized+Green</url><price>44990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Polarized Green</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Polarized Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="85e8f0d3eff3" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Clear</url><price>44990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="ccb3509731c7" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Grey</url><price>45990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="a8631e777645" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Transparent+Ocean+Blue%2C+Transitions+Grey</url><price>48990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Transparent Ocean Blue, Transitions Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Transparent Ocean Blue, Transitions Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="16f18908df1b" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Shiny+Black%2C+Polarized+Green</url><price>44990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Shiny Black, Polarized Green</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Shiny Black, Polarized Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="611d85ada4d1" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Shiny+Black%2C+Transitions+Grey</url><price>46990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Shiny Black, Transitions Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Shiny Black, Transitions Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="9cb908557b0a" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Transparent+Black%2C+Transitions+Aquamarine</url><price>47990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Transparent Black, Transitions Aquamarine</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Transparent Black, Transitions Aquamarine — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="90626014162b" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Polished+Havana%2C+Gradient+Brown</url><price>50990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Polished Havana, Gradient Brown</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Polished Havana, Gradient Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="11d26b07c6f7" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Polished+Milky+Grey+Lilac%2C+Transitions+Copper</url><price>55990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Polished Milky Grey Lilac, Transitions Copper</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Polished Milky Grey Lilac, Transitions Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="209dfabc5718" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Clear</url><price>47990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Shiny Black, Clear</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Shiny Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="a005959c070f" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Grey</url><price>48990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Shiny Black, Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Shiny Black, Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="12e678d31c8b" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Polarized+Green</url><price>47990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Shiny Black, Polarized Green</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Shiny Black, Polarized Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="5612651ac3a3" available="true">
+<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Transitions+Green</url><price>52990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Zena Gen 3 Shiny Black, Transitions Green</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Zena Gen 3 Shiny Black, Transitions Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="d79b8c16f760" available="true">
+<url>https://youz.store/model?m=samsung-galaxy-fit3&amp;c=Pink+Gold</url><price>5990</price>
+<currencyId>RUR</currencyId><categoryId>10</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-fit3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Samsung Galaxy Fit3 Pink Gold</name><vendor>Samsung</vendor>
+<description>Samsung Galaxy Fit3 Pink Gold — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="f7846d251a43" available="true">
+<url>https://youz.store/model?m=samsung-galaxy-fit3&amp;c=Silver</url><price>5990</price>
+<currencyId>RUR</currencyId><categoryId>10</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-fit3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Samsung Galaxy Fit3 Silver</name><vendor>Samsung</vendor>
+<description>Samsung Galaxy Fit3 Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="bd8523195f50" available="true">
 <url>https://youz.store/model?m=%D0%B1%D0%B5%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BD%D0%BE%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-qi2-2-3-%D0%B2-1-ubear-balance-slim&amp;c=%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%B8%D1%81%D1%82%D1%8B%D0%B9</url><price>15990</price>
