@@ -76,6 +76,10 @@ def one_phone(im, model):
 NEW_ID = {l.strip() for l in (pathlib.Path(__file__).with_name('vk-novye-id.txt')).read_text(encoding='utf-8').splitlines()
           if l.strip() and not l.startswith('#')}
 
+# фото *-chisto.jpg — только у этих товаров: остальные уже прошли модерацию, смена фото отправит их на проверку заново
+CHISTO = {'iPhone 17 Pro 512 ГБ Blue', 'iPhone 17 Pro Max 256 ГБ Orange', 'iPhone 17 Pro 1 ТБ Silver',
+          'iPhone 17 Pro Max 1 ТБ Silver', 'iPhone 17 Pro Max 512 ГБ Silver'}
+
 def card_name(m, col):
     return '%s-%s-odin.jpg' % (slug(m), slug(col))
 
@@ -121,6 +125,9 @@ for gi, (m, d) in enumerate(M.items(), 1):
         salt = 'vk2|' if '%s %s %s' % (m, mem, col) in NEW_ID else 'vk|'
         oid = int(hashlib.md5((salt + '%s|%s|%s' % (m, mem, col)).encode()).hexdigest()[:10], 16) % 10**9
         img = ('https://youz.store/vk/' + card_name(m, col)) if (OUT / card_name(m, col)).exists() else PH.get((m, col), '')
+        if '%s %s %s' % (m, mem, col) in CHISTO:
+            cl = '%s-%s-chisto.jpg' % (slug(m), slug(col))
+            if (OUT / cl).exists(): img = 'https://youz.store/vk/' + cl
         url = URL.get(m, 'https://youz.store/catalog') + '?' + 'mem=%s&c=%s' % (mem.replace(' ', '+'), col.replace(' ', '+'))
         sims = sorted({r['Опция'].strip() for r in rows if r['Модель'] == m and r['Память'].strip() == mem and r['Цвет'].strip() == col})
         descr = ('%s %s, цвет %s — новый, оригинал, гарантия магазина 12 месяцев. Варианты SIM: %s. '
