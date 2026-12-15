@@ -483,7 +483,7 @@ corp_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<aside class="pg-side"><div><span>Оплата</span><b>по счёту</b></div><div><span>Документы</span><b>закрывающие</b></div>'
              '<div><span>Доставка</span><b>в офис по городу</b></div><div><span>Гарантия</span><b>12 месяцев</b></div></aside></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Что можно подарить</h2><div class="pg-cards">%s</div></div></section>'
-             '<section class="pg-sec" id="podborki"><div class="wrap"><h2 class="pg-h2">Готовые подборки по бюджету на сотрудника</h2><p style="color:var(--muted);margin:-8px 0 18px">Цены на сегодня, в наличии в магазине. Можно сочетать: руководителям технику, остальным сертификаты.</p><div class="pg-cards">BUDGETS</div></div></section>'
+             '<section class="pg-sec" id="podborki"><div class="wrap"><h2 class="pg-h2">Готовые подборки по бюджету на сотрудника</h2><p style="color:var(--muted);margin:-8px 0 18px">Цены на сегодня, в наличии в магазине. Можно сочетать: руководителям технику, остальным сертификаты.</p><div class="pg-cards">BUDGETS</div><p style="color:var(--muted);margin:18px 0 0">Цены указаны для розничных покупателей. Стоимость при оплате по счёту для юрлиц и ИП рассчитаем под ваш заказ.</p></div></section>'
              '<section class="pg-sec"><div class="wrap"><h2 class="pg-h2">Как заказать</h2><ol class="pg-steps">'
              '<li><b>Напишите или позвоните</b><span><a href="tel:+73467362404">+7 (3467) 36-24-04</a> — сколько нужно подарков и бюджет на человека.</span></li>'
              '<li><b>Получите подборку</b><span>Пришлём варианты под бюджет: техника, сертификаты или их сочетание.</span></li>'
