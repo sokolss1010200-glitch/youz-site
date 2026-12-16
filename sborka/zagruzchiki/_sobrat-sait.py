@@ -218,6 +218,16 @@ if FEED.exists():
         gp.write_text(gfeed, encoding='utf-8')
     print('фид Google: товаров', len(items))
 
+# Страницы без своего блока в seo/ (выкуп, отзыв): старый загрузчик подменял их текст содержимым pages/trade-in.html — оставляем их текст, код берём с нашего домена
+for f in SITE.glob('*.html'):
+    t = f.read_text(encoding='utf-8')
+    if "K='yz-ref'" in t or (FULL and f.stem in ('otzyv', 'vykup-iphone')):
+        n = SK.page(t)
+        if n != t:
+            f.write_text(n, encoding='utf-8')
+            if f.stem not in SKIP:
+                changed.append(f.stem)
+
 # Фото и файлы — на нашем хостинге: img/ и docs/ из корня копируем в site/, ссылки на jsDelivr (отказывает репозиториям > 50 МБ) меняем на свои
 import shutil as _sh
 for d in ('img', 'docs'):
