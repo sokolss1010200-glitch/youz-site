@@ -43,7 +43,7 @@ except Exception as e:
 
 # --- фото как на сайте: столбец «Фото», замены PHOTO_FIX, запасные PHOTO_EXTRA и WATCH_PH из youz.js ---
 _JS = (REPO / 'youz.js').read_text(encoding='utf-8')
-_IMGB = 'https://cdn.jsdelivr.net/gh/%s@main/' % REPO_NAME
+_IMGB = 'https://youz.store/'  # фото лежат на нашем хостинге (site/img)
 def _jsobj(name):
     mm = re.search(r'const ' + name + r'\s*=\s*(\{.*?\});', _JS, re.S)
     if not mm:
@@ -59,7 +59,7 @@ def photo_of(r):
     if mm:
         if 'yz-a' + mm.group(1) in PH_FIX:
             return PH_FIX['yz-a' + mm.group(1)]
-        return 'https://cdn.jsdelivr.net/gh/%s@main/img/yz-h%s.webp' % (REPO_NAME, mm.group(1))
+        return _IMGB + 'img/yz-h%s.webp' % mm.group(1)
     w = PH_WATCH.get(r['Модель'] + '|' + r['Цвет'])
     if w:
         return _IMGB + 'img/yz-w-' + w + '.webp'
@@ -103,7 +103,7 @@ for r in csv.DictReader(open(REPO / 'data/accessories.csv', encoding='utf-8')):
     m = M.setdefault(n, {'cat': ACC, 'grp': '', 'v': [], 'photo': ''})
     m['v'].append({'mem': '', 'opt': '', 'col': (r['Цвет'] or '').strip(), 'price': pr, 'card': 0})
     if not m['photo'] and r['Фото']:
-        m['photo'] = r['Фото'] if r['Фото'].startswith('http') else 'https://cdn.jsdelivr.net/gh/%s@main/%s' % (REPO_NAME, r['Фото'])
+        m['photo'] = r['Фото'] if r['Фото'].startswith('http') else _IMGB + r['Фото']
 for n, m in M.items():
     if m['cat'] == ACC:
         m['grp'] = ACC_TYPE.get(n) or ('Стилусы' if 'Pencil' in n else 'Зарядки' if 'Power Adapter' in n else m['grp'])
@@ -551,6 +551,20 @@ def acc_link(p):
     return ('<h2>Аксессуары для %s</h2><p><a href="/%s">Чехлы, защитные стёкла и зарядки для %s</a> — в наличии в магазине ЮZ.</p>' % (
         esc(base), u, esc(base))) if u else ''
 
+# «Кому подойдёт» — тот же текст, что показывает youz.js (константа FIT)
+_FIT = json.loads(re.search(r'^const FIT=(\{.*\});$', _JS, re.M).group(1))
+def fit_html(p):
+    n = (p.get('parent') or p)['name']
+    f = _FIT.get(n)
+    if not f or p.get('parent'):
+        return ''
+    prices = {q['name']: q for q in MP}
+    alt = [(t, m) for t, m in f['no'] if m in prices]
+    return '<h2>Кому подойдёт %s</h2><ul>%s</ul>%s' % (
+        esc(n), ''.join('<li>%s</li>' % esc(x) for x in f['yes']),
+        ('<h3>Лучше другая модель, если…</h3><ul>%s</ul>' % ''.join(
+            '<li>%s <a href="/%s">%s, от %s</a></li>' % (esc(t), prices[m]['url'], esc(m), rub(prices[m]['min'])) for t, m in alt)) if alt else '')
+
 def model_pre(p):
     cat = p['cat']
     if cat == ACC:
@@ -578,7 +592,7 @@ def model_pre(p):
             '%s<p>%s</p>%s<h2>Цены на %s</h2>%s%s<h2>Вопросы и ответы</h2>%s</section></div>') % (
         crumbs(cr), esc(p['name']),
         ('<img src="%s" alt="%s" width="560" height="560" loading="lazy">' % (esc(p['photo']), esc(p['name']))) if p['photo'] else '',
-        esc(lead), extra, esc(p['name']), variants_table(p), kids_html(p) + acc_link(p), faq_html(model_faq(p)))
+        esc(lead), extra, esc(p['name']), variants_table(p), kids_html(p) + fit_html(p) + acc_link(p), faq_html(model_faq(p)))
 
 def model_ld(p):
     cat = p['cat']

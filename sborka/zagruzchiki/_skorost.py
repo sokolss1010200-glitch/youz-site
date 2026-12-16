@@ -80,7 +80,7 @@ class Skorost:
         return '/s/t-%s %dw, /t/%s %dw' % (m.group(1), w1, m.group(1), w0)
 
     def _thumb(self, u):
-        m = re.search(r'/img/([\w.-]+\.webp)$', u) if 'jsdelivr.net/gh/' in u else None
+        m = re.search(r'/img/([\w.-]+\.webp)$', u) if 'jsdelivr.net/gh/' in u or u.startswith('https://youz.store/img/') else None
         if m and m.group(1) in self.thumbs:
             return '/s/' + m.group(1)
         m = re.match(r'(?:https://youz\.store)?/t/([\w.-]+\.webp)$', u)
@@ -96,8 +96,8 @@ class Skorost:
         # 2) загрузчик → прямое подключение youz.js с нашего домена
         def loader(m):
             model, repo, sha = m.group(1), m.group(2), m.group(3)
-            return ('<script>%swindow.YZ_BASE=\'https://cdn.jsdelivr.net/gh/%s@%s/\';</script>\n'
-                    '<script src="/youz.js?v=%s" defer></script>' % (model, repo, sha, self.jsv))
+            return ('<script>%swindow.YZ_BASE=\'https://youz.store/\';</script>\n'
+                    '<script src="/youz.js?v=%s" defer></script>' % (model, self.jsv))
         page = re.sub(r"<script>\n\(function\(\)\{(.*?)var R='([^']+)',P='[^']*',K='yz-ref',S='([0-9a-f]{40})'.*?\n\}\)\(\);\n</script>",
                       loader, page, count=1, flags=re.S)
         page = re.sub(r'<script src="/youz\.js\?v=[0-9a-f]+" defer>', '<script src="/youz.js?v=%s" defer>' % self.jsv, page)

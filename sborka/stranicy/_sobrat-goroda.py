@@ -490,7 +490,7 @@ corp_main = ('<main id="top" class="pg"><section class="pg-hero"><div class="wra
              '<li><b>Оплатите по счёту</b><span>Выставим счёт по вашим реквизитам, передадим закрывающие документы.</span></li>'
              '<li><b>Получите подарки</b><span>Привезём в офис по Ханты-Мансийску или выдадим в магазине.</span></li></ol></div></section>'
              '<section class="pg-sec"><div class="wrap faq"><div style="display:grid;gap:16px;align-content:start"><h2>Вопросы компаний</h2>'
-             '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>').replace('BUDGETS', corp_budget_html).replace('PDFURL', 'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/docs/kp-youz-korporativnye-podarki.pdf') % (corp_cards, faq_html(corp_faq))
+             '<p style="color:var(--muted)">Позвоните: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p></div>%s</div></section></main>').replace('BUDGETS', corp_budget_html).replace('PDFURL', 'https://youz.store/docs/kp-youz-korporativnye-podarki.pdf') % (corp_cards, faq_html(corp_faq))
 corp_title = 'Корпоративные подарки сотрудникам в Ханты-Мансийске — техника Apple и сертификаты | ЮZ Store'
 emit('dlya-kompaniy', page_shell(corp_main, corp_title), corp_title,
      'Корпоративные подарки в Ханты-Мансийске: подарочные сертификаты от 3 000 ₽, AirPods, Apple Watch, iPhone. Оплата по счёту, закрывающие документы, доставка в офис. Магазин ЮZ, Комсомольская, 49.',

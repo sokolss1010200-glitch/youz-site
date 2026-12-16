@@ -5,7 +5,7 @@
 import csv, hashlib, html, json, re, datetime, urllib.parse
 
 SITE = 'https://youz.store'
-IMGBASE = 'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/'
+IMGBASE = 'https://youz.store/'
 JS = open('youz.js', encoding='utf-8').read()
 
 def obj(name):

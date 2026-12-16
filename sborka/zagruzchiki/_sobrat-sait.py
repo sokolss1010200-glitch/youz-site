@@ -147,7 +147,7 @@ if FEED.exists():
         m = re.search(r'yz-a(\d{3})\.webp', u)
         if m and (REPO / 'img' / ('yz-h%s.webp' % m.group(1))).exists():
             src = REPO / 'img' / ('yz-h%s.webp' % m.group(1))
-        m = re.search(r'jsdelivr\.net/gh/[^/]+/[^@]+@[^/]+/(img/[^?#]+)', u)
+        m = re.search(r'(?:jsdelivr\.net/gh/[^/]+/[^@]+@[^/]+|youz\.store)/(img/[^?#]+)', u)
         if not src and m and (REPO / m.group(1)).exists():
             src = REPO / m.group(1)
         if not src and u.startswith('https://youz.store/t/') and (SITE / u[len('https://youz.store/'):]).exists():
@@ -217,6 +217,21 @@ if FEED.exists():
     if not gp.exists() or gp.read_text(encoding='utf-8') != gfeed:
         gp.write_text(gfeed, encoding='utf-8')
     print('фид Google: товаров', len(items))
+
+# Фото и файлы — на нашем хостинге: img/ и docs/ из корня копируем в site/, ссылки на jsDelivr (отказывает репозиториям > 50 МБ) меняем на свои
+import shutil as _sh
+for d in ('img', 'docs'):
+    (SITE / d).mkdir(exist_ok=True)
+    for f in (REPO / d).iterdir():
+        o = SITE / d / f.name
+        if f.is_file() and (not o.exists() or o.read_bytes() != f.read_bytes()):
+            _sh.copyfile(f, o)
+_JD = re.compile(r"https://cdn\.jsdelivr\.net/gh/sokolss1010200-glitch/youz-site@\w+/(?=img/|docs/|';)")
+for f in [*SITE.glob('*.html'), *SITE.glob('*.xml')]:
+    t = f.read_text(encoding='utf-8')
+    n = _JD.sub('https://youz.store/', t)
+    if n != t:
+        f.write_text(n, encoding='utf-8')
 
 # sitemap: все страницы, lastmod — из старой карты, у изменённых сегодня
 old = dict(re.findall(r'<loc>https://youz\.store/?([^<]*)</loc>\s*<lastmod>([^<]+)</lastmod>', (SITE / 'sitemap.xml').read_text()))

@@ -1,8 +1,8 @@
 (function(){if(window.YZ_BASE)return;var v=Math.floor(Date.now()/600000),u='https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/youz.css?v='+v;[].slice.call(document.querySelectorAll('link[href*="youz-site@main/youz.css"]')).forEach(function(l){if(l.href.indexOf('?v=')<0)l.href=u});if(!document.querySelector('link[href*="youz.css?v="]')){var l=document.createElement('link');l.rel='stylesheet';l.href=u;document.head.appendChild(l)}})();
 
 (function(){
-/* База файлов: загрузчик задаёт window.YZ_BASE (jsDelivr по коммиту); без него — @main */
-const YZB=window.YZ_BASE||'https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/';
+/* База фото — наш хостинг (site/img). jsDelivr не используем: он отказывает репозиториям больше 50 МБ */
+const YZB='https://youz.store/';
 /* скорость: content-visibility в youz.css; при переходе по якорю — верстаем всё сразу, чтобы прокрутка попала точно */
 (function(){var h=document.documentElement,off=function(){h.classList.add('cv-off')};if(location.hash)off();
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(a&&a.pathname===location.pathname&&a.hash)off()},true);
@@ -190,11 +190,10 @@ const IMG = {
 /* Фото Apple в высоком разрешении (оригиналы с сервера Apple, до 1100 px, img/yz-hNNN.webp).
    Заменяют уменьшенные копии yz-aNNN с Тильды (270–800 px), которые на больших карточках выглядели мыльно. */
 const HI=n=>YZB+'img/yz-h'+n+'.webp';
-/* Если картинка с jsDelivr не загрузилась (после нового коммита CDN тянет файлы заново, и первый запрос иногда срывается) —
-   пробуем ещё раз: сначала зеркало fastly.jsdelivr.net, потом ту же картинку из ветки main. Иначе вместо фото остаётся подпись. */
-addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG')return;const s=i.currentSrc||i.src,t=+(i.dataset.yzRetry||0);
-  if(t>=2||!/jsdelivr\.net\/gh\//.test(s))return;i.dataset.yzRetry=t+1;i.removeAttribute('srcset');
-  setTimeout(()=>{i.src=t===0?s.replace('//cdn.jsdelivr.net/','//fastly.jsdelivr.net/'):s.replace('//fastly.jsdelivr.net/','//cdn.jsdelivr.net/').replace(/@[0-9a-f]{7,40}\//,'@main/')},400)},true);
+/* Если фото с нашего хостинга не загрузилось — пробуем ещё раз, потом берём запасную копию с GitHub. Иначе вместо фото остаётся подпись. */
+addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG'||i.dataset.full)return;const s=i.currentSrc||i.src,t=+(i.dataset.yzRetry||0),m=/^https:\/\/youz\.store\/(img\/[\w.-]+)/.exec(s);
+  if(t>=2||!m)return;i.dataset.yzRetry=t+1;i.removeAttribute('srcset');
+  setTimeout(()=>{i.src=t===0?'https://youz.store/'+m[1]+'?r=1':'https://raw.githubusercontent.com/sokolss1010200-glitch/youz-site/main/'+m[1]},400)},true);
 for(let i=1;i<=96;i++){const n=String(i).padStart(3,'0');IMG['yz-a'+n]=HI(n)}
 const PHOTOS = {
   hero: { "Burgundy":IMG["iphone-18-pro-burgundy"], "Glacier":IMG["iphone-18-pro-glacier"], "Silver":IMG["iphone-18-pro-silver"], "Black":IMG["iphone-18-pro-black"] },
@@ -400,7 +399,7 @@ const stockTxt=(s,ex)=>!ex?['wait','Под заказ 1–3 дня']:s==='да'?
 function shortName(p){return p.n.replace(/^(Samsung Galaxy|Google Pixel|Apple Watch|Стайлер Dyson|Фен Dyson|Выпрямитель Dyson|Ray-Ban Meta|LEGO)\s*/i,'')||p.n}
 /* фото цвета; если у цвета нет фото — фото этой же модели в другом цвете; нарисованных заглушек нет */
 /* уменьшенные копии фото для карточек (site/s/, до 500 px) — только на youz.store; если копии нет, onerror вернёт полное фото */
-function thumb(u){if(!/(^|\.)youz\.store$/.test(location.hostname))return u;let m=/jsdelivr\.net\/gh\/.*\/img\/([\w.-]+\.webp)$/.exec(u);if(m)return '/s/'+m[1];
+function thumb(u){if(!/(^|\.)youz\.store$/.test(location.hostname))return u;let m=/(?:youz\.store|jsdelivr\.net\/gh\/.*)\/img\/([\w.-]+\.webp)$/.exec(u);if(m)return '/s/'+m[1];
   m=/^(?:https:\/\/youz\.store)?\/t\/([\w.-]+\.webp)$/.exec(u);return m?'/s/t-'+m[1]:u}
 function photoAny(p,c){return photoOf(c)||((p.cols||[]).map(photoOf).find(Boolean))||''}
 function art(p,c){
@@ -464,7 +463,7 @@ function openAcc(p,c){
       const st=accDlg._st;const d=e.target.closest('[data-ac]');if(d){st.c=st.p.cols[+d.dataset.ac];drawAcc();return}
       const v=variant(st.p,st.p.mem[0]||'',st.p.opt[0]||'',st.c.name);
       if(e.target.closest('.yzacc-cart')){addCart({n:st.p.n,mem:'',col:st.c.name,price:v.price,stock:'да'});closeAcc();return}
-      if(e.target.closest('.yzacc-one')){closeAcc();openLead({eyebrow:'Покупка в 1 клик',title:st.p.n,lines:[[st.p.n+(st.c.name?', '+st.c.name:''),rub(v.price)]],source:'1 клик: '+st.p.n})}});
+      if(e.target.closest('.yzacc-one')){closeAcc();openLead({eyebrow:'Покупка в 1 клик',title:st.p.n,lines:[[st.p.n+(st.c.name?', '+st.c.name:''),rub(v.price)]],order:{n:st.p.n,what:st.c.name||'',price:v.price,ph:photoAny(st.p,st.c),p:st.p},btn:'Заказать',source:'1 клик: '+st.p.n})}});
     addEventListener('keydown',e=>{if(accDlg.hidden)return;if(e.key==='Escape')closeAcc();
       if(e.key==='Tab'){const f=[...accDlg.querySelectorAll('button')];if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}})}
   accOpener=document.activeElement;accDlg._st={p,c:c||p.cols[0]};drawAcc();accDlg.hidden=false;document.body.style.overflow='hidden';accDlg.querySelector('.lead-x').focus();yzGoal('acc_open',{item:p.n})}
@@ -678,15 +677,42 @@ let leadCtx={};
 function tFormsAll(){return [...document.querySelectorAll('form.t-form, form.js-form-proccess')].filter(f=>!f.closest('#lead'))}
 function tildaForm(){const L=tFormsAll();return L.find(f=>[...f.querySelectorAll('input')].some(i=>/phone|телефон/i.test(i.name||'')))||L[0]}
 function hideTildaForm(){tFormsAll().forEach(f=>{const rec=f.closest('.t-rec,.r')||f;rec.classList.add('yz-hidden-form')})}
-function sumLines(){if(leadCtx.cart)return cart.map((it,i)=>[it.n+', '+it.mem+', '+it.col+(it.stock&&it.stock!=='да'?' ('+it.stock+')':''),rub(it.price),i]);return leadCtx.lines||[]}
-function drawSum(){const L=sumLines();let html=L.map(l=>`<div><span>${htm(l[0])}</span><b>${htm(l[1])}${leadCtx.cart?`<button type="button" data-rm="${l[2]}" aria-label="Убрать">×</button>`:''}</b></div>`).join('');
+/* форма заказа: телефон первым, маска +7, подсказка «что осталось», удобный способ ответа, аксессуары к заказу */
+const leadPhoneI=document.getElementById('leadPhone'),leadNameI=document.getElementById('leadName'),leadAgreeI=document.getElementById('leadAgree');
+(function(){const fn=leadNameI.closest('.field'),fp=leadPhoneI.closest('.field'),err=document.getElementById('leadErr'),ag=leadAgreeI.closest('.agree'),bt=document.getElementById('leadBtn'),fine=leadForm.querySelector('.fine');
+  leadNameI.placeholder='Как к вам обращаться';fp.querySelector('label').textContent='Номер телефона';fn.querySelector('label').innerHTML='Имя <small>по желанию</small>';
+  const chips=(id,type,nm,t,L)=>`<fieldset class="lead-ch" id="${id}"><legend>${t}</legend><div>${L.map((x,i)=>`<label><input type="${type}" name="${nm}" value="${x}"${type==='radio'&&!i?' checked':''}><span>${x}</span></label>`).join('')}</div></fieldset>`;
+  const up=document.createElement('div');up.id='leadUp';up.hidden=true;fn.before(up);fn.before(fp);
+  fn.insertAdjacentHTML('afterend',chips('leadHow','radio','leadHow','Как вам ответить',['Позвоните','Telegram','MAX'])+chips('leadPlus','checkbox','leadPlus','Что ещё нужно',['Рассрочка','Сдать старый телефон','Доставка']));
+  const ft=document.createElement('div');ft.className='lead-foot';leadForm.append(ft);
+  ft.append(ag,err);const h=document.createElement('p');h.id='leadHint';h.className='lead-hint';ft.append(h,bt);if(fine)ft.append(fine)})();
+/* номер: 8… и 9… приводим к +7 (…); другие страны (+375…) не трогаем */
+function fmtPhone(v){const t=v.trim();let d=t.replace(/\D/g,'');if(!d)return t[0]==='+'?'+':'';if(t[0]==='+'&&d[0]!=='7')return '+'+d.slice(0,15);
+  if(d[0]==='8'||d[0]==='7')d=d.slice(1);d=d.slice(0,10);return '+7'+(d?' ('+d.slice(0,3):'')+(d.length>3?') '+d.slice(3,6):'')+(d.length>6?'-'+d.slice(6,8):'')+(d.length>8?'-'+d.slice(8,10):'')}
+function phoneLeft(){const v=leadPhoneI.value.trim(),n=v.replace(/\D/g,'').length;return v[0]==='+'&&v[1]&&v[1]!=='7'?Math.max(0,10-n):Math.max(0,11-n)}
+function leadHint(){const L=[],n=phoneLeft();if(n)L.push(n===11?'номер телефона':'ещё '+n+' '+(n===1?'цифра':n<5?'цифры':'цифр')+' в номере');if(!leadAgreeI.checked)L.push('согласие');
+  const h=document.getElementById('leadHint');h.hidden=!L.length;h.textContent='Осталось указать: '+L.join(' и ')}
+leadPhoneI.addEventListener('input',e=>{const v=leadPhoneI.value,end=leadPhoneI.selectionStart===v.length;if(end&&!/^delete/.test(e.inputType||''))leadPhoneI.value=fmtPhone(v);leadHint()});
+leadPhoneI.addEventListener('blur',()=>{leadPhoneI.value=fmtPhone(leadPhoneI.value);if(leadPhoneI.value==='+7')leadPhoneI.value='';leadHint()});
+leadAgreeI.addEventListener('change',leadHint);
+const leadPick=id=>[...document.querySelectorAll('#'+id+' input:checked')].map(x=>x.value);
+/* к заказу предлагаем по одному товару: стекло, чехол, зарядка (если подходят к модели) */
+function leadUps(o){if(!o||!o.p||o.p.cat===ACC)return [];const all=accFor(o.p);return ['Защитные стёкла','Чехлы','Зарядки'].map(g=>all.find(a=>a.grp===g)).filter(Boolean)}
+function orderTotal(){const o=leadCtx.order;return o?o.price+(leadCtx.ups||[]).filter(u=>u.on).reduce((a,u)=>a+u.a.min,0):0}
+document.getElementById('leadUp').addEventListener('change',e=>{const i=e.target.dataset.up;if(i==null)return;leadCtx.ups[i].on=e.target.checked;drawSum()});
+function sumLines(){if(leadCtx.order)return [[leadCtx.order.n+(leadCtx.order.what?', '+leadCtx.order.what:''),rub(leadCtx.order.price)],...(leadCtx.ups||[]).filter(u=>u.on).map(u=>[u.a.n,rub(u.a.min)])];if(leadCtx.cart)return cart.map((it,i)=>[it.n+', '+it.mem+', '+it.col+(it.stock&&it.stock!=='да'?' ('+it.stock+')':''),rub(it.price),i]);return leadCtx.lines||[]}
+function drawSum(){const o=leadCtx.order;if(o){const t=orderTotal();document.getElementById('leadSum').innerHTML=`<div class="lead-o">${o.ph?`<img src="${htm(o.ph)}" alt="">`:''}<p><b>${htm(o.n)}</b>${o.what?`<span>${htm(o.what)}</span>`:''}<span>Самовывоз: Комсомольская, 49</span><strong>${rub(o.price)}</strong></p></div>${t>o.price?`<div class="lead-t"><span>Итого с аксессуарами</span><b>${rub(t)}</b></div>`:''}`;return}
+  const L=sumLines();let html=L.map(l=>`<div><span>${htm(l[0])}</span><b>${htm(l[1])}${leadCtx.cart?`<button type="button" data-rm="${l[2]}" aria-label="Убрать">×</button>`:''}</b></div>`).join('');
   if(leadCtx.cart){const t=cart.reduce((a,b)=>a+b.price,0);html+=`<div style="background:var(--ink);color:#fff"><span>Итого</span><b>${rub(t)}</b></div>`}
   document.getElementById('leadSum').innerHTML=html}
 document.getElementById('leadSum').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;cart.splice(+b.dataset.rm,1);updBadge();if(!cart.length){closeLead();return}drawSum()});
 let leadOpener=null;
 function openLead(ctx){leadCtx=ctx;if(lead.hidden)leadOpener=document.activeElement;yzGoal('lead_open',{source:ctx.source||''});lead.classList.remove('closing');document.getElementById('leadE').textContent=ctx.eyebrow||'Заявка';document.getElementById('leadT').textContent=ctx.title||'Оставьте заявку';
   document.getElementById('leadBtn').textContent=ctx.btn||'Отправить заявку';document.getElementById('leadErr').hidden=true;
-  drawSum();leadForm.hidden=false;leadOk.hidden=true;lead.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>document.getElementById('leadName').focus(),50)}
+  const buy=!!(ctx.order||ctx.cart),U=document.getElementById('leadUp');ctx.ups=leadUps(ctx.order).map(a=>({a,on:false}));lead.classList.toggle('lead-buy',buy);document.getElementById('leadPlus').hidden=!buy;
+  document.querySelectorAll('#leadPlus input').forEach(x=>x.checked=false);document.querySelector('#leadHow input').checked=true;
+  U.hidden=!ctx.ups.length;U.innerHTML=ctx.ups.length?'<b>Добавить к заказу</b>'+ctx.ups.map((u,i)=>`<label><input type="checkbox" data-up="${i}"><span>${htm(u.a.n)}${u.a.cols.length>1?' <small>цвет уточним</small>':''}</span><b>+ ${rub(u.a.min)}</b></label>`).join(''):'';leadHint();
+  drawSum();leadForm.hidden=false;leadOk.hidden=true;lead.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>(matchMedia('(pointer:coarse)').matches||innerWidth<700?document.getElementById('leadX'):leadPhoneI).focus({preventScroll:true}),50)}
 function closeLead(now){if(lead.hidden)return;if(!now&&!reduce){if(lead.classList.contains('closing'))return;lead.classList.add('closing');setTimeout(()=>{if(lead.classList.contains('closing'))closeLead(true)},190);return}lead.classList.remove('closing');if(leadOk.hidden)yzGoal('lead_close',{source:leadCtx.source||'',phone:leadCtx._ph?'да':'нет'});lead.hidden=true;document.body.style.overflow='';if(leadOpener&&leadOpener.isConnected&&leadOpener.focus)leadOpener.focus({preventScroll:true});leadOpener=null}
 document.getElementById('leadX').onclick=closeLead;document.getElementById('leadDone').onclick=closeLead;
 lead.addEventListener('click',e=>{if(e.target===lead)closeLead()});
@@ -716,7 +742,7 @@ const REVIEWS={yandex:'https://yandex.ru/maps/org/yuz/103143665209/reviews/',gis
 document.querySelectorAll('[data-inst]').forEach(w=>{const r=w.querySelector('[data-inst-range]'),sum=w.querySelector('[data-inst-sum]'),pay=w.querySelector('[data-inst-pay]'),btn=w.querySelector('[data-inst-btn]');let m=36;
   const upd=()=>{const v=+r.value;sum.textContent=rub(v);pay.textContent=rub(Math.ceil(v/m));r.style.setProperty('--v',((v-r.min)/(r.max-r.min)*100).toFixed(1)+'%');btn.dataset.line='Рассрочка '+m+' мес: '+rub(v)+', '+rub(Math.ceil(v/m))+'/мес'};
   r.addEventListener('input',upd);w.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{m=+b.dataset.m;w.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()}));upd()});
-function composeComment(){const L=sumLines().map(l=>l[0]+(l[1]?': '+l[1]:''));if(leadCtx.cart)L.push('Итого: '+rub(cart.reduce((a,b)=>a+b.price,0)));return '['+(leadCtx.source||'Сайт')+'] '+L.join('; ')}
+function composeComment(){const L=sumLines().map(l=>l[0]+(l[1]?': '+l[1]:''));if(leadCtx.cart)L.push('Итого: '+rub(cart.reduce((a,b)=>a+b.price,0)));if(leadCtx.order&&orderTotal()>leadCtx.order.price)L.push('Итого: '+rub(orderTotal()));const how=leadPick('leadHow')[0],pl=leadPick('leadPlus');L.push('Ответить: '+(how==='Позвоните'?'звонком':how));if(pl.length&&lead.classList.contains('lead-buy'))L.push('Нужно: '+pl.join(', '));return '['+(leadCtx.source||'Сайт')+'] '+L.join('; ')}
 function setVal(f,re,val){const el=[...f.querySelectorAll('input,textarea')].find(i=>re.test(i.name||''));if(!el)return false;el.value=val;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));return true}
 function sendLead(d){return new Promise(res=>{const f=tildaForm();
   if(!f){/* свой хостинг: заявка уходит в /lead.php (журнал + Telegram + MAX) */
@@ -729,13 +755,13 @@ function sendLead(d){return new Promise(res=>{const f=tildaForm();
   let n=0;const iv=setInterval(()=>{n++;const okV=ok&&getComputedStyle(ok).display!=='none';const erV=er&&getComputedStyle(er).display!=='none'&&er.textContent.trim();
     if(okV){clearInterval(iv);res('ok')}else if(erV||n>40){clearInterval(iv);res(okV?'ok':(n>40?'ok?':'err'))}},200)})}
 leadForm.addEventListener('submit',async e=>{e.preventDefault();const name=document.getElementById('leadName').value.trim();const phone=document.getElementById('leadPhone').value.trim();const err=document.getElementById('leadErr');
-  if(phone.replace(/\D/g,'').length<10){err.hidden=false;yzGoal('lead_error',{why:'телефон',source:leadCtx.source||''});err.textContent='Введите телефон полностью, например +7 900 123-45-67.';return}
+  if(phoneLeft()){err.hidden=false;leadPhoneI.focus();yzGoal('lead_error',{why:'телефон',source:leadCtx.source||''});err.textContent='Введите телефон полностью, например +7 900 123-45-67.';return}
   const ag=document.getElementById('leadAgree');if(ag&&!ag.checked){err.hidden=false;yzGoal('lead_error',{why:'согласие',source:leadCtx.source||''});err.textContent='Отметьте согласие на обработку персональных данных.';ag.focus();return}
   err.hidden=true;const btn=document.getElementById('leadBtn');btn.disabled=true;btn.textContent='Отправляем…';
   const r=await sendLead({name,phone,comment:composeComment()});btn.disabled=false;
   if(r==='err'){err.hidden=false;yzGoal('lead_error',{why:'отправка',source:leadCtx.source||''});err.textContent='Не получилось отправить. Позвоните нам: +7 (3467) 36-24-04.';btn.textContent='Отправить ещё раз';return}
   if(leadCtx.cart){cart=[];updBadge()}
-  document.getElementById('leadOkT').textContent=r==='demo'?'Это тестовый режим: форма Тильды на странице не найдена, заявка никуда не ушла.':'Менеджер перезвонит вам в течение 15 минут в рабочее время.';
+  document.getElementById('leadOkT').textContent=r==='demo'?'Это тестовый режим: форма Тильды на странице не найдена, заявка никуда не ушла.':leadPick('leadHow')[0]==='Позвоните'?'Менеджер перезвонит вам в течение 15 минут в рабочее время.':'Менеджер ответит вам в '+leadPick('leadHow')[0]+' в рабочее время. Если не найдёт вас там по номеру, позвонит.';
   yzGoal('lead',{source:leadCtx.source||'Сайт'});
   try{const P=JSON.parse(localStorage.getItem('yz-promo-pop')||'{}');P.done=1;localStorage.setItem('yz-promo-pop',JSON.stringify(P))}catch(e){}
   leadForm.hidden=true;leadOk.hidden=false});
@@ -923,6 +949,10 @@ if(CAT){
 }
 
 /* ================= СТРАНИЦЫ МОДЕЛЕЙ (если на странице есть #yzModel) ================= */
+/* «Кому подойдёт»: характеристики со страниц Apple. Чистый JSON в одну строку — его же читает генератор страниц для поисковиков */
+const FIT={"iPhone 18 Pro Max":{"yes":["Нужен большой экран: 6,9″ и частота до 120 Гц.","Важна автономность: до 45 часов видео в версии eSIM, по данным Apple.","Много снимаете: у основной камеры переменная диафрагма, есть приближение 4× и 8× оптического качества.","Переносите тяжёлые видео по кабелю: USB 3, до 10 Гбит/с."],"no":[["Нужен телефон легче и компактнее: те же камеры и чип, экран 6,3″, вес 211 г вместо 249 г.","iPhone 18 Pro"],["Нужны экран 6,9″ и зум 8×, но переменная диафрагма не важна.","iPhone 17 Pro Max"]]},"iPhone 18 Pro":{"yes":["Хотите камеры Pro Max в корпусе поменьше: экран 6,3″, вес 211 г.","Любите снимать людей и предметы: диафрагма меняется, и фон можно размыть сильнее или слабее.","Часто приближаете: 4× и 8× оптического качества.","Весь день с телефоном: до 36 часов видео в версии eSIM, по данным Apple."],"no":[["Нужны экран побольше и больше часов без зарядки: 6,9″ и до 45 часов видео.","iPhone 18 Pro Max"],["Зум не нужен, а телефон хочется полегче: тоже 6,3″ и 120 Гц, вес 177 г.","iPhone 17"]]},"iPhone 17 Pro Max":{"yes":["Нужен большой экран: 6,9″ и частота до 120 Гц.","Важна автономность: до 39 часов видео в версии eSIM, по данным Apple.","Часто приближаете: три камеры по 48 Мп, 4× и 8× оптического качества."],"no":[["Нужны переменная диафрагма и чип новее: A20 Pro, экран того же размера.","iPhone 18 Pro Max"],["Хочется корпус поменьше с теми же камерами: 6,3″, вес 206 г вместо 233 г.","iPhone 17 Pro"]]},"iPhone 17 Pro":{"yes":["Нужен зум в компактном корпусе: 6,3″, приближение 4× и 8× оптического качества.","Играете и монтируете видео: чип A19 Pro и испарительная камера для охлаждения.","Переносите тяжёлые файлы по кабелю: USB 3, до 10 Гбит/с."],"no":[["Нужен экран побольше и больше часов без зарядки: 6,9″ и до 39 часов видео.","iPhone 17 Pro Max"],["Зум не нужен: тот же размер экрана и 120 Гц, вес 177 г вместо 206 г.","iPhone 17"],["Хотите переменную диафрагму и чип A20 Pro.","iPhone 18 Pro"]]},"iPhone 17":{"yes":["Нужен телефон на каждый день: экран 6,3″ до 120 Гц, вес 177 г.","Снимаете семью, поездки и еду: две камеры по 48 Мп, есть сверхширокий угол и макро.","Часто делаете селфи: фронтальная камера 18 Мп Center Stage.","Хватит заряда на день: до 30 часов видео в версии eSIM, по данным Apple."],"no":[["Часто снимаете издалека: нужна камера с приближением 4× и 8×.","iPhone 17 Pro"],["Вторая камера и 120 Гц не нужны: чип тоже A19.","iPhone 17e"]]},"iPhone 17e":{"yes":["Нужен новый iPhone без лишнего: чип A19, как у iPhone 17, и память от 256 ГБ.","Хочется телефон полегче: экран 6,1″, вес 169 г.","Хватает одной камеры: 48 Мп и приближение 2×.","Пользуетесь магнитной зарядкой: есть MagSafe до 15 Вт."],"no":[["Нужны экран 120 Гц и вторая, сверхширокоугольная камера.","iPhone 17"],["Часто снимаете издалека: нужен зум 4× и 8×.","iPhone 17 Pro"]]}};
+/* галерея: site/gal/<модель>-<цвет>-<N>.webp; 2 — камера, 3 — экран и камера, 4 — сзади */
+const GAL={"iPhone 18 Pro Max":[2,3,4],"iPhone 18 Pro":[2,3,4],"iPhone 17 Pro Max":[2,3,4],"iPhone 17 Pro":[2,3,4],"iPhone 17":[2,3,4],"iPhone 17e":[2,4]},GAL_C={"iphone-18-pro":["black","silver","glacier","burgundy"],"iphone-18-pro-max":["black","silver","glacier","burgundy"],"iphone-17-pro":["orange","blue","silver"],"iphone-17-pro-max":["orange","blue","silver"],"iphone-17":["black","lavender","blue","sage","white"],"iphone-17e":["black","pink","white"]},GAL_T={2:'камера крупно',3:'экран и камера',4:'вид сзади'};
 const MODELS={
  'iPhone 18 Pro':{slug:'iphone-18-pro',tag:'Новинка 2026 года',lead:'A20 Pro на 2-нанометровом техпроцессе, камера с переменной диафрагмой и память до 2 ТБ.',
   specs:[['Процессор','A20 Pro, 2 нм: 6-ядерный CPU, 7-ядерный GPU'],['Основная камера','48 МП Fusion с переменной диафрагмой, 4 положения'],['Охлаждение','испарительная камера, до +40% к стабильной производительности'],['Связь','модем Apple C2, чип N1'],['Аккумулятор','до 36 часов видео (eSIM); 50% заряда за ~15 минут по проводу'],['Память','256 ГБ, 512 ГБ, 1 ТБ, 2 ТБ'],['Цвета','Black, Silver, Glacier, Burgundy (новый)']],
@@ -982,7 +1012,7 @@ const YM=document.getElementById('yzModel');
 if(YM){
   const slugNow=()=>(window.YZ_MODEL||location.hash.slice(1)||new URLSearchParams(location.search).get('m')||'').toLowerCase();
   let name='',M={},st={ci:0,mi:0,oi:0};
-  function pick(){const sl=slugNow();name=MODEL_BY_SLUG[sl]||(P.find(x=>x.n.toLowerCase().replace(/[^a-z0-9а-я]+/g,'-')===sl)||{}).n||'';M=MODELS[name]||{};st={ci:0,mi:0,oi:0};
+  function pick(){const sl=slugNow();name=MODEL_BY_SLUG[sl]||(P.find(x=>x.n.toLowerCase().replace(/[^a-z0-9а-я]+/g,'-')===sl)||{}).n||'';M=MODELS[name]||{};st={ci:0,mi:0,oi:0};gi=0;
     /* ссылки из товарного фида Яндекса: ?mem=…&opt=…&c=… — сразу выбрать эту память, опцию и цвет, чтобы цена совпала с фидом */
     const q=new URLSearchParams(location.search);want=q.get('mem')||q.get('c')||q.get('opt')?{mem:q.get('mem'),opt:q.get('opt'),c:q.get('c')}:null}
   let want=null;
@@ -1002,7 +1032,7 @@ if(YM){
 <section class="md-hero"><div class="wrap">
  <nav class="crumbs"><a href="/">Главная</a><span>/</span><a href="${CAT_PAGE[p.cat]||'/catalog#'+(CAT_SLUG[p.cat]||'')}">${htm(p.cat)}</a><span>/</span><span>${htm(name)}</span></nav>
  <div class="md-grid">
-  <div class="md-pic">${ph?`<img src="${htm(ph)}" alt="${htm(name)}, ${htm(c.name)}" fetchpriority="high">`:art(p,c)}${c.video?`<button type="button" class="vbtn" id="mdVid">▶ Видео</button>`:''}</div>
+  ${picHTML(p,c,ph)}
   <div class="md-info">
    ${M.tag?`<span class="tag-new md-tag"><b>${htm(M.tag)}</b></span>`:''}
    <h1>Купить ${htm(name)} в Ханты-Мансийске</h1>
@@ -1017,6 +1047,7 @@ if(YM){
   </div>
  </div>
 </div></section>
+${fitHTML(name)}
 ${p.cat!==ACC&&accFor(p).length?accBlock(p):''}
 ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характеристики ${htm(name)}</h2><div class="md-specs">${M.specs.map(s=>`<div><span>${htm(s[0])}</span><b>${htm(s[1])}</b></div>`).join('')}</div>${(M.about||[]).map(t=>`<p class="md-p">${htm(t)}</p>`).join('')}</div></section>`:''}
 <section class="md-sec"><div class="wrap md-faq"><h2>Вопросы о ${htm(name)}</h2><div class="qa">
@@ -1028,6 +1059,7 @@ ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характерист�
 </div></div></section>
 <section class="seo-text"><div class="wrap"><h2>${htm(name)} — цены в Ханты-Мансийске</h2><p>В магазине ЮZ на Комсомольской, 49 можно купить ${htm(name)} во всех цветах и объёмах памяти: ${htm(p.cols.map(x=>x.name).join(', '))}. Цена ${htm(name)} по акции — от ${rub(p.min)}, условия акции уточняйте у менеджера. Цены зависят от курса валют и поставок и могут меняться ежедневно, поэтому актуальную стоимость и наличие уточняйте у менеджера перед покупкой. Доступны рассрочка до ${MONTHS_DEF} месяцев, trade-in старого смартфона и доставка по Ханты-Мансийску в день заказа.</p></div></section>`;
     document.title=`Купить ${name} в Ханты-Мансийске — цена от ${rub(p.min)} | ЮZ Store`;
+    bindGal();
     buyDock([mem,c.name].filter(Boolean).join(' · '),v.price);
     const ag=document.getElementById('mdAccGrid');if(ag){bindGrid(ag);fillAcc(p,'')}
     if(/^iphone duo$/i.test(name)){const hero=YM.querySelector('.md-hero');if(hero){if(keepDuo)hero.after(keepDuo);else{hero.insertAdjacentHTML('afterend',DUO_FOLD);initDuoFold()}}}
@@ -1036,6 +1068,27 @@ ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характерист�
   function buyDock(what,price){const d=document.querySelector('.dock');if(!d)return;d.classList.add('dock-buy');
     d.innerHTML=`<span class="dk-p"><b>${rub(price)}</b><small>${htm(what)}</small></span><a class="dk-tel" href="tel:+73467362404" aria-label="Позвонить +7 (3467) 36-24-04"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a><button type="button" class="dk-buy">В корзину</button>`;
     d.querySelector('.dk-buy').onclick=()=>{const b=document.getElementById('mdCart');if(b)b.click()}}
+  /* фото: если есть дополнительные ракурсы этого цвета — лента с листанием пальцем и миниатюрами */
+  function galOf(p,c){const sl=slugOf(p.n),col=low(c.name);return (GAL_C[sl]||[]).includes(col)?GAL[p.n].map(k=>['/gal/'+sl+'-'+col+'-'+k,GAL_T[k]]):[]}
+  function slugOf(n){return n.toLowerCase().replace(/[^a-z0-9а-я]+/g,'-')}
+  function picHTML(p,c,ph){const vid=c.video?`<button type="button" class="vbtn" id="mdVid">▶ Видео</button>`:'',g=ph?galOf(p,c):[],t=htm(p.n)+', '+htm(c.name);
+    const main=ph?`<img src="${htm(ph)}" alt="${t}" fetchpriority="high">`:art(p,c);
+    if(!g.length)return `<div class="md-pic">${main}${vid}</div>`;
+    return `<div class="md-gal"><div class="md-pic gtrack" id="mdTrack" tabindex="0" role="group" aria-label="Фото ${t}"><div class="gs">${main}</div>${g.map(x=>`<div class="gs gfill"><img src="${x[0]}.webp" alt="${t}: ${x[1]}" width="800" height="800" loading="lazy" decoding="async"></div>`).join('')}</div>${vid}
+   <div class="gth" role="group" aria-label="Выбор фото">${[[ph,'общий вид'],...g.map(x=>[x[0]+'-s.webp',x[1]])].map((x,i)=>`<button type="button" data-g="${i}" aria-label="Фото ${i+1}: ${x[1]}" aria-pressed="${i===0}"><img src="${htm(x[0])}" alt="" width="64" height="64"></button>`).join('')}</div></div>`}
+  let gi=0;
+  function bindGal(){const t=document.getElementById('mdTrack');if(!t){gi=0;return}const b=[...YM.querySelectorAll('[data-g]')];gi=Math.min(gi,b.length-1);
+    const mark=()=>b.forEach((x,i)=>x.setAttribute('aria-pressed',i===gi));
+    const go=(i,soft)=>{gi=i;mark();t.scrollTo({left:i*t.clientWidth,behavior:soft&&!reduce?'smooth':'auto'})};
+    b.forEach((x,i)=>x.onclick=()=>go(i,true));
+    t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(Math.max(0,Math.min(b.length-1,gi+d)),true)}};
+    let q;t.onscroll=()=>{clearTimeout(q);q=setTimeout(()=>{if(!t.clientWidth)return;gi=Math.round(t.scrollLeft/t.clientWidth);mark()},80)};
+    if(gi)go(gi)}
+  function fitHTML(n){const F=FIT[n];if(!F)return '';const alt=F.no.map(a=>[a[0],a[1],P.find(x=>x.n===a[1])]).filter(a=>a[2]);
+    return `<section class="md-sec md-fit"><div class="wrap"><h2>Кому подойдёт ${htm(n)}</h2><div class="fit-g">
+ <div class="fit-c"><h3>Берите, если…</h3><ul>${F.yes.map(x=>`<li>${htm(x)}</li>`).join('')}</ul></div>
+ ${alt.length?`<div class="fit-c fit-alt"><h3>Лучше другая модель, если…</h3><ul>${alt.map(a=>`<li>${htm(a[0])} <a href="/${slugOf(a[1])}">${htm(a[1])}, от ${rub(a[2].min)}</a></li>`).join('')}</ul></div>`:''}
+</div></div></section>`}
   function accBlock(p){const ts=[...new Set(accFor(p).map(a=>a.grp))];
     return `<section class="md-sec md-acc" aria-label="Аксессуары к ${htm(p.n)}"><div class="wrap">
  <div class="acc-head"><h2>Подойдёт к ${htm(p.n)}</h2><a class="link-u" href="/catalog?for=${encodeURIComponent(p.n)}#accessories">Все аксессуары</a></div>
@@ -1050,7 +1103,7 @@ ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характерист�
     const p=P.find(x=>x.n===name);if(!p)return;const c=p.cols[st.ci]||p.cols[0],mem=p.mem[st.mi]||p.mem[0],opt=p.opt[st.oi]||p.opt[0]||'';const v=variant(p,mem,opt,c.name);
     if(e.target.closest('#mdVid')){openVideo(c.video,name+', '+c.name);return}
     if(e.target.closest('#mdCart')){addCart({n:name,mem:[mem,opt].filter(Boolean).join(', '),col:c.name,price:v.price,stock:'да'});return}
-    if(e.target.closest('#mdOne')){openLead({eyebrow:'Покупка в 1 клик',title:name,lines:[[name+', '+[mem,opt,c.name].filter(Boolean).join(', '),rub(v.price)]],source:'1 клик: '+name})}
+    if(e.target.closest('#mdOne')){openLead({eyebrow:'Покупка в 1 клик',title:name,lines:[[name+', '+[mem,opt,c.name].filter(Boolean).join(', '),rub(v.price)]],order:{n:name,what:[mem,opt,c.name].filter(Boolean).join(', '),price:v.price,ph:photoAny(p,c),p},btn:'Заказать',source:'1 клик: '+name})}
   });
   window.renderModel=()=>{pick();draw()};
 }
