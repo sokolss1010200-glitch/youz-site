@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16T07:56:25+03:00">
+<yml_catalog date="2026-12-16T11:33:49+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -4869,28 +4869,28 @@
 <description>Beats Studio Pro Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="85b510539b7b" available="true">
-<url>https://youz.store/model?m=marshall-major-v-black</url><price>6990</price>
+<url>https://youz.store/model?m=marshall-major-v-black</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-mj-black.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Marshall Major V Black</name><vendor>Marshall</vendor>
 <description>Marshall Major V Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="85001425c212" available="true">
-<url>https://youz.store/model?m=marshall-major-v-blue</url><price>6990</price>
+<url>https://youz.store/model?m=marshall-major-v-blue</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-mj-blue.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Marshall Major V Blue</name><vendor>Marshall</vendor>
 <description>Marshall Major V Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="715bb4e1e1f6" available="true">
-<url>https://youz.store/model?m=marshall-major-v-brown</url><price>6990</price>
+<url>https://youz.store/model?m=marshall-major-v-brown</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-mj-brown.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Marshall Major V Brown</name><vendor>Marshall</vendor>
 <description>Marshall Major V Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="8189d9f445c2" available="true">
-<url>https://youz.store/model?m=marshall-major-v-cream</url><price>6990</price>
+<url>https://youz.store/model?m=marshall-major-v-cream</url><price>8990</price>
 <currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-mj-cream.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Marshall Major V Cream</name><vendor>Marshall</vendor>
