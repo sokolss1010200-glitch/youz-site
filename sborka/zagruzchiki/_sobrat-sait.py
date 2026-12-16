@@ -85,6 +85,24 @@ for f in sorted((HERE / 'seo').glob('*.txt')):
         out.write_text(page2, encoding='utf-8')
         changed.append(slug)
 
+# Страницы моделей и вариантов, которых больше нет в прайсе: генератор их не создаёт, но они остаются в поиске.
+# Обновляем на них код сайта (иначе работает старый youz.js) и убираем из title/description прежнюю цену.
+zhivye = {('index' if f.stem == 'glavnaya' else f.stem) for f in (HERE / 'seo').glob('*.txt')}
+starye = []
+for out in sorted(SITE.glob('*.html')):
+    page = out.read_text(encoding='utf-8')
+    if out.stem in zhivye or 'YZ_MODEL=' not in page:
+        continue
+    page2 = SK.page(page)
+    cut = page2.find('</head>')
+    head = re.sub(r'(<title>[^<]*?) — цена от [\d\s\u00a0\u202f]+₽', r'\1', page2[:cut])
+    head = re.sub(r'(content="[^"]*?) — цена от [\d\s\u00a0\u202f]+₽', r'\1', head)
+    page2 = head + page2[cut:]
+    if page2 != page:
+        out.write_text(page2, encoding='utf-8')
+        starye.append(out.stem)
+print('нет в прайсе, обновлён код:', len(starye))
+
 json.dump(assets, open(SITE / 't' / 'assets.json', 'w'), indent=1)
 
 # товарный фид для Яндекс Товаров на нашем домене (raw.githubusercontent отдаёт text/plain — Товары его не принимают).

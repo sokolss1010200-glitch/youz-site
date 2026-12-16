@@ -1287,3 +1287,15 @@ header.top{view-transition-name:yz-hdr}
 ::view-transition-new(yz-hdr){animation:none}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* нижняя панель на карточке товара: цена и «В корзину» (телефон) */
+.dock.dock-buy{grid-template-columns:minmax(0,1fr) 48px auto;align-items:center}
+.dk-p{display:grid;gap:2px;min-width:0;padding-left:4px}
+.dk-p b{font-family:var(--f-display);font-size:19px;line-height:1.1;letter-spacing:-.03em;white-space:nowrap}
+.dk-p small{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock .dk-tel,.dock .dk-buy{min-height:48px}
+.dk-buy{border:0;border-radius:12px;padding:0 22px;background:var(--lime);color:var(--ink);font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer;white-space:nowrap}
+.dk-buy:active{transform:scale(.97)}
+/* карточка «в корзине» не перекрывается кружком чата; таймер акции не рвётся на две строки */
+body:has(.toast.on) .yzc{visibility:hidden}
+.pbar .ptime{display:inline-block;white-space:nowrap}
+.cat-top .lead+.cta-row{margin-top:20px}
