@@ -1209,11 +1209,21 @@ header.top{view-transition-name:yz-hdr}
 ::view-transition-new(yz-hdr){animation:none}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+.dock.dock-buy{grid-template-columns:minmax(0,1fr) 48px auto;align-items:center}
+.dk-p{display:grid;gap:2px;min-width:0;padding-left:4px}
+.dk-p b{font-family:var(--f-display);font-size:19px;line-height:1.1;letter-spacing:-.03em;white-space:nowrap}
+.dk-p small{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock .dk-tel,.dock .dk-buy{min-height:48px}
+.dk-buy{border:0;border-radius:12px;padding:0 22px;background:var(--lime);color:var(--ink);font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer;white-space:nowrap}
+.dk-buy:active{transform:scale(.97)}
+body:has(.toast.on) .yzc{visibility:hidden}
+.pbar .ptime{display:inline-block;white-space:nowrap}
+.cat-top .lead+.cta-row{margin-top:20px}
 </style>
 <!--/yz-speed-->
 </head>
 <body>
-<!-- ЮZ: страница «politika» с готовым текстом для поисковиков (снимок коммита d23575b). Код сайта: github.com/sokolss1010200-glitch/youz-site -->
+<!-- ЮZ: страница «politika» с готовым текстом для поисковиков (снимок коммита 8096d1a). Код сайта: github.com/sokolss1010200-glitch/youz-site -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ElectronicsStore", "@id": "https://youz.store/#store", "name": "ЮZ Store", "url": "https://youz.store", "telephone": "+7 (3467) 36-24-04", "image": "https://youz.store/t/44f07872-iphone-18-pro-burgun.webp", "address": {"@type": "PostalAddress", "streetAddress": "ул. Комсомольская, 49", "addressLocality": "Ханты-Мансийск", "addressRegion": "Ханты-Мансийский автономный округ — Югра", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "18:00"}], "sameAs": ["https://yandex.ru/maps/org/yuz/103143665209/", "https://2gis.ru/kh_mansiysk/firm/70000001042751106", "https://vk.com/youz.ru_hm", "https://t.me/uzstorehm", "https://max.ru/id861900434034_biz"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://youz.store/"}, {"@type": "ListItem", "position": 2, "name": "Политика конфиденциальности"}]}</script>
 <div id="yz-root">
@@ -1318,8 +1328,8 @@ header.top{view-transition-name:yz-hdr}
 </div>
 <div class="toast" id="toast" role="status"><i>✓</i><span id="toastT">Добавлено в корзину</span><button type="button" id="toastGo">Оформить</button></div>
 </div>
-<script>window.YZ_BASE='https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@d23575be4e00208d38c302487283e523507be43b/';</script>
-<script src="/youz.js?v=0ef41c0307" defer></script>
+<script>window.YZ_BASE='https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@8096d1a6f0105948bb642bba8e0bce3942769776/';</script>
+<script src="/youz.js?v=5cd9d9d09b" defer></script>
 <!-- Yandex.Metrika counter 110574921 -->
 <script>(function(f){function g(){setTimeout(f,1500)}if(document.readyState==='complete')g();else addEventListener('load',g)})(function(){(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(110574921,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,ecommerce:"dataLayer"});});</script>
 <noscript><div><img src="https://mc.yandex.ru/watch/110574921" style="position:absolute;left:-9999px" alt=""></div></noscript>

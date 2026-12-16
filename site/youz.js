@@ -986,11 +986,16 @@ if(YM){
     /* ссылки из товарного фида Яндекса: ?mem=…&opt=…&c=… — сразу выбрать эту память, опцию и цвет, чтобы цена совпала с фидом */
     const q=new URLSearchParams(location.search);want=q.get('mem')||q.get('c')||q.get('opt')?{mem:q.get('mem'),opt:q.get('opt'),c:q.get('c')}:null}
   let want=null;
+  /* название из заголовка страницы: нужно, когда модель пропала из прайса */
+  const PAGE_NAME=(document.title.match(/^Купить (.+?)(?: \(| в Ханты| в Сургут| —|$)/)||[])[1]||'';
   function applyWant(p){if(!want)return;const i=(a,v)=>v==null?-1:a.findIndex(x=>String(x).toLowerCase()===String(v).toLowerCase());
     const ci=i(p.cols.map(c=>c.name),want.c),mi=i(p.mem,want.mem),oi=i(p.opt,want.opt);if(ci>=0)st.ci=ci;if(mi>=0)st.mi=mi;if(oi>=0)st.oi=oi;want=null}
   addEventListener('hashchange',()=>{pick();draw();scrollTo(0,0)});
   function draw(){const keepDuo=document.getElementById('duo');if(!name)pick();const p=P.find(x=>x.n===name);if(p)applyWant(p);
-    if(!p){YM.innerHTML=`<section class="cat-top"><div class="wrap"><h1>${htm(name||'Модель')}</h1><p class="lead">Сейчас этой модели нет в прайсе. Позвоните: привезём под заказ.</p></div></section>`;return}
+    if(!p){const nm=name||PAGE_NAME||'Модель',w=nm.toLowerCase().split(/\s+/),sim=P.map(x=>{const y=x.n.toLowerCase().split(/\s+/);let k=0;while(k<w.length&&w[k]===y[k])k++;return[k,x]}).filter(x=>x[0]).sort((m,n)=>n[0]-m[0]).slice(0,8).map(x=>x[1]);
+      YM.innerHTML=`<section class="cat-top"><div class="wrap"><h1>${htm(nm)}</h1><p class="lead">Сейчас этой модели нет в прайсе. Оставьте заявку: узнаем, можно ли привезти под заказ, и назовём цену и срок.</p><div class="cta-row"><button class="btn btn-lime" type="button" id="mdAsk">Узнать цену и срок <span class="arr">→</span></button><a class="btn btn-ink" href="/catalog">Весь каталог</a></div></div></section>${sim.length?`<section class="md-sec md-acc"><div class="wrap"><div class="acc-head"><h2>Похожие модели</h2></div><div class="grid acc-grid" id="mdAccGrid"></div></div></section>`:''}`;
+      document.getElementById('mdAsk').onclick=()=>openLead({eyebrow:'Под заказ',title:nm,source:'Нет в прайсе: '+nm});
+      const g=document.getElementById('mdAccGrid');if(g){bindGrid(g);fillGrid(g,sim)}return}
     const c=p.cols[st.ci]||p.cols[0],mem=p.mem[st.mi]||p.mem[0],opt=p.opt[st.oi]||p.opt[0]||'';const v=variant(p,mem,opt,c.name);const ph=photoAny(p,c);
     const d=v.old>v.price?strikeOf(v)-v.price:0;const card=cardOf(v);
     YM.innerHTML=`
@@ -1023,9 +1028,14 @@ ${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характерист�
 </div></div></section>
 <section class="seo-text"><div class="wrap"><h2>${htm(name)} — цены в Ханты-Мансийске</h2><p>В магазине ЮZ на Комсомольской, 49 можно купить ${htm(name)} во всех цветах и объёмах памяти: ${htm(p.cols.map(x=>x.name).join(', '))}. Цена ${htm(name)} по акции — от ${rub(p.min)}, условия акции уточняйте у менеджера. Цены зависят от курса валют и поставок и могут меняться ежедневно, поэтому актуальную стоимость и наличие уточняйте у менеджера перед покупкой. Доступны рассрочка до ${MONTHS_DEF} месяцев, trade-in старого смартфона и доставка по Ханты-Мансийску в день заказа.</p></div></section>`;
     document.title=`Купить ${name} в Ханты-Мансийске — цена от ${rub(p.min)} | ЮZ Store`;
+    buyDock([mem,c.name].filter(Boolean).join(' · '),v.price);
     const ag=document.getElementById('mdAccGrid');if(ag){bindGrid(ag);fillAcc(p,'')}
     if(/^iphone duo$/i.test(name)){const hero=YM.querySelector('.md-hero');if(hero){if(keepDuo)hero.after(keepDuo);else{hero.insertAdjacentHTML('afterend',DUO_FOLD);initDuoFold()}}}
   }
+  /* телефон: на карточке товара нижняя панель показывает цену выбранного варианта и «В корзину» вместо «Каталога» (каталог — в меню шапки) */
+  function buyDock(what,price){const d=document.querySelector('.dock');if(!d)return;d.classList.add('dock-buy');
+    d.innerHTML=`<span class="dk-p"><b>${rub(price)}</b><small>${htm(what)}</small></span><a class="dk-tel" href="tel:+73467362404" aria-label="Позвонить +7 (3467) 36-24-04"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a><button type="button" class="dk-buy">В корзину</button>`;
+    d.querySelector('.dk-buy').onclick=()=>{const b=document.getElementById('mdCart');if(b)b.click()}}
   function accBlock(p){const ts=[...new Set(accFor(p).map(a=>a.grp))];
     return `<section class="md-sec md-acc" aria-label="Аксессуары к ${htm(p.n)}"><div class="wrap">
  <div class="acc-head"><h2>Подойдёт к ${htm(p.n)}</h2><a class="link-u" href="/catalog?for=${encodeURIComponent(p.n)}#accessories">Все аксессуары</a></div>
