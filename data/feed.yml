@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16T07:47:24+03:00">
+<yml_catalog date="2026-12-16T07:56:25+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -5918,68 +5918,12 @@
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="200aa5f11626" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-cyclone-v10-total-clean-sv12&amp;c=Red%2FIron</url><price>42990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-cyclone-v10-total-clean-sv12-red-iron.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="31f290787755" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-gen5-sv23-detect-absolute&amp;c=Purple</url><price>72990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-gen5-sv23-detect-absolute-purple.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson Gen5 SV23 Detect Absolute Purple</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson Gen5 SV23 Detect Absolute Purple — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="427cb8e6c73a" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v12s-detect-slim-submarine&amp;c=Yellow%2FNickel</url><price>47990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v12s-detect-slim-submarine-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="cc2626654cd4" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v15-sv47-detect-absolute&amp;c=Yellow%2FNickel</url><price>58990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v15-sv47-detect-absolute-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="74a92c1c0afc" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v16-piston-animal-sv53&amp;c=Matte+Black%2FCopper</url><price>68990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v16-piston-animal-sv53-matte-black-copper.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="31e9c2166250" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v8-absolute-sv25&amp;c=Yellow%2FNickel</url><price>32990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-v8-absolute-sv25-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="7b87cd220efe" available="true">
-<url>https://youz.store/model?m=%D1%80%D0%BE%D0%B1%D0%BE%D1%82-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-spot-scrub&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Black</url><price>101990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-dyson-spot-scrub-black.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Робот-пылесос Dyson Spot+Scrub RU вилка Black</name><vendor>Робот-пылесос</vendor>
-<description>Робот-пылесос Dyson Spot+Scrub RU вилка Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="5138e0feed33" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>58990</price>
 <currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-s25-edge-titanium-jet-black.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="7ec10e78b0e4" available="true">
-<url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F512+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>62990</price>
-<currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://cdn.jsdelivr.net/gh/sokolss1010200-glitch/youz-site@main/img/yz-x-samsung-galaxy-s25-edge-titanium-jet-black.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Samsung Galaxy S25 Edge 12/512 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
-<description>Samsung Galaxy S25 Edge 12/512 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="93cb4c28e1bf" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Havana%2C+Transitions+Brown</url><price>51990</price>
