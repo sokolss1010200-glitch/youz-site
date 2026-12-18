@@ -1022,12 +1022,12 @@ if(YM){
   function pick(){const sl=slugNow();name=MODEL_BY_SLUG[sl]||(P.find(x=>x.n.toLowerCase().replace(/[^a-z0-9а-я]+/g,'-')===sl)||{}).n||'';M=MODELS[name]||{};st={ci:0,mi:0,oi:0};gi=0;
     /* ссылки из товарного фида Яндекса: ?mem=…&opt=…&c=… — сразу выбрать эту память, опцию и цвет, чтобы цена совпала с фидом */
     const q=new URLSearchParams(location.search);want=q.get('mem')||q.get('c')||q.get('opt')?{mem:q.get('mem'),opt:q.get('opt'),c:q.get('c')}:null}
-  let want=null;
+  let want=null,sel=null; /* sel — что выбрал посетитель: свежие цены приходят через секунду-две и не должны сбрасывать выбор */
   /* название из заголовка страницы: нужно, когда модель пропала из прайса */
   const PAGE_NAME=(document.title.match(/^Купить (.+?)(?: \(| в Ханты| в Сургут| —|$)/)||[])[1]||'';
   function applyWant(p){if(!want)return;const i=(a,v)=>v==null?-1:a.findIndex(x=>String(x).toLowerCase()===String(v).toLowerCase());
     const ci=i(p.cols.map(c=>c.name),want.c),mi=i(p.mem,want.mem),oi=i(p.opt,want.opt);if(ci>=0)st.ci=ci;if(mi>=0)st.mi=mi;if(oi>=0)st.oi=oi;want=null}
-  addEventListener('hashchange',()=>{pick();draw();scrollTo(0,0)});
+  addEventListener('hashchange',()=>{sel=null;pick();draw();scrollTo(0,0)});
   function draw(){const keepDuo=document.getElementById('duo');if(!name)pick();const p=P.find(x=>x.n===name);if(p)applyWant(p);
     if(!p){const nm=name||PAGE_NAME||'Модель',w=nm.toLowerCase().split(/\s+/),sim=P.map(x=>{const y=x.n.toLowerCase().split(/\s+/);let k=0;while(k<w.length&&w[k]===y[k])k++;return[k,x]}).filter(x=>x[0]).sort((m,n)=>n[0]-m[0]).slice(0,8).map(x=>x[1]);
       YM.innerHTML=`<section class="cat-top"><div class="wrap"><h1>${htm(nm)}</h1><p class="lead">Сейчас этой модели нет в прайсе. Оставьте заявку: узнаем, можно ли привезти под заказ, и назовём цену и срок.</p><div class="cta-row"><button class="btn btn-lime" type="button" id="mdAsk">Узнать цену и срок <span class="arr">→</span></button><a class="btn btn-ink" href="/catalog">Весь каталог</a></div></div></section>${sim.length?`<section class="md-sec md-acc"><div class="wrap"><div class="acc-head"><h2>Похожие модели</h2></div><div class="grid acc-grid" id="mdAccGrid"></div></div></section>`:''}`;
@@ -1109,13 +1109,13 @@ ${M.specs?`<section class="md-sec" id="md-specs"><div class="wrap"><h2>Хара�
   YM.addEventListener('click',e=>{const at=e.target.closest('[data-acc]');if(at){at.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===at));fillAcc(P.find(x=>x.n===name),at.dataset.acc);return}
     if(e.target.closest('#mdAccGrid'))return;
     const b=e.target.closest('[data-ci],[data-mi],[data-oi]');
-    if(b){if(b.dataset.ci)st.ci=+b.dataset.ci;if(b.dataset.mi)st.mi=+b.dataset.mi;if(b.dataset.oi)st.oi=+b.dataset.oi;draw();return}
+    if(b){if(b.dataset.ci)st.ci=+b.dataset.ci;if(b.dataset.mi)st.mi=+b.dataset.mi;if(b.dataset.oi)st.oi=+b.dataset.oi;const p=P.find(x=>x.n===name);if(p)sel={mem:p.mem[st.mi],opt:p.opt[st.oi],c:(p.cols[st.ci]||{}).name};draw();return}
     const p=P.find(x=>x.n===name);if(!p)return;const c=p.cols[st.ci]||p.cols[0],mem=p.mem[st.mi]||p.mem[0],opt=p.opt[st.oi]||p.opt[0]||'';const v=variant(p,mem,opt,c.name);
     if(e.target.closest('#mdVid')){openVideo(c.video,name+', '+c.name);return}
     if(e.target.closest('#mdCart')){addCart({n:name,mem:[mem,opt].filter(Boolean).join(', '),col:c.name,price:v.price,stock:'да'});return}
     if(e.target.closest('#mdOne')){openLead({eyebrow:'Покупка в 1 клик',title:name,lines:[[name+', '+[mem,opt,c.name].filter(Boolean).join(', '),rub(v.price)]],order:{n:name,what:[mem,opt,c.name].filter(Boolean).join(', '),price:v.price,ph:photoAny(p,c),p},btn:'Заказать',source:'1 клик: '+name})}
   });
-  window.renderModel=()=>{pick();draw()};
+  window.renderModel=()=>{const g=gi;pick();gi=g;if(sel)want={...sel};draw()};
 }
 
 document.querySelectorAll('a[href="/#duo"],a[href="#duo"]').forEach(a=>{if(!document.getElementById('duo')||a.closest('footer'))a.href='/iphone-duo'});
