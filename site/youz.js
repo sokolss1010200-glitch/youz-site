@@ -1045,19 +1045,22 @@ if(YM){
    <h1>Купить ${htm(name)} в Ханты-Мансийске</h1>
    ${M.lead?`<p class="md-lead">${htm(M.lead)}</p>`:''}
    <div class="md-opt"><span>Цвет: <b>${htm(c.name)}</b></span><div class="dots">${p.cols.map((x,i)=>`<button type="button" data-ci="${i}" style="--c:${htm(x.hex)}" title="${htm(x.name)}" aria-pressed="${i===st.ci}"></button>`).join('')}</div></div>
-   ${p.mem.filter(Boolean).length?`<div class="md-opt"><span>Память</span><div class="mem">${p.mem.map((x,i)=>`<button type="button" data-mi="${i}" aria-pressed="${i===st.mi}">${htm(x)}</button>`).join('')}</div></div>`:''}
+   ${p.mem.filter(Boolean).length?`<div class="md-opt"><span>${/мм/.test(p.mem.join())?'Размер':'Память'}</span><div class="mem">${p.mem.map((x,i)=>`<button type="button" data-mi="${i}" aria-pressed="${i===st.mi}">${htm(x)}</button>`).join('')}</div></div>`:''}
    ${p.opt.filter(Boolean).length>1?`<div class="md-opt"><span>${p.cat==='iPhone'?'SIM':'Вариант'}</span><div class="mem opt">${p.opt.map((x,i)=>`<button type="button" data-oi="${i}" aria-pressed="${i===st.oi}">${htm(x||'Стандарт')}</button>`).join('')}</div></div>`:''}
-   <div class="md-price">${strikeOf(v)>v.price?`<span class="oldp">${rub(strikeOf(v))}</span><span class="promo-l">Цена по акции</span>`:''}<b>${rub(v.price)}</b>${d?`<span class="t d">−${rub(d)}</span>`:''}
-    <p>Рассрочка от <b>${rub(card/MONTHS_DEF)}/мес</b> на ${MONTHS_DEF} мес</p><p class="promo-n">${strikeOf(v)>v.price?'Условия акции и актуальную цену':'Актуальную цену и наличие'} уточняйте у менеджера: <a href="tel:+73467362404">+7 (3467) 36-24-04</a></p><p class="promo-n">Цены зависят от курса валют и могут меняться ежедневно.</p></div>
-   <div class="cta-row"><button class="btn btn-lime" type="button" id="mdCart">В корзину <span class="arr">→</span></button><button class="btn btn-ink" type="button" id="mdOne">Купить в 1 клик</button></div>
-   <div class="benefits md-ben"><span class="on">Гарантия 12 месяцев</span><span>Оригинал</span><span class="on">Подарок к покупке</span><a href="/trade-in">Trade-in: скидка до 99 000 ₽</a><a href="/rassrochka">Рассрочка 0%</a><a href="/garantiya">Гарантия</a><a href="/dostavka">Доставка</a></div>
+   <div class="md-price"><div class="md-pr"><b>${rub(v.price)}</b>${strikeOf(v)>v.price?`<span class="oldp">${rub(strikeOf(v))}</span><span class="promo-l">Цена по акции</span>`:''}${d?`<span class="t d">−${rub(d)}</span>`:''}</div>
+    <p>Рассрочка от <b>${rub(card/MONTHS_DEF)}/мес</b> на ${MONTHS_DEF} мес</p></div>
+   <div class="cta-row md-cta"><button class="btn btn-lime" type="button" id="mdOne">Купить в 1 клик</button><button class="btn md-line" type="button" id="mdCart">В корзину</button></div>
+   <div class="benefits md-ben"><span>Гарантия 12 месяцев</span><span>Оригинал</span><span>Подарок к покупке</span></div>
+   ${p.cat==='iPhone'?'<div class="md-move"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></svg><p><b>Перенос данных бесплатно</b>Перенесём всё со старого телефона и настроим новый в магазине на Комсомольской, 49.</p></div>':''}
+   <nav class="md-links" aria-label="Подробнее">${M.specs?'<a href="#md-specs">Характеристики</a>':''}<a href="/trade-in">Trade-in до 99 000 ₽</a><a href="/rassrochka">Рассрочка 0%</a><a href="/dostavka">Доставка</a><a href="/garantiya">Гарантия</a><a href="#md-faq">Вопросы</a></nav>
+   <p class="md-note">${strikeOf(v)>v.price?'Условия акции и актуальную цену':'Актуальную цену и наличие'} уточняйте у менеджера: <a href="tel:+73467362404">+7 (3467) 36-24-04</a>. Цены зависят от курса валют и могут меняться ежедневно.</p>
   </div>
  </div>
 </div></section>
 ${fitHTML(name)}
 ${p.cat!==ACC&&accFor(p).length?accBlock(p):''}
-${M.specs?`<section class="md-sec"><div class="wrap"><h2>Характеристики ${htm(name)}</h2><div class="md-specs">${M.specs.map(s=>`<div><span>${htm(s[0])}</span><b>${htm(s[1])}</b></div>`).join('')}</div>${(M.about||[]).map(t=>`<p class="md-p">${htm(t)}</p>`).join('')}</div></section>`:''}
-<section class="md-sec"><div class="wrap md-faq"><h2>Вопросы о ${htm(name)}</h2><div class="qa">
+${M.specs?`<section class="md-sec" id="md-specs"><div class="wrap"><h2>Характеристики ${htm(name)}</h2><div class="md-specs">${M.specs.map(s=>`<div><span>${htm(s[0])}</span><b>${htm(s[1])}</b></div>`).join('')}</div>${(M.about||[]).map(t=>`<p class="md-p">${htm(t)}</p>`).join('')}</div></section>`:''}
+<section class="md-sec" id="md-faq"><div class="wrap md-faq"><h2>Вопросы о ${htm(name)}</h2><div class="qa">
  <details open><summary>Это оригинальный ${htm(name)}?<i></i></summary><p>Да. При покупке проверяем серийный номер на сайте Apple вместе с вами, телефон активируется при вас.</p></details>
  ${p.cat==='iPhone'?`<details><summary>Чем отличается eSIM и SIM + eSIM?<i></i></summary><p>Версия eSIM работает только с электронными SIM-картами. SIM + eSIM — с обычной nano-SIM и eSIM. Российские операторы поддерживают eSIM, но если вам нужна физическая SIM-карта, выбирайте SIM + eSIM.</p></details>`:''}
  <details><summary>Можно купить в рассрочку?<i></i></summary><p>Да, до ${MONTHS_DEF} месяцев по цене «по карте», без первого взноса. Нужен только паспорт.</p></details>
