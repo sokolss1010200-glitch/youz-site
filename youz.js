@@ -684,6 +684,8 @@ const leadPhoneI=document.getElementById('leadPhone'),leadNameI=document.getElem
   const chips=(id,type,nm,t,L)=>`<fieldset class="lead-ch" id="${id}"><legend>${t}</legend><div>${L.map((x,i)=>`<label><input type="${type}" name="${nm}" value="${x}"${type==='radio'&&!i?' checked':''}><span>${x}</span></label>`).join('')}</div></fieldset>`;
   const up=document.createElement('div');up.id='leadUp';up.hidden=true;fn.before(up);fn.before(fp);
   fn.insertAdjacentHTML('afterend',chips('leadHow','radio','leadHow','Как вам ответить',['Позвоните','Telegram','MAX'])+chips('leadPlus','checkbox','leadPlus','Что ещё нужно',['Рассрочка','Сдать старый телефон','Доставка']));
+  /* ник в Telegram: показываем, только когда выбран ответ в Telegram; поле необязательное */
+  document.getElementById('leadHow').insertAdjacentHTML('afterend','<div class="field" id="leadNickF" hidden><label for="leadNick">Ваш ник в Telegram <small>по желанию, так найдём вас быстрее</small></label><input type="text" id="leadNick" maxlength="64" placeholder="@ник" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"></div>');
   const ft=document.createElement('div');ft.className='lead-foot';leadForm.append(ft);
   ft.append(ag,err);const h=document.createElement('p');h.id='leadHint';h.className='lead-hint';ft.append(h,bt);if(fine)ft.append(fine)})();
 /* номер: 8… и 9… приводим к +7 (…); другие страны (+375…) не трогаем */
@@ -696,6 +698,11 @@ leadPhoneI.addEventListener('input',e=>{const v=leadPhoneI.value,end=leadPhoneI.
 leadPhoneI.addEventListener('blur',()=>{leadPhoneI.value=fmtPhone(leadPhoneI.value);if(leadPhoneI.value==='+7')leadPhoneI.value='';leadHint()});
 leadAgreeI.addEventListener('change',leadHint);
 const leadPick=id=>[...document.querySelectorAll('#'+id+' input:checked')].map(x=>x.value);
+/* ник: принимаем @ник, ник и ссылку t.me/ник; в заявку пишем «@ник», чтобы менеджер открыл чат одним нажатием */
+const leadNickI=document.getElementById('leadNick');
+function leadNick(){if(leadPick('leadHow')[0]!=='Telegram')return '';const v=leadNickI.value.trim().replace(/^(https?:\/\/)?(www\.)?(t|telegram)\.me\//i,'').replace(/[?\/].*$/,'').replace(/^@+/,'').trim();return /^[a-z]\w{3,31}$/i.test(v)?'@'+v:v}
+function nickShow(){document.getElementById('leadNickF').hidden=leadPick('leadHow')[0]!=='Telegram'}
+document.getElementById('leadHow').addEventListener('change',nickShow);
 /* к заказу предлагаем по одному товару: стекло, чехол, зарядка (если подходят к модели) */
 function leadUps(o){if(!o||!o.p||o.p.cat===ACC)return [];const all=accFor(o.p);return ['Защитные стёкла','Чехлы','Зарядки'].map(g=>all.find(a=>a.grp===g)).filter(Boolean)}
 function orderTotal(){const o=leadCtx.order;return o?o.price+(leadCtx.ups||[]).filter(u=>u.on).reduce((a,u)=>a+u.a.min,0):0}
@@ -710,7 +717,7 @@ let leadOpener=null;
 function openLead(ctx){leadCtx=ctx;if(lead.hidden)leadOpener=document.activeElement;yzGoal('lead_open',{source:ctx.source||''});lead.classList.remove('closing');document.getElementById('leadE').textContent=ctx.eyebrow||'Заявка';document.getElementById('leadT').textContent=ctx.title||'Оставьте заявку';
   document.getElementById('leadBtn').textContent=ctx.btn||'Отправить заявку';document.getElementById('leadErr').hidden=true;
   const buy=!!(ctx.order||ctx.cart),U=document.getElementById('leadUp');ctx.ups=leadUps(ctx.order).map(a=>({a,on:false}));lead.classList.toggle('lead-buy',buy);document.getElementById('leadPlus').hidden=!buy;
-  document.querySelectorAll('#leadPlus input').forEach(x=>x.checked=false);document.querySelector('#leadHow input').checked=true;
+  document.querySelectorAll('#leadPlus input').forEach(x=>x.checked=false);document.querySelector('#leadHow input').checked=true;nickShow();
   U.hidden=!ctx.ups.length;U.innerHTML=ctx.ups.length?'<b>Добавить к заказу</b>'+ctx.ups.map((u,i)=>`<label><input type="checkbox" data-up="${i}"><span>${htm(u.a.n)}${u.a.cols.length>1?' <small>цвет уточним</small>':''}</span><b>+ ${rub(u.a.min)}</b></label>`).join(''):'';leadHint();
   drawSum();leadForm.hidden=false;leadOk.hidden=true;lead.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>(matchMedia('(pointer:coarse)').matches||innerWidth<700?document.getElementById('leadX'):leadPhoneI).focus({preventScroll:true}),50)}
 function closeLead(now){if(lead.hidden)return;if(!now&&!reduce){if(lead.classList.contains('closing'))return;lead.classList.add('closing');setTimeout(()=>{if(lead.classList.contains('closing'))closeLead(true)},190);return}lead.classList.remove('closing');if(leadOk.hidden)yzGoal('lead_close',{source:leadCtx.source||'',phone:leadCtx._ph?'да':'нет'});lead.hidden=true;document.body.style.overflow='';if(leadOpener&&leadOpener.isConnected&&leadOpener.focus)leadOpener.focus({preventScroll:true});leadOpener=null}
@@ -742,7 +749,7 @@ const REVIEWS={yandex:'https://yandex.ru/maps/org/yuz/103143665209/reviews/',gis
 document.querySelectorAll('[data-inst]').forEach(w=>{const r=w.querySelector('[data-inst-range]'),sum=w.querySelector('[data-inst-sum]'),pay=w.querySelector('[data-inst-pay]'),btn=w.querySelector('[data-inst-btn]');let m=36;
   const upd=()=>{const v=+r.value;sum.textContent=rub(v);pay.textContent=rub(Math.ceil(v/m));r.style.setProperty('--v',((v-r.min)/(r.max-r.min)*100).toFixed(1)+'%');btn.dataset.line='Рассрочка '+m+' мес: '+rub(v)+', '+rub(Math.ceil(v/m))+'/мес'};
   r.addEventListener('input',upd);w.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{m=+b.dataset.m;w.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()}));upd()});
-function composeComment(){const L=sumLines().map(l=>l[0]+(l[1]?': '+l[1]:''));if(leadCtx.cart)L.push('Итого: '+rub(cart.reduce((a,b)=>a+b.price,0)));if(leadCtx.order&&orderTotal()>leadCtx.order.price)L.push('Итого: '+rub(orderTotal()));const how=leadPick('leadHow')[0],pl=leadPick('leadPlus');L.push('Ответить: '+(how==='Позвоните'?'звонком':how));if(pl.length&&lead.classList.contains('lead-buy'))L.push('Нужно: '+pl.join(', '));return '['+(leadCtx.source||'Сайт')+'] '+L.join('; ')}
+function composeComment(){const L=sumLines().map(l=>l[0]+(l[1]?': '+l[1]:''));if(leadCtx.cart)L.push('Итого: '+rub(cart.reduce((a,b)=>a+b.price,0)));if(leadCtx.order&&orderTotal()>leadCtx.order.price)L.push('Итого: '+rub(orderTotal()));const how=leadPick('leadHow')[0],pl=leadPick('leadPlus');const nick=leadNick();L.push('Ответить: '+(how==='Позвоните'?'звонком':how)+(nick?', ник '+nick:''));if(pl.length&&lead.classList.contains('lead-buy'))L.push('Нужно: '+pl.join(', '));return '['+(leadCtx.source||'Сайт')+'] '+L.join('; ')}
 function setVal(f,re,val){const el=[...f.querySelectorAll('input,textarea')].find(i=>re.test(i.name||''));if(!el)return false;el.value=val;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));return true}
 function sendLead(d){return new Promise(res=>{const f=tildaForm();
   if(!f){/* свой хостинг: заявка уходит в /lead.php (журнал + Telegram + MAX) */
@@ -761,7 +768,7 @@ leadForm.addEventListener('submit',async e=>{e.preventDefault();const name=docum
   const r=await sendLead({name,phone,comment:composeComment()});btn.disabled=false;
   if(r==='err'){err.hidden=false;yzGoal('lead_error',{why:'отправка',source:leadCtx.source||''});err.textContent='Не получилось отправить. Позвоните нам: +7 (3467) 36-24-04.';btn.textContent='Отправить ещё раз';return}
   if(leadCtx.cart){cart=[];updBadge()}
-  document.getElementById('leadOkT').textContent=r==='demo'?'Это тестовый режим: форма Тильды на странице не найдена, заявка никуда не ушла.':leadPick('leadHow')[0]==='Позвоните'?'Менеджер перезвонит вам в течение 15 минут в рабочее время.':'Менеджер ответит вам в '+leadPick('leadHow')[0]+' в рабочее время. Если не найдёт вас там по номеру, позвонит.';
+  document.getElementById('leadOkT').textContent=r==='demo'?'Это тестовый режим: форма Тильды на странице не найдена, заявка никуда не ушла.':leadPick('leadHow')[0]==='Позвоните'?'Менеджер перезвонит вам в течение 15 минут в рабочее время.':'Менеджер ответит вам в '+leadPick('leadHow')[0]+' в рабочее время. Если не найдёт вас там'+(leadNick()?'':' по номеру')+', позвонит.';
   yzGoal('lead',{source:leadCtx.source||'Сайт'});
   try{const P=JSON.parse(localStorage.getItem('yz-promo-pop')||'{}');P.done=1;localStorage.setItem('yz-promo-pop',JSON.stringify(P))}catch(e){}
   leadForm.hidden=true;leadOk.hidden=false});
