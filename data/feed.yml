@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20T18:44:08+03:00">
+<yml_catalog date="2026-12-20T18:57:22+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -5561,33 +5561,26 @@
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="ee936b1bdc1c" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<offer id="0409e415fcd4" available="true">
+<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-gen5-sv23-detect-absolute&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Purple</url><price>81990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-gen5-sv23-detect-absolute-purple.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Зеленый</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Зеленый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+<name>Пылесос Dyson Gen5 SV23 Detect Absolute RU вилка Purple</name><vendor>Пылесос</vendor>
+<description>Пылесос Dyson Gen5 SV23 Detect Absolute RU вилка Purple — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="5ba1c67bbff0" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B5%D1%80%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<offer id="7b87cd220efe" available="true">
+<url>https://youz.store/model?m=%D1%80%D0%BE%D0%B1%D0%BE%D1%82-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-spot-scrub&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Black</url><price>123990</price>
+<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-spot-scrub-black.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Серый</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Серый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+<name>Робот-пылесос Dyson Spot+Scrub RU вилка Black</name><vendor>Робот-пылесос</vendor>
+<description>Робот-пылесос Dyson Spot+Scrub RU вилка Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="a131322cd35f" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B8%D0%BD%D0%B8%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
+<offer id="0a91427bd590" available="true">
+<url>https://youz.store/model?m=magsafe-duo</url><price>13990</price>
+<currencyId>RUR</currencyId><categoryId>14</categoryId><picture>https://youz.store/img/yz-x-magsafe-duo.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Синий</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Синий — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="edfec644cae6" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Черный</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Черный — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+<name>MagSafe Duo</name><vendor>MagSafe</vendor>
+<description>MagSafe Duo — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="af8d7666239b" available="true">
 <url>https://youz.store/model?m=logitech-driving-force-shifter</url><price>7990</price>
@@ -5631,26 +5624,12 @@
 <name>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Polarized Green</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Polarized Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="489d4945e9b9" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Shiny+Black%2C+Transitions+Grey</url><price>48990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Transitions Grey</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Transitions Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="6cb84ae68917" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Transparent+Black%2C+Transitions+Aquamarine</url><price>46990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Wayfarer Gen 3 размер L Transparent Black, Transitions Aquamarine</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Wayfarer Gen 3 размер L Transparent Black, Transitions Aquamarine — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="85e8f0d3eff3" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Clear</url><price>45990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="ccb3509731c7" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Grey</url><price>45990</price>
