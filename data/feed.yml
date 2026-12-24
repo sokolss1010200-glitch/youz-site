@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24T20:21:36+03:00">
+<yml_catalog date="2026-12-24T20:33:00+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -5496,27 +5496,6 @@
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="200aa5f11626" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-cyclone-v10-total-clean-sv12&amp;c=Red%2FIron</url><price>42990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-cyclone-v10-total-clean-sv12-red-iron.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="31f290787755" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-gen5-sv23-detect-absolute&amp;c=Purple</url><price>81990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-gen5-sv23-detect-absolute-purple.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson Gen5 SV23 Detect Absolute Purple</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson Gen5 SV23 Detect Absolute Purple — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="427cb8e6c73a" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v12s-detect-slim-submarine&amp;c=Yellow%2FNickel</url><price>47990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v12s-detect-slim-submarine-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="cc2626654cd4" available="true">
 <url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v15-sv47-detect-absolute&amp;c=Yellow%2FNickel</url><price>57990</price>
 <currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v15-sv47-detect-absolute-yellow-nickel.webp</picture>
@@ -5531,26 +5510,19 @@
 <name>Пылесос Dyson V15s SV47 Detect Submarine RU вилка Yellow/Nickel</name><vendor>Пылесос</vendor>
 <description>Пылесос Dyson V15s SV47 Detect Submarine RU вилка Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="31e9c2166250" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v8-absolute-sv25&amp;c=Yellow%2FNickel</url><price>33990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v8-absolute-sv25-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="7b87cd220efe" available="true">
-<url>https://youz.store/model?m=%D1%80%D0%BE%D0%B1%D0%BE%D1%82-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-spot-scrub&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Black</url><price>101990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-spot-scrub-black.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Робот-пылесос Dyson Spot+Scrub RU вилка Black</name><vendor>Робот-пылесос</vendor>
-<description>Робот-пылесос Dyson Spot+Scrub RU вилка Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="5138e0feed33" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>58990</price>
 <currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://youz.store/img/yz-x-samsung-galaxy-s25-edge-titanium-jet-black.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="0a91427bd590" available="true">
+<url>https://youz.store/model?m=magsafe-duo</url><price>13990</price>
+<currencyId>RUR</currencyId><categoryId>14</categoryId><picture>https://youz.store/img/yz-x-magsafe-duo.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>MagSafe Duo</name><vendor>MagSafe</vendor>
+<description>MagSafe Duo — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="af8d7666239b" available="true">
 <url>https://youz.store/model?m=logitech-driving-force-shifter</url><price>7990</price>
@@ -5567,39 +5539,18 @@
 <description>Ray-Ban Meta Aviator Gen 3 Havana, Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="93cb4c28e1bf" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Havana%2C+Transitions+Brown</url><price>45990</price>
+<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Havana%2C+Transitions+Brown</url><price>51990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Aviator Gen 3 Havana, Transitions Brown</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Aviator Gen 3 Havana, Transitions Brown — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="0cdb030b073b" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Polished+Transparent+Umber%2C+Transitions+Jade</url><price>48990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Aviator Gen 3 Polished Transparent Umber, Transitions Jade</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Aviator Gen 3 Polished Transparent Umber, Transitions Jade — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="a00d6026baeb" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Shiny+Black%2C+Green</url><price>44990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Aviator Gen 3 Shiny Black, Green</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Aviator Gen 3 Shiny Black, Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="6b7fee0b1897" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Shiny+Black%2C+Transitions+Graphite+Green</url><price>45990</price>
+<url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Shiny+Black%2C+Transitions+Graphite+Green</url><price>49990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Aviator Gen 3 Shiny Black, Transitions Graphite Green</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Aviator Gen 3 Shiny Black, Transitions Graphite Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="5b2000197770" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Havana%2C+Green</url><price>45990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Wayfarer Gen 3 размер L Havana, Green</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Wayfarer Gen 3 размер L Havana, Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="f28b94f27a49" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Matte+Black%2C+Clear</url><price>45990</price>
@@ -5616,7 +5567,7 @@
 <description>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Polarized Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="489d4945e9b9" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Shiny+Black%2C+Transitions+Grey</url><price>48990</price>
+<url>https://youz.store/model?m=ray-ban-meta-wayfarer-gen-3&amp;mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Shiny+Black%2C+Transitions+Grey</url><price>47990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Transitions Grey</name><vendor>Ray-Ban</vendor>
