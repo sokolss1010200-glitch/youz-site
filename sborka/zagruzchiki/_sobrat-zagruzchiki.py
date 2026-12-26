@@ -22,7 +22,7 @@ PAGES = {  # файл загрузчика: (страница из репози�
 # Инфостраницы и блог (собираются в ../stranicy/_sobrat-stranicy.py → pages/<адрес>.html)
 for _s in ['o-magazine', 'garantiya', 'rassrochka', 'trade-in', 'remont', 'dostavka', 'otzyvy', 'kontakty', 'blog',
            'blog-kak-proverit-iphone', 'blog-trade-in-ili-avito', 'blog-perenos-dannyh',
-           'politika', 'soglasie', 'blog-iphone-18-pro-obzor', 'blog-iphone-18-pro-ili-17-pro', 'blog-iphone-duo-obzor', 'blog-iphone-18-pro-ili-pro-max',
+           'politika', 'soglasie', 'usloviya-prodazhi', 'blog-iphone-18-pro-obzor', 'blog-iphone-18-pro-ili-17-pro', 'blog-iphone-duo-obzor', 'blog-iphone-18-pro-ili-pro-max',
            'blog-kak-vybrat-airpods', 'blog-apple-watch-kak-vybrat', 'blog-dyson-kak-vybrat', 'blog-skolko-pamyati-iphone', 'blog-esim-ili-sim', 'blog-akkumulyator-iphone',
            'zamena-ekrana-iphone', 'zamena-akkumulyatora-iphone', 'remont-iphone-posle-vody']:
     PAGES[_s] = ('pages/%s.html' % _s, None)
