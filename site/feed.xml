@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26T19:30:01+03:00">
+<yml_catalog date="2026-12-26T19:46:16+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -5497,8 +5497,15 @@
 <name>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="af8d7666239b" available="true">
+<url>https://youz.store/logitech-driving-force-shifter</url><price>7990</price>
+<currencyId>RUR</currencyId><categoryId>13</categoryId><picture>https://youz.store/img/yz-x-logitech-driving-force-shifter.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Logitech Driving Force Shifter</name><vendor>Logitech</vendor>
+<description>Logitech Driving Force Shifter — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="b9c8d54dd6a1" available="true">
-<url>https://youz.store/ray-ban-meta-aviator-gen-3?c=Havana%2C+Brown</url><price>41990</price>
+<url>https://youz.store/ray-ban-meta-aviator-gen-3?c=Havana%2C+Brown</url><price>40990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Aviator Gen 3 Havana, Brown</name><vendor>Ray-Ban</vendor>
