@@ -1053,7 +1053,7 @@ if(YM){
    <div class="benefits md-ben"><span>Гарантия 12 месяцев</span><span>Оригинал</span><span>Подарок к покупке</span></div>
    ${p.cat==='iPhone'?'<div class="md-move"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></svg><p><b>Перенос данных бесплатно</b>Перенесём всё со старого телефона и настроим новый в магазине на Комсомольской, 49.</p></div>':''}
    <nav class="md-links" aria-label="Подробнее">${M.specs?'<a href="#md-specs">Характеристики</a>':''}<a href="/trade-in">Trade-in до 99 000 ₽</a><a href="/rassrochka">Рассрочка 0%</a><a href="/dostavka">Доставка</a><a href="/garantiya">Гарантия</a><a href="#md-faq">Вопросы</a></nav>
-   <p class="md-note">${strikeOf(v)>v.price?'Условия акции и актуальную цену':'Актуальную цену и наличие'} уточняйте у менеджера: <a href="tel:+73467362404">+7 (3467) 36-24-04</a>. Цены зависят от курса валют и могут меняться ежедневно.</p>
+   <p class="md-note">Цены на сайте справочные и не являются публичной офертой. Наличие и итоговую цену подтверждает менеджер: <a href="tel:+73467362404">+7 (3467) 36-24-04</a>. Цены зависят от курса валют и могут меняться ежедневно.</p>
   </div>
  </div>
 </div></section>
