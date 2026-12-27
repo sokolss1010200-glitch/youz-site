@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27T12:56:10+03:00">
+<yml_catalog date="2026-12-27T20:00:37+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -93,6 +93,13 @@
 <name>iPhone 18 Pro 512 ГБ eSIM Burgundy</name><vendor>Apple</vendor>
 <description>iPhone 18 Pro 512 ГБ eSIM Burgundy — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="21e02de2ab2e" available="true">
+<url>https://youz.store/iphone-18-pro?mem=512+%D0%93%D0%91&amp;opt=eSIM&amp;c=Silver</url><price>154990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://static.tildacdn.com/tila6365-3339-4438-b865-356362663763/yz-a066.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone 18 Pro 512 ГБ eSIM Silver</name><vendor>Apple</vendor>
+<description>iPhone 18 Pro 512 ГБ eSIM Silver — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="596b52b21302" available="true">
 <url>https://youz.store/iphone-18-pro?mem=512+%D0%93%D0%91&amp;opt=SIM+%2B+eSIM&amp;c=Silver</url><price>155990</price>
 <currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://static.tildacdn.com/tila6365-3339-4438-b865-356362663763/yz-a066.webp</picture>
@@ -134,6 +141,13 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>iPhone 18 Pro 1 ТБ eSIM Black</name><vendor>Apple</vendor>
 <description>iPhone 18 Pro 1 ТБ eSIM Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
+<offer id="d9a3872800b3" available="true">
+<url>https://youz.store/iphone-18-pro?mem=1+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Glacier</url><price>198990</price>
+<currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://static.tildacdn.com/tila6164-6430-4464-b063-643363356230/yz-a065.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>iPhone 18 Pro 1 ТБ eSIM Glacier</name><vendor>Apple</vendor>
+<description>iPhone 18 Pro 1 ТБ eSIM Glacier — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="e31c27553e00" available="true">
 <url>https://youz.store/iphone-18-pro?mem=1+%D0%A2%D0%91&amp;opt=SIM+%2B+eSIM&amp;c=Burgundy</url><price>209990</price>
@@ -269,7 +283,7 @@
 <description>iPhone 18 Pro Max 1 ТБ eSIM Glacier — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="db6c3dc6b0ae" available="true">
-<url>https://youz.store/iphone-18-pro-max?mem=1+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Burgundy</url><price>198990</price>
+<url>https://youz.store/iphone-18-pro-max?mem=1+%D0%A2%D0%91&amp;opt=eSIM&amp;c=Burgundy</url><price>197990</price>
 <currencyId>RUR</currencyId><categoryId>1</categoryId><picture>https://static.tildacdn.com/tila6261-3439-4538-b766-313538346637/yz-a068.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>iPhone 18 Pro Max 1 ТБ eSIM Burgundy</name><vendor>Apple</vendor>
@@ -2296,13 +2310,6 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Samsung Galaxy S25 12/256 ГБ Icy Blue</name><vendor>Samsung</vendor>
 <description>Samsung Galaxy S25 12/256 ГБ Icy Blue — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="4465cc9c8784" available="true">
-<url>https://youz.store/model?m=samsung-galaxy-s25-fe&amp;mem=8%2F128+%D0%93%D0%91&amp;c=Jet+Black</url><price>44990</price>
-<currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://youz.store/img/yz-sc-2aad1a0a.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Samsung Galaxy S25 FE 8/128 ГБ Jet Black</name><vendor>Samsung</vendor>
-<description>Samsung Galaxy S25 FE 8/128 ГБ Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="52eeaaa8891b" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-s25-fe&amp;mem=8%2F128+%D0%93%D0%91&amp;c=Navy</url><price>44990</price>
@@ -5117,48 +5124,6 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="200aa5f11626" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-cyclone-v10-total-clean-sv12&amp;c=Red%2FIron</url><price>42990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-cyclone-v10-total-clean-sv12-red-iron.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson Cyclone V10 Total Clean SV12 Red/Iron — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="427cb8e6c73a" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v12s-detect-slim-submarine&amp;c=Yellow%2FNickel</url><price>47990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v12s-detect-slim-submarine-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V12S Detect Slim Submarine Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="cc2626654cd4" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v15-sv47-detect-absolute&amp;c=Yellow%2FNickel</url><price>58990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v15-sv47-detect-absolute-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V15 SV47 Detect Absolute Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="74a92c1c0afc" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v16-piston-animal-sv53&amp;c=Matte+Black%2FCopper</url><price>74990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v16-piston-animal-sv53-matte-black-copper.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V16 Piston Animal SV53 Matte Black/Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="31e9c2166250" available="true">
-<url>https://youz.store/model?m=%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-v8-absolute-sv25&amp;c=Yellow%2FNickel</url><price>33990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-v8-absolute-sv25-yellow-nickel.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel</name><vendor>Пылесос</vendor>
-<description>Пылесос Dyson V8 Absolute SV25 Yellow/Nickel — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="7b87cd220efe" available="true">
-<url>https://youz.store/model?m=%D1%80%D0%BE%D0%B1%D0%BE%D1%82-%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81-dyson-spot-scrub&amp;opt=RU+%D0%B2%D0%B8%D0%BB%D0%BA%D0%B0&amp;c=Black</url><price>101990</price>
-<currencyId>RUR</currencyId><categoryId>8</categoryId><picture>https://youz.store/img/yz-x-dyson-spot-scrub-black.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Робот-пылесос Dyson Spot+Scrub RU вилка Black</name><vendor>Робот-пылесос</vendor>
-<description>Робот-пылесос Dyson Spot+Scrub RU вилка Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="5138e0feed33" available="true">
 <url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>58990</price>
