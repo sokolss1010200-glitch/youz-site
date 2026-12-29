@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29T21:09:24+03:00">
+<yml_catalog date="2026-12-29T21:30:11+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -5178,34 +5178,6 @@
 <name>Marshall Major V Cream</name><vendor>Marshall</vendor>
 <description>Marshall Major V Cream — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="ee936b1bdc1c" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Зеленый</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Зеленый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="5ba1c67bbff0" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B5%D1%80%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Серый</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Серый — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="a131322cd35f" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A1%D0%B8%D0%BD%D0%B8%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Синий</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Синий — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="edfec644cae6" available="true">
-<url>https://youz.store/model?m=%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F-%D0%BC%D0%B8%D0%BD%D0%B8-3-%D0%BF%D1%80%D0%BE&amp;c=%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9</url><price>12990</price>
-<currencyId>RUR</currencyId><categoryId>9</categoryId><picture>https://youz.store/img/yz-x-yandex-stanciya-mini-3-pro.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Яндекс Станция Мини 3 Про Черный</name><vendor>Яндекс</vendor>
-<description>Яндекс Станция Мини 3 Про Черный — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="93cb4c28e1bf" available="true">
 <url>https://youz.store/ray-ban-meta-aviator-gen-3?c=Havana%2C+Transitions+Brown</url><price>51990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
@@ -5227,12 +5199,12 @@
 <name>Ray-Ban Meta Aviator Gen 3 Shiny Black, Transitions Graphite Green</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Aviator Gen 3 Shiny Black, Transitions Graphite Green — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="f28b94f27a49" available="true">
-<url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Matte+Black%2C+Clear</url><price>45990</price>
+<offer id="4c21f6dadab7" available="true">
+<url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Matte+Black%2C+Grey</url><price>46990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Clear</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Grey</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер L Matte Black, Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="8894dbf0aa22" available="true">
 <url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+L&amp;c=Shiny+Black%2C+Polarized+Green</url><price>44990</price>
@@ -5248,8 +5220,15 @@
 <name>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Transitions Grey</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Wayfarer Gen 3 размер L Shiny Black, Transitions Grey — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
+<offer id="85e8f0d3eff3" available="true">
+<url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Clear</url><price>46990</price>
+<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
+<store>true</store><pickup>true</pickup><delivery>true</delivery>
+<name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear</name><vendor>Ray-Ban</vendor>
+<description>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
+</offer>
 <offer id="ccb3509731c7" available="true">
-<url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Grey</url><price>45990</price>
+<url>https://youz.store/ray-ban-meta-wayfarer-gen-3?mem=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80+M&amp;c=Matte+Black%2C+Grey</url><price>46990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-wayfarer-gen-3.webp</picture>
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Wayfarer Gen 3 размер M Matte Black, Grey</name><vendor>Ray-Ban</vendor>
