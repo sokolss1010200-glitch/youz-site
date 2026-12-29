@@ -95,6 +95,18 @@ if (!empty($cfg['email'])) {
     $subj = '=?UTF-8?B?' . base64_encode('Заявка с сайта youz.store') . '?=';
     if (@mail($cfg['email'], $subj, $text, "Content-Type: text/plain; charset=utf-8\r\nFrom: site@youz.store")) $sent++;
 }
+// копия заявки в базу аналитики (дашборд владельца): одна попытка, не дольше 4 секунд
+$crm = curl_init('https://youz-reports.online/api/v1/webhooks/site-lead');
+curl_setopt_array($crm, [
+    CURLOPT_POST => true,
+    CURLOPT_POSTFIELDS => json_encode(['name' => $name, 'phone' => $phone, 'comment' => $comment, 'page' => $page], JSON_UNESCAPED_UNICODE),
+    CURLOPT_HTTPHEADER => array_merge(['Content-Type: application/json'], !empty($cfg['crm_key']) ? ['X-Webhook-Secret: ' . $cfg['crm_key']] : []),
+    CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 4, CURLOPT_CONNECTTIMEOUT => 3,
+]);
+curl_exec($crm);
+$crmCode = curl_getinfo($crm, CURLINFO_HTTP_CODE);
+curl_close($crm);
+if ($crmCode < 200 || $crmCode >= 300) file_put_contents($dir . '/errors.log', date('d.m.Y H:i') . " crm $crmCode\n", FILE_APPEND);
 // ошибки отправки — в журнал (без токенов)
 if (!$sent) file_put_contents($dir . '/errors.log', date('d.m.Y H:i') . ' ' . json_encode($diag, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND);
 echo json_encode(['ok' => true, 'sent' => $sent], JSON_UNESCAPED_UNICODE);   // подробности ошибок — только в errors.log
