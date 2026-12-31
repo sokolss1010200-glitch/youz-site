@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31T01:59:29+03:00">
+<yml_catalog date="2026-12-31T20:58:23+03:00">
 <shop>
 <name>ЮZ Store</name>
 <company>ЮZ Store</company>
@@ -4797,13 +4797,6 @@
 <name>Apple Pencil USB-C</name><vendor>Apple</vendor>
 <description>Apple Pencil USB-C — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
-<offer id="5138e0feed33" available="true">
-<url>https://youz.store/model?m=samsung-galaxy-s25-edge&amp;mem=12%2F256+%D0%93%D0%91&amp;c=Titanium+Jet+Black</url><price>59990</price>
-<currencyId>RUR</currencyId><categoryId>6</categoryId><picture>https://youz.store/img/yz-x-samsung-galaxy-s25-edge-titanium-jet-black.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black</name><vendor>Samsung</vendor>
-<description>Samsung Galaxy S25 Edge 12/256 ГБ Titanium Jet Black — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
 <offer id="93cb4c28e1bf" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-aviator-gen-3&amp;c=Havana%2C+Transitions+Brown</url><price>51990</price>
 <currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-aviator-gen-3.webp</picture>
@@ -4901,13 +4894,6 @@
 <store>true</store><pickup>true</pickup><delivery>true</delivery>
 <name>Ray-Ban Meta Zena Gen 3 Polished Milky Grey Lilac, Transitions Copper</name><vendor>Ray-Ban</vendor>
 <description>Ray-Ban Meta Zena Gen 3 Polished Milky Grey Lilac, Transitions Copper — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
-</offer>
-<offer id="209dfabc5718" available="true">
-<url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Clear</url><price>47990</price>
-<currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://youz.store/img/yz-x-ray-ban-meta-zena-gen-3.webp</picture>
-<store>true</store><pickup>true</pickup><delivery>true</delivery>
-<name>Ray-Ban Meta Zena Gen 3 Shiny Black, Clear</name><vendor>Ray-Ban</vendor>
-<description>Ray-Ban Meta Zena Gen 3 Shiny Black, Clear — новый, оригинал, гарантия 12 месяцев. Магазин ЮZ, Ханты-Мансийск, Комсомольская, 49. Рассрочка, trade-in.</description>
 </offer>
 <offer id="a005959c070f" available="true">
 <url>https://youz.store/model?m=ray-ban-meta-zena-gen-3&amp;c=Shiny+Black%2C+Grey</url><price>48990</price>
